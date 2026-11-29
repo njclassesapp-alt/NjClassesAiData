@@ -929,3 +929,136 @@ var Std9_English_SL_Short_QA = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "A Day in the Life of an Indian Air Force Fighter Pilot",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "At what time does Wing Commander K.S. Suresh's day begin?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Wing Commander K.S. Suresh's day begins at 5:20 a.m. (વિંગ કમાન્ડર કે. એસ. સુરેશનો દિવસ સવારે ૫:૨૦ વાગ્યે શરૂ થાય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સમય યાદ રાખવા માટે '5:20' નો આંકડો 'પાઈલોટનો વેક-અપ કોલ' તરીકે યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "What is the nickname of Wing Commander K.S. Suresh?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The nickname of Wing Commander K.S. Suresh is 'Cookie'. (વિંગ કમાન્ડર કે. એસ. સુરેશનું લાડકું નામ 'કુકી' છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'K' for K.S. Suresh and 'K' for Cookie - બંનેમાં K આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "Who is the other pilot mentioned in the chapter?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The other pilot is Flight Lieutenant Tyagi. (બીજા પાઈલોટ ફ્લાઇટ લેફ્ટનન્ટ ત્યાગી છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ત્યાગી (Tyagi) એટલે ત્યાગ કરનાર, જે કુકી સાથે મિશન પર જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "What is the nickname of Flight Lieutenant Tyagi?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Flight Lieutenant Tyagi's nickname is 'Bundle'. (ફ્લાઇટ લેફ્ટનન્ટ ત્યાગીનું ઉપનામ 'બંડલ' છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ત્યાગી 'બંડલ' લાવ્યા એમ યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Which aircraft does Wing Commander Suresh fly?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Wing Commander Suresh flies a MiG-21, a single-seater fighter plane. (વિંગ કમાન્ડર સુરેશ મિગ-૨૧ ઉડાડે છે, જે એક સીટવાળું લડાયક વિમાન છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'M' for MiG અને 'M' for Mission.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "What happens at 5:45 a.m. in the mission planning room?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> At 5:45 a.m., the pilots gather for briefing, where they receive maps and weather reports. (સવારે ૫:૪૫ વાગ્યે, પાઈલોટ્સ માહિતી (બ્રીફિંગ) માટે ભેગા થાય છે, જ્યાં તેમને નકશા અને હવામાનના અહેવાલો મળે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ૫:૨૦ એ ઉઠ્યા અને ૫:૪૫ એ મિશન પ્લાનિંગ શરૂ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "Who provides the weather report to the pilots?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The Meteorological Officer (MET Officer) provides the weather report. (હવામાન શાસ્ત્રી અધિકારી (MET ઓફિસર) હવામાનનો અહેવાલ આપે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Weather = MET Officer (Meteorological).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "What is the mission target for the day?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The mission target is a simulated attack on a village in Rajasthan at a specific time. (મિશનનો લક્ષ્યાંક રાજસ્થાનના એક ગામ પર ચોક્કસ સમયે નકલી હુમલો કરવાનો છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Target = Rajasthan Village.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "What does Wing Commander Suresh check before entering the cockpit?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> He checks the aircraft's servicing record (logbook) and inspects the plane for any leaks or loose parts. (તે વિમાનના સર્વિસિંગ રેકોર્ડ તપાસે છે અને વિમાનમાં કોઈ લીકેજ કે ઢીલા ભાગો નથી ને તેની તપાસ કરે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Safety First! વિમાન ચલાવતા પહેલા 'લોગબુક' અને 'લીકેજ' ચેક કરવું જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "What is 'Sortie'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> A sortie is an individual aircraft's combat mission from take-off to landing. (સોર્ટી એટલે વિમાનનું ઉડાનથી ઉતરાણ સુધીનું લડાયક અભિયાન.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Sortie = One Flight Mission.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "Who is the 'Wingman' in this mission?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Flight Lieutenant Tyagi is the Wingman in this mission. (ફ્લાઇટ લેફ્ટનન્ટ ત્યાગી આ મિશનમાં વિંગમેન છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Cookie is Leader, Tyagi is Wingman.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "At what height do the pilots fly their planes during the attack?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> They fly at a very low altitude of only 200 meters. (તેઓ માત્ર ૨૦૦ મીટરની ખૂબ જ ઓછી ઊંચાઈએ વિમાન ઉડાડે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Low altitude = 200 meters (દુશ્મનના રડારથી બચવા માટે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "What is the speed of the aircraft during the mission?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The speed of the aircraft is 950 kilometers per hour. (વિમાનની ઝડપ કલાકના ૯૫૦ કિલોમીટર હોય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Speed = 950 kph (બુલેટ ટ્રેન કરતાં પણ ફાસ્ટ!).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "Why can't photographs be taken at the airbase?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Photographs are not allowed due to security reasons. (સુરક્ષાના કારણોસર એરબેઝ પર ફોટોગ્રાફ્સ લેવાની મનાઈ છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Security = No Camera.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "What is the full form of ATC?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ATC stands for Air Traffic Control. (ATC એટલે એર ટ્રાફિક કંટ્રોલ.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ટ્રાફિક પોલીસ રસ્તા પર હોય, ATC હવામાં હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "What happens during the 'Debriefing'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> During debriefing, the pilots discuss the mission, analyze their performance, and check if the targets were hit accurately. (ડીબ્રીફિંગ દરમિયાન, પાઈલોટ્સ મિશનની ચર્ચા કરે છે, તેમના પ્રદર્શનનું વિશ્લેષણ કરે છે અને લક્ષ્યાંકો સચોટ રીતે વીંધાયા હતા કે નહીં તે તપાસે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Debriefing = Post-mission Analysis (કામ પત્યા પછીની ચર્ચા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "How much time does a pilot get to aim at the target?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> A pilot gets only a few seconds to aim and release the bombs at such high speeds. (આટલી ઊંચી ઝડપે પાઈલોટને લક્ષ્ય તાકવા અને બોમ્બ ફેંકવા માટે માત્ર ગણતરીની સેકન્ડો જ મળે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Seconds matters! પલક ઝપકતા જ કામ પૂરું કરવું પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "Where is the airbase located as mentioned in the chapter?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The airbase is located in the Western Sector of India. (એરબેઝ ભારતના પશ્ચિમ ક્ષેત્રમાં આવેલું છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): West = પશ્ચિમ (ગુજરાત-રાજસ્થાન બાજુનું ક્ષેત્ર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "What is the role of a 'Leader' in the flight formation?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The Leader directs the mission, maintains communication with ATC, and leads the formation towards the target. (લીડર મિશનનું નિર્દેશન કરે છે, ATC સાથે સંપર્ક જાળવી રાખે છે અને ટાર્ગેટ તરફ ફોર્મેશનનું નેતૃત્વ કરે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Leader leads, Wingman follows.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "Is the life of a fighter pilot easy?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> No, the life of a fighter pilot is very demanding, requiring high physical fitness, mental alertness, and precision. (ના, ફાઇટર પાઈલોટનું જીવન ખૂબ જ કપરું હોય છે, જેમાં ઉચ્ચ શારીરિક સજ્જતા, માનસિક સતર્કતા અને ચોકસાઈની જરૂર હોય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Hard work + Precision = IAF Pilot.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "Give the meaning of 'Simulated attack'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Simulated attack means a practice attack that looks like a real one but does not involve actual bombing. (સિમ્યુલેટેડ એટેક એટલે તાલીમ માટેનો નકલી હુમલો જે અસલી જેવો જ લાગે પણ તેમાં ખરેખર બોમ્બ ધડાકા કરવામાં આવતા નથી.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Simulation = Practice / Copy (પ્રેક્ટિસ માટે નકલ કરવી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "What is the CO's role in the squadron?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> CO (Commanding Officer) is the head of the squadron who oversees all operations and ensures the readiness of the pilots and planes. (CO એટલે કમાન્ડિંગ ઓફિસર જે સ્ક્વોડ્રનના વડા હોય છે અને બધી કામગીરી પર દેખરેખ રાખે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): CO = The Boss of the Squadron.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "How do the pilots return to the base?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> After completing the mission, the pilots follow the return path, contact ATC for landing permission, and land safely at the base. (મિશન પૂરું કર્યા પછી, પાઈલોટ્સ પરત ફરવાનો માર્ગ પકડે છે, લેન્ડિંગ માટે ATC નો સંપર્ક કરે છે અને સુરક્ષિત રીતે એરબેઝ પર ઉતરાણ કરે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Mission Done -> Call ATC -> Safe Landing.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "What does this chapter tell us about the Indian Air Force?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> This chapter highlights the dedication, discipline, and hard work of the Indian Air Force pilots who protect our nation. (આ પ્રકરણ ભારતીય વાયુસેનાના પાઈલોટ્સનું સમર્પણ, શિસ્ત અને સખત મહેનત દર્શાવે છે જેઓ આપણા દેશનું રક્ષણ કરે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): IAF = Discipline + Bravery + Nation Protection.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "What is 'Hangar'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> A hangar is a large building or shed used for housing and repairing aircraft. (હેંગર એટલે વિમાનને રાખવા અને રિપેર કરવા માટેનું મોટું મકાન કે શેડ.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Plane's Home = Hangar (ગાડી માટે ગેરેજ, વિમાન માટે હેંગર).</p></div>"
+    }
+  ]
+}
