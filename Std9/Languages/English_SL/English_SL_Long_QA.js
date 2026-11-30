@@ -56,3 +56,61 @@ var Std9_English_SL_Long_QA = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "Dental Health",
+  "contentType": "મુદ્દાસર અને સવિસ્તર ઉત્તરો (3 અને 4 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Describe Sonia's condition and the initial treatment she received from Dr. Bansi Sharma.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sonia had a severe toothache (સખત દાંતનો દુખાવો). She could not eat anything nor could she go to school. She was unable to sleep at night. Her uncle Ashokbhai took her to Dr. Bansi Sharma's clinic. Dr. Sharma checked her mouth with a mirror and a probe. She found a cavity (પોલાણ) in one of the premolars. Initially, the doctor prescribed some medicines to reduce the pain. Once the pain subsided (ઓછો થયો), the next day Dr. Sharma cleaned the cavity using an air rotor and filled it with 'white composite filling material'.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Sonia's Case: Pain → Medicine → Cleaning → Filling. (દુખાવો -> દવા -> સફાઈ -> ફીલિંગ)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Write a short note on Dr. Bansi Sharma's character.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Dr. Bansi Sharma is a young and competent (સક્ષમ) dental surgeon. She has a polite and friendly nature. Instead of just treating the patient, she explains the technical reasons behind dental problems. She is patient enough to answer all of Sonia's curious questions. She uses modern technology like the air rotor. She is not just a doctor but also a good teacher who guides Sonia on how to maintain oral hygiene. Her way of talking is very encouraging and soft.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Dr. Sharma = Y.C.P. (Young, Competent, Patient). તે માત્ર ઈલાજ નથી કરતા, સમજાવે પણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "According to Dr. Sharma, what is the right way of brushing teeth?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> According to Dr. Sharma, most people brush their teeth by moving the brush in sideways (આજુબાજુ) directions only, which is wrong. The right way is to move the brush upward and downward (ઉપર અને નીચે) so that it removes the tiny bits of food stuck between the teeth. One should also brush the gums (પેઢા) gently. Dr. Sharma suggests brushing twice a day – once in the morning and once before going to bed.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'No Side-to-Side, Only Up-and-Down'. દિવસમાં 2 વાર: સવારે અને સૂતા પહેલા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "Explain the process of how cavities are formed in teeth.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Cavities are caused due to lack of cleanliness. When we eat sweets or chocolates, tiny food particles (ખાદ્યકણો) stick to the surface of our teeth and in between them. If we don't wash our mouth, bacteria (જીવાણુ) start feeding on these food particles. In this process, they produce acids (એસિડ). This acid destroys the 'Enamel' – the topmost hard layer of the tooth. Over time, it creates a hole, which is known as a cavity.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Food + Bacteria = Acid. Acid eats Enamel = Cavity! (ખોરાક + બેક્ટેરિયા = એસિડ = પોલાણ)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Describe the physical structure of a tooth as explained by Dr. Sharma.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> A tooth consists of three layers: <br>1. <strong>Enamel:</strong> The uppermost, white, and hardest layer of our body. <br>2. <strong>Dentin:</strong> The second layer, which is slightly yellowish and located inside the enamel. <br>3. <strong>Dental Pulp:</strong> The innermost layer of the tooth. <br>In our jaws, we have two types of teeth: Deciduous teeth (milk teeth) and Permanent teeth. Usually, there are 32 permanent teeth in an adult mouth.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): EDP Structure: E-Enamel (Hard), D-Dentin (Yellow), P-Pulp (Inner).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "What are the different types of teeth and their functions?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> There are mainly four types of teeth in a human mouth, each with a specific function:<br>1. <strong>Incisors:</strong> There are 4 incisors in each jaw, used for cutting food.<br>2. <strong>Canines:</strong> There are 2 canines in each jaw, used for tearing food.<br>3. <strong>Premolars:</strong> There are 4 premolars used for grinding.<br>4. <strong>Molars:</strong> There are 4 or 6 molars used for crushing and grinding food into fine particles.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): I-C-P-M: Cutting, Tearing, Grinding, Crushing. (કાપવું, ચીરવું, ચાવવું, દળવું)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "Explain the difference between Deciduous teeth and Permanent teeth.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> <strong>Deciduous Teeth:</strong> These are also known as milk teeth (દૂધિયા દાંત). They are usually 20 in number. They shed (પડી જાય છે) one by one after a certain age. <br><strong>Permanent Teeth:</strong> After deciduous teeth fall out, new teeth grow in their place, called permanent teeth. They are usually 32 in number. They stay for the rest of our life if cared for properly. If we lose a permanent tooth, a new one does not grow back.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Milk Teeth = 20 (Temporary), Permanent Teeth = 32 (Lifetime).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "What advice did Dr. Sharma give Sonia to maintain healthy teeth?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Dr. Sharma gave the following advice for dental hygiene:<br>1. Brush your teeth twice a day (morning and night).<br>2. Clean your mouth thoroughly after every meal and after eating chocolates or sweets.<br>3. Use the correct brushing technique (upward and downward).<br>4. Visit a dentist for a regular check-up every six months to keep the mouth healthy and cavity-free.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Rule of 2-2-6: Brush 2 times, Clean after 2 things (meal/sweets), Check-up every 6 months.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "Why did Dr. Sharma say that Sonia was a 'lucky girl'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Dr. Sharma called Sonia a lucky girl because she came to the clinic at the right time. Sonia had a cavity, and it was quite deep, but it hadn't reached a stage where the tooth had to be removed. Because she visited the doctor early, the doctor was able to clean it and fill it. If she had delayed the visit, the infection could have worsened, leading to more severe pain or loss of the tooth.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Lucky = Early Visit. સમયસર ઈલાજ એટલે દાંત બચી ગયો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "What did Dr. Sharma tell Sonia about her friend Pooja's problem?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sonia asked about her friend Pooja, who had slipped from stairs and fractured (તોડી નાખ્યો) her tooth. Dr. Sharma advised that Pooja should visit a dentist. The dentist would check the condition of the tooth and, if possible, restore (ફરીથી સરખો કરવો) it using 'Light Cured Composite Resin' material. She explained that modern dentistry has solutions for broken teeth as well.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Broken tooth? Use 'Resin' to fix it! (તૂટેલો દાંત રેઝિનથી સરખો થઈ શકે)</p></div>"
+    }
+  ]
+}
