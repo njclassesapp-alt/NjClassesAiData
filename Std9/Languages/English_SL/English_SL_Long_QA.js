@@ -114,3 +114,61 @@ var Std9_English_SL_Long_QA = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "Mohan's Veena",
+  "contentType": "મુદ્દાસર અને સવિસ્તર ઉત્તરો (3 અને 4 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Describe Mohan’s musical background and his early training.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Mohan was born into a family of musicians. Music was in his blood. He grew up among musicians. Like his father and other family members, he was initially trained in vocal music (ગાયન). Later, he tried his hand at the violin. When he was about ten years old, he started liking the sitar. He was also trained in it and practiced it for about three years.</p><p><strong>Glossary:</strong> Vocal music - ગાયન, Initially - શરૂઆતમાં, Hand at - હાથ અજમાવવો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘V-S-V’ સૂત્ર યાદ રાખો: Vocal -> Sitar -> Violin. મોહનનો જન્મ જ સંગીતકારોના પરિવારમાં થયો હતો એટલે સંગીત તેના લોહીમાં હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "What happened when a German lady came to stay with Mohan’s family?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> A German lady came to stay with Mohan’s family to learn music from his father. It was then that the guitar entered Mohan’s life. He began experimenting with that instrument. He was very much attracted to the guitar. He said to himself, \"No other instrument now in my life. I want to play the guitar only.\" This was the turning point in his musical journey.</p><p><strong>Glossary:</strong> Experimenting - પ્રયોગો કરવા, Attracted - આકર્ષાયા, Turning point - વળાંક.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જર્મન લેડી = ગિટારની એન્ટ્રી. મોહને ગિટારને જ પોતાનું જીવન સાથી બનાવવાનું નક્કી કરી લીધું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "What did Mohan’s aunt and father say about his love for the guitar?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Mohan’s family members were not happy with his choice. His aunt said, \"Do you know your father does not approve of your love for the guitar?\" She meant that the guitar did not have the depth of Indian instruments. His father also supported this by saying that the guitar does not have the effect that the Sitar has and it is not an Indian instrument. They wanted him to practice Sitar instead.</p><p><strong>Glossary:</strong> Approve - મંજૂરી આપવી/પસંદ કરવું, Depth - ઊંડાણ, Effect - પ્રભાવ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ફેમિલી રિએક્શન: 'ગિટાર ભારતીય નથી' અને 'તેમાં સિતાર જેવી ગહેરાઈ નથી'. વિરોધ છતાં મોહન મક્કમ રહ્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "Describe the incident at the small gathering of close friends and family.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> There was a small gathering of close friends and family members. In this gathering, Mohan’s brothers, sisters, and nephews (who were also performing artists) played music on their classical instruments. Everyone appreciated them. Mohan also expressed his wish to play the guitar. He played the guitar, but the reaction was discouraging. People compared him with others and said he needed to work much more.</p><p><strong>Glossary:</strong> Gathering - મેળાવડો, Nephews - ભત્રીજાઓ, Appreciated - વખાણ કર્યા, Discouraging - નિરુત્સાહ કરનારું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Gathering' એટલે કસોટી. બધાએ વખાણ મેળવ્યા પણ મોહનને ટીકા મળી. આ ટીકા જ તેની સફળતાનો પાયો બની.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "What were the critical remarks made by the relatives about Mohan’s guitar performance?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The relatives were very critical. One relative said, \"If it were the sitar, you would have been in competition with your brother and sister. You have already spent two years on it, but still, this instrument needs more work.\" Another said, \"The Sitar’s sound is like a flowing stream, but your instrument doesn’t have that depth.\" These remarks made Mohan very sad, and he cried for the whole night.</p><p><strong>Glossary:</strong> Remarks - ટિપ્પણીઓ, Competition - સ્પર્ધા, Flowing stream - વહેતું ઝરણું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વહેતું ઝરણું' (Flowing Stream) vs 'ગિટાર'. મોહનને બે વર્ષની મહેનત પછી પણ નેગેટિવ રિસ્પોન્સ મળ્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "How did Mohan react to the criticism? What was his determination?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Although Mohan was depressed and cried all night, he did not give up. He had a strong inner belief. He thought, \"I am made for the guitar. There is no instrument for me but the guitar.\" He doubled his efforts and decided to modify the guitar to suit Indian classical music. His determination was to produce the sound and melody of the Indian Veena from a Western guitar.</p><p><strong>Glossary:</strong> Depressed - હતાશ, Determination - દ્રઢ નિશ્ચય, Double the efforts - બમણી મહેનત કરવી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'I am made for guitar'. રડવાને બદલે લડવાનું નક્કી કર્યું. આને જ કહેવાય 'મોહનનો મક્કમ નિર્ધાર'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "What changes did Mohan make to the Western guitar?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Mohan worked hard for two years to develop the instrument. He wanted to incorporate the specialty, technique, and sound of every instrument into the guitar. He modified the Western guitar to produce the rich notes and pure tones of the Indian Veena. He finally created an instrument on which he could play Indian Ragas. He named it 'Mohan's Veena'.</p><p><strong>Glossary:</strong> Incorporate - સમાવેશ કરવો, Technique - પદ્ધતિ, Pure tones - શુદ્ધ સૂર.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Western Body + Indian Soul = Mohan's Veena. ગિટારમાં વીણાનો આત્મા ફૂંક્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "What was the result of Mohan’s hard work and dedication?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The result of Mohan’s tireless efforts was phenomenal. Today, the world knows him as Pandit Vishwa Mohan Bhatt, winner of the prestigious Grammy Award. He achieved his dream of making the guitar a recognized instrument in Indian classical music. At the award ceremony, he said, \"I just followed my heart's passion and here I am.\"</p><p><strong>Glossary:</strong> Tireless - અથાગ, Phenomenal - અદભૂત, Prestigious - પ્રતિષ્ઠિત, Passion - ઉત્સાહ/ઝનૂન.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Hard work = Grammy Award. મોહન હવે 'પંડિત વિશ્વમોહન ભટ્ટ' બની ગયા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "Write a short note on: Mohan's Veena.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Mohan’s Veena is a unique musical instrument created by Pandit Vishwa Mohan Bhatt. It is a modified version of the Western guitar. Mohan wanted the guitar to produce sounds like the Sitar and Veena. After years of practice and experimentation, he successfully added more strings and modified the structure to produce the 'meend' and other nuances of Indian Classical Music. It sounds like a traditional Veena but is played like a guitar.</p><p><strong>Glossary:</strong> Unique - અજોડ, Modified version - સુધારેલી આવૃત્તિ, Nuances - સંગીતની બારીકીઓ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મોહનની વીણા = ગિટારનું નવું રૂપ. જે ભારતીય શાસ્ત્રીય સંગીત (Ragas) વગાડી શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "What message do we get from the life of Pandit Vishwa Mohan Bhatt?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The life of Pandit Vishwa Mohan Bhatt teaches us several lessons: <br>1. Follow your heart's passion despite criticism. <br>2. Hard work and constant practice are the keys to success. <br>3. Don't be discouraged by failures or negative remarks. <br>4. Innovation and thinking out of the box can lead to greatness. He believed in himself when nobody else did, which is the true mark of a genius.</p><p><strong>Glossary:</strong> Despite - હોવા છતાં, Constant - સતત, Innovation - નવતર પ્રયોગ, Genius - પ્રતિભાસશાળી વ્યક્તિ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Follow your heart'. જો તમે તમારા કામમાં દિલ લગાવશો, તો આખી દુનિયા તમને સલામ કરશે.</p></div>"
+    }
+  ]
+}
