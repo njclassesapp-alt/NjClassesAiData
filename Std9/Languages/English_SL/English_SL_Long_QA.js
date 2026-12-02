@@ -172,3 +172,61 @@ var Std9_English_SL_Long_QA = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "Call of the Hills",
+  "contentType": "મુદ્દાસર અને સવિસ્તર ઉત્તરો (3 અને 4 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Describe Abbu Khan's love for his goats.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Abbu Khan lived a lonely life and treated his goats like his own children. He gave them interesting names like Kalua, Moania, or Gujari. He would feed them the tastiest grass and delicious grains. He spent his entire day talking to them as if they were his family members. Even after losing many goats to the wolf in the hills, he kept bringing new ones because he couldn't live without their company. This shows his deep affection and emotional attachment to his pets.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (L-N-F-T) Remember L-N-F-T: Loved like kids, Named them, Fed them well, Talked all day.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Why was Abbu Khan puzzled and sad after Kalua disappeared?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Abbu Khan was puzzled because he couldn't understand why Kalua would leave him. He provided her with the best food, juicy grass, and lots of love. He wondered why his goats preferred to break the rope and run towards the hills, knowing that a cruel wolf lived there. He felt sad because he felt his love and care were not enough to stop them from choosing a dangerous 'freedom' over a safe 'slavery'.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Freedom vs Food' - અબુ ખાનને સમજાયું નહીં કે પૌષ્ટિક ખોરાક કરતાં બકરીને આઝાદી કેમ વધુ વહાલી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "Write a short note on 'Chandni's Physical Appearance'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Chandni was a young, pretty goat brought by Abbu Khan. She was as white as snow (બરફ જેવી સફેદ). She had two little horns (નાના શીંગડા) and a pair of lovely, bright red eyes (ચમકતી લાલ આંખો). She had a soft fur that Abbu Khan loved to stroke. Her name 'Chandni' means moonlight, which suited her white and glowing appearance. Abbu Khan believed that such a beautiful goat would never leave him.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'W-R-H' Formula: White skin, Red eyes, Horns small.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "Why did Chandni start hating the rope?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> As Chandni grew up, she felt the attraction of the beautiful green hills. She saw the sunlight dancing on the hills and felt the cool breeze. The rope around her neck was a barrier to her freedom. It stopped her from running toward those lovely hills. She lost her interest in the tasty grass and grains provided by Abbu Khan. For her, the rope was a symbol of imprisonment (જેલ), and the hills were a symbol of freedom.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Rope = Prison, Hills = Heaven. આ તફાવત યાદ રાખવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "How did Chandni escape from Abbu Khan’s house?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> When Abbu Khan noticed Chandni’s desire to go to the hills, he tried to stop her by locking her in a small hut. He was so upset that in his hurry, he forgot to close the small window at the back of the hut. Chandni took advantage of this mistake. She used the window as a passage to her freedom and jumped out to reach the hills. This shows her strong determination to be free.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Door locked + Window open = Freedom won.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "Describe Chandni's feelings when she reached the hills.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> When Chandni reached the hills, she was overflowing with joy. She felt as if the big yellow sun was welcoming her. She felt that the tall grass was trying to hug her and the wind was singing a song of welcome. She felt like a child meeting her mother after years of separation. She played on the green slopes and felt that this was the happiest day of her life.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Nature's Welcome - Sun (Welcome), Grass (Hug), Wind (Song).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "Describe the appearance of the wolf as seen by Chandni.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> As the sun set and darkness spread, Chandni saw two burning red eyes and sharp teeth moving towards her. It was the wolf. He was big, greedy, and looked very dangerous. His eyes were glowing in the dark like coals. Compared to the small and delicate Chandni, the wolf was a giant and cruel monster who had killed many goats before.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'B-G-S' - Big, Greedy, Sharp teeth.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "How did Chandni prepare herself to fight the wolf?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Chandni did not run away like a coward. She stood firm on her legs, head slightly bent, and her horns aimed at the wolf. She looked like a brave soldier ready to fight a big enemy. She told herself that success or failure is a matter of luck, but she must fight with all her strength. She decided to face the death bravely instead of being a slave.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Stance of a Soldier - Firm legs + Head bent + Horns aimed.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "Describe the fight between Chandni and the wolf.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The fight began at night and lasted until the morning. It was a battle between a small goat and a big wolf. Chandni fought with great courage, using her horns to defend herself. The wolf was surprised by her bravery. Throughout the night, the moon and stars watched this struggle. By morning, Chandni was covered in blood and fell dead, but she had fought until her last breath.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: All night fight - Small Goat vs Big Wolf - Courage won, Body lost.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "Why did the wise old bird say, 'Chandni is the winner'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> While other birds thought the wolf won because he killed and ate the goat, the wise old bird had a different perspective. He declared Chandni the winner because she chose to fight for her freedom rather than living in a cage. She didn't surrender to the wolf easily. Winning isn't always about staying alive; it's about the courage to stand up for one's rights and freedom. Her spirit was victorious.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Real victory = Courage + Freedom (not just surviving).</p></div>"
+    }
+  ]
+}
