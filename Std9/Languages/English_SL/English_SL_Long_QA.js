@@ -288,3 +288,61 @@ var Std9_English_SL_Long_QA = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "The Night Train at Deoli",
+  "contentType": "મુદ્દાસર અને સવિસ્તર ઉત્તરો (3 અને 4 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Describe the appearance of the girl who was selling baskets at Deoli station.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The girl selling baskets at Deoli station was poor but gracefully attractive. She had a shawl thrown across her shoulders. Her feet were bare and her clothes were old. She had a pale skin, shiny black hair, and dark, searching eyes. She looked very simple yet there was a spark in her personality that attracted the narrator. <br><br><strong>ગુજરાતી સમજૂતી:</strong> છોકરી ગરીબ હતી પણ આકર્ષક હતી. તેણે ખભા પર શાલ ઓઢી હતી, તેના પગ ખુલ્લા હતા અને કપડાં જૂનાં હતાં. તેની ત્વચા નિસ્તેજ હતી અને આંખો કાળી અને શોધક હતી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘P-B-E’ યાદ રાખો - P (Pale skin), B (Bare feet), E (Expressive eyes). આ ત્રણ શબ્દો પરથી આખું પાત્રાલેખન લખી શકાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Describe the narrator's first meeting with the basket-selling girl.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> When the train stopped at Deoli, the narrator saw a girl selling baskets. She came near his window. He bought a basket even though he didn't need one, just to talk to her. They didn't say much, but their eyes met and a silent connection was formed. They just stood there looking at each other for some time until the bell rang and the train started moving.<br><br><strong>ગુજરાતી સમજૂતી:</strong> ટ્રેન દેઓલી રોકાઈ ત્યારે લેખકે ટોપલી વેચતી છોકરીને જોઈ. લેખકને જરૂર નહોતી છતાં તેમણે ટોપલી ખરીદી. તેઓ બહુ બોલ્યા નહીં પણ તેમની નજરો મળી અને એક મૌન સંબંધ બંધાયો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Silent Connection’ - પ્રથમ મુલાકાતમાં વાતચીત ઓછી અને આંખોનો સંપર્ક વધુ હતો તે મુખ્ય મુદ્દો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "Why was the narrator anxious when the train approached Deoli during his second journey?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> During his second journey, the narrator was excited and anxious to see the girl again. He had been thinking about her all through his stay at Dehradun. He was worried whether she would be there at the station or not. He wondered if she would recognize him. His heart began to beat faster as the train entered Deoli station because he was deeply attracted to her.<br><br><strong>ગુજરાતી સમજૂતી:</strong> બીજી મુસાફરી દરમિયાન લેખક છોકરીને જોવા માટે આતુર અને ચિંતિત હતા. તેમને ડર હતો કે તે ત્યાં હશે કે નહીં અને તે તેમને ઓળખશે કે નહીં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘A-E-F’ યાદ રાખો - A (Anxiety), E (Eagerness), F (Fear of missing). આ ત્રણ લાગણીઓ લેખકના મનમાં હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "What did the narrator do when he did not find the girl at Deoli station during his return journey?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> When the narrator did not find the girl, he felt a sudden sense of loss and disappointment. He stepped off the train and walked up and down the platform. He felt very uneasy. He also asked the station master if he knew the girl who sold baskets, but the station master didn't know anything. The narrator felt lonely and sad as the train left the station.<br><br><strong>ગુજરાતી સમજૂતી:</strong> જ્યારે છોકરી ન મળી ત્યારે લેખકને નિરાશા થઈ. તેઓ પ્લેટફોર્મ પર આંટા મારવા લાગ્યા અને સ્ટેશન માસ્ટરને પૂછપરછ કરી, પણ કોઈ માહિતી મળી નહીં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Search & Sadness’ - છોકરી ન મળતા લેખકે કરેલી શોધ (Search) અને તેની નિરાશા (Sadness) પર ભાર મૂકો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Character Sketch of the Narrator (The Author).",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The narrator is a young college student who visits his grandmother in Dehradun every summer. He is romantic, sensitive, and observant. He is easily touched by the simple beauty of a poor girl. He is a dreamer who keeps the memory of the girl alive in his heart. However, he is also hesitant and shy, as he never gathered enough courage to break his journey and find the girl's whereabouts.<br><br><strong>ગુજરાતી સમજૂતી:</strong> લેખક એક યુવાન કોલેજિયન છે. તેઓ સંવેદનશીલ અને પ્રેમાળ છે. તેઓ સપના જોનારા વ્યક્તિ છે, પણ થોડા સંકોચશીલ પણ છે કારણ કે તેઓ ક્યારેય ટ્રેન છોડીને છોકરીને શોધવા રોકાયા નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘R-S-D’ યાદ રાખો - R (Romantic), S (Sensitive), D (Dreamer).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "Why did the narrator never break his journey at Deoli to look for the girl?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The narrator did not break his journey because he was afraid of discovering the painful truth. He preferred to keep the memory of the girl as a beautiful and mysterious dream. He feared that if he searched for her, he might find something disappointing or tragic. He wanted to enjoy the hope and anticipation of seeing her every time he passed through Deoli.<br><br><strong>ગુજરાતી સમજૂતી:</strong> લેખકને ડર હતો કે જો તેઓ તપાસ કરશે તો કદાચ કોઈ દુઃખદ સત્ય સામે આવશે. તેઓ છોકરીની યાદોને એક સુંદર સપનાની જેમ સાચવી રાખવા માંગતા હતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Memory vs Reality’ - લેખક કડવા સત્ય કરતા મીઠી યાદોને (Sweet Memories) પસંદ કરતા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "Describe the second meeting between the narrator and the girl.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> During the second meeting, the girl saw the narrator and smiled. She was pleased that he remembered her. She didn't try to sell him baskets this time. They stood together near the carriage window. They felt a sense of mutual understanding. The narrator held her hand and felt a strong connection, but soon the train started moving, and he had to leave her again.<br><br><strong>ગુજરાતી સમજૂતી:</strong> બીજી મુલાકાતમાં છોકરી લેખકને જોઈને હસી. તે ખુશ હતી કે લેખક તેને ઓળખી ગયા. આ વખતે તેણે ટોપલી વેચવાનો પ્રયત્ન ન કર્યો. લેખકે તેનો હાથ પકડ્યો અને એક આત્મીયતા અનુભવી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Recognition & Smile’ - બીજી મુલાકાત ઓળખાણ અને સ્મિત (Smile) થી ભરેલી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "What is the significance of the station 'Deoli' in the story?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Deoli is a small, lonely station where the train stops for only a few minutes. It is described as having only one platform, a few trees, and a station master’s office. For the narrator, it is not just a station but a place of romance and mystery. It represents a brief moment of beauty in his routine life. The station is the only place where he meets and misses the basket-selling girl.<br><br><strong>ગુજરાતી સમજૂતી:</strong> દેઓલી એક નાનું અને એકલવાયું સ્ટેશન છે. લેખક માટે આ માત્ર સ્ટેશન નથી પણ રોમાંચ અને રહસ્યની જગ્યા છે જ્યાં તેઓ પેલી છોકરીને મળ્યા હતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Lonely but Lovely’ - દેઓલી સ્ટેશન એકલવાયું (Lonely) હતું પણ લેખક માટે પ્રિય (Lovely) હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "How does the narrator describe his feelings as the train leaves Deoli?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Every time the train leaves Deoli, the narrator feels a sense of separation and sadness. He keeps looking out of the window as long as he can see the platform. He watches the girl standing alone until she is lost in the darkness. He feels a strong urge to run back to her, but he continues his journey, carrying her memory and a hope to see her again.<br><br><strong>ગુજરાતી સમજૂતી:</strong> જ્યારે ટ્રેન દેઓલી છોડે છે ત્યારે લેખકને જુદાઈનું દુઃખ થાય છે. જ્યાં સુધી પ્લેટફોર્મ દેખાય ત્યાં સુધી તેઓ બારીની બહાર જોતા રહે છે અને છોકરીની યાદો સાથે પ્રવાસ ચાલુ રાખે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Lingering Look’ - લેખક પ્લેટફોર્મ અદૃશ્ય ન થાય ત્યાં સુધી જોતા રહેતા (Lingering look) હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "What is the central theme of the story 'The Night Train at Deoli'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The central theme of the story is young love, longing, and the beauty of unfinished encounters. It explores how a brief meeting with a stranger can leave a deep impact on one's mind. The story highlights the preference of keeping a romantic mystery alive rather than facing a possibly harsh reality. It's about the sweetness of 'what could have been'.<br><br><strong>ગુજરાતી સમજૂતી:</strong> આ વાર્તાનો મુખ્ય વિષય યુવાન પ્રેમ અને અધૂરી મુલાકાતોનું સૌંદર્ય છે. કોઈ અજાણી વ્યક્તિ સાથેની ટૂંકી મુલાકાત પણ મન પર ઊંડી અસર કરી શકે છે તે અહીં દર્શાવ્યું છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Unfinished Love’ - અધૂરા પ્રેમની સુંદરતા (Beauty of incompleteness) એ આ વાર્તાનો પ્રાણ છે.</p></div>"
+    }
+  ]
+}
