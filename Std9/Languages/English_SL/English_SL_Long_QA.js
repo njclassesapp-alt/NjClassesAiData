@@ -230,3 +230,61 @@ var Std9_English_SL_Long_QA = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "Rani Ki Vav",
+  "contentType": "મુદ્દાસર અને સવિસ્તર ઉત્તરો (3 અને 4 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Who constructed 'Rani Ki Vav'? Why was it constructed?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Rani Ki Vav (The Queen's Stepwell) was constructed by Queen Udaymati. She was the widow of King Bhimdev I, the ruler of Anhilwad Patan. After the death of Bhimdev I, Queen Udaymati took up the project of building this stepwell. The main purpose behind its construction was to solve the problem of water scarcity (પાણીની અછત) faced by the people of Patan. It is a magnificent example of a queen's concern for her subjects.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘U-B-W’ સૂત્ર યાદ રાખો: U-Udaymati, B-Bhimdev I (in memory of), W-Water scarcity (પાણીની સમસ્યા માટે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Give a brief description of the structure and dimensions of Rani Ki Vav.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Rani Ki Vav is an exceptional example of subterranean (ભૂગર્ભ) architecture. It is a seven-storied (સાત માળની) structure. The dimensions of the Vav are as follows:<br>1. Length: 64 meters.<br>2. Width: 20 meters.<br>3. Depth: 27 meters.<br>Each story has narrow corridors (પરસાણ) with beautiful sculptures and carvings on the walls. There are nearly 400 big sculptures of different gods and goddesses in the Vav.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘7-64-20-27’ આ નંબર યાદ રાખો. 7 માળ, 64 લંબાઈ, 20 પહોળાઈ અને 27 ઊંડાઈ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "Why did UNESCO recognize Rani Ki Vav as a World Heritage Site?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> UNESCO recognized Rani Ki Vav as a World Heritage Site in 2014 for several reasons:<br>1. It is a masterpiece (કલાત્મક નમૂનો) of human creative genius.<br>2. It demonstrates exceptional skills in water management and structural design.<br>3. It is one of the largest and most complex (જટિલ) stepwells in India.<br>4. The artistic carvings and the unique way of storing water in an arid (સૂકા) region make it a globally significant monument.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Art + Water’ (કલા અને પાણીનું વ્યવસ્થાપન) = UNESCO Status.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "Describe the different forms of Lord Vishnu found in Rani Ki Vav.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Rani Ki Vav is mainly dedicated to Lord Vishnu. There are many beautiful sculptures showing various avatars (અવતાર) of Vishnu, such as:<br>1. Varaha, Vamana, Narasimha, Ram, Kalki, and Matsya.<br>2. Most of these sculptures depict Lord Vishnu with four arms (ચતુર્ભુજ).<br>3. A very attractive sculpture shows Vishnu reclining on Sheshshaiya (શેષશૈયા - bed of snakes).<br>These carvings display the high level of artistic skill of the sculptors of that era.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Dashavatar Focus’ - વિષ્ણુના દશાવતાર અને શેષશૈયા પર પોઢેલા વિષ્ણુ મુખ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Write a short note on the sculptures of 'Gauri' in the Vav.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Rani Ki Vav features 12 statues of Goddess Gauri together in one place, which is very rare. The names of these 12 Gauris are: Uma, Parvati, Gauri, Lalita, Shriya, Shridhar, Krishna, Maheshwari, Rambha, Savitri, Trishanda, and Totala. Apart from these, there are many other deities like Ganesha, Surya, Shiva, Indra, and Kuber. The presence of all 12 Gauri statues makes this Vav unique in terms of religious architecture.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘12 Gauri’ - ગૌરીના 12 સ્વરૂપો એકસાથે એટલે રાણી કી વાવની ખાસિયત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "What is unique about the 'Apsaras' sculptures in the Vav?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> There are nearly 800 sculptures in Rani Ki Vav, including a large number of Apsaras (અપ્સરાઓ). These Apsaras are shown in various moods and expressions. They reflect a wide range of human emotions (માનવીય સંવેદનાઓ). The sculptors have presented these figures with great detail, showing different styles of clothing and ornaments. It adds to the aesthetic (સૌંદર્યલક્ષી) value of the monument.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘800 Moods’ - 800 મૂર્તિઓ અને વિવિધ ભાવ-ભંગિમાઓ યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "How did the Vav remain preserved for centuries?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Rani Ki Vav was buried (દટાયેલી) under the earth for almost seven centuries. It was hidden due to floods in the River Saraswati and then the disappearance (લુપ્ત થવું) of the river. The layers of silt (કાંપ) protected the sculptures from natural wear and tear. It remained hidden until the Archaeological Survey of India (ASI) started excavation work in the late 1980s to uncover this masterpiece.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Saraswati Silt’ - સરસ્વતી નદીનો કાંપ જ આ વાવનું સુરક્ષા કવચ બન્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "Explain the role of the Archaeological Survey of India (ASI) in preserving Rani Ki Vav.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The ASI has taken great care to preserve (જાળવણી) Rani Ki Vav. They carried out the excavation (ઉત્ખનન) very carefully to ensure that the delicate carvings were not damaged. In 2013, the ASI nominated this Vav for the World Heritage List. They manage the site, provide security, and maintain the structural integrity (મજબૂતી) of the monument so that future generations can witness this architectural wonder.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘ASI = Shield’ - ASI એ વાવને શોધી અને તેને વિશ્વ સ્તરે સન્માન અપાવ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "What does the Vav tell us about the social and religious life of the Solanki era?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The Vav reflects that people of the Solanki era were very religious and artistic. The carvings of Vishnu, Shiva, Gauri, and other gods show their deep faith. The construction of a massive stepwell for public use shows that kings and queens cared for the welfare (કલ્યાણ) of their subjects. It also proves that architecture was highly developed during that period, focusing on both beauty and utility (ઉપયોગિતા).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘Faith + Welfare’ - ધર્મ અને પ્રજાકલ્યાણ બંનેનો સંગમ એટલે રાણી કી વાવ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "Write a note on the 'Dashavatar' sculptures in the Vav.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The Dashavatar (ten incarnations) of Lord Vishnu are beautifully depicted in Rani Ki Vav. These include Varaha, Vamana, Narasimha, Ram, Parshuram, Krishna, Buddha, and Kalki. These sculptures are found on various levels of the Vav. Each sculpture is carved with minute details and ornaments, making them look lifelike. The Dashavatars signify the protection of the world by the divine in different eras.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘10 Avatars’ - વિષ્ણુના દસ અવતારોની જીવંત કલા એટલે દશાવતાર શિલ્પો.</p></div>"
+    }
+  ]
+}
