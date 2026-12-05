@@ -346,3 +346,61 @@ var Std9_English_SL_Long_QA = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "Adolescents Speak",
+  "contentType": "મુદ્દાસર અને સવિસ્તર ઉત્તરો (3 અને 4 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "What is Jignesh’s problem? What advice does Mr. Bakshi give him regarding goal setting?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Jignesh’s problem is a lack of self-confidence (આત્મવિશ્વાસનો અભાવ). He feels that he cannot follow the timetable he prepares, which leads to a sense of failure. <br><br>Mr. Bakshi advises him not to plan for a long period like a whole month. He suggests that Jignesh should plan for only one day and try to follow it. He says, 'Be realistic' (વાસ્તવિક બનો). One should not set goals that are too difficult to achieve at once. Planning for short periods builds confidence when the tasks are completed.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Jignesh = 'No Confidence' + 'Too big timetable'. Solution: 'One Day Plan' + 'Realistic approach'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Describe Dilshad’s problem and the solution suggested by Dr. Shah.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Dilshad is from Devgadh Baria. Her problem is pimples (ખીલ) on her face. She has applied various creams, but nothing has worked, which makes her feel depressed. <br><br>Dr. Shah advises her not to worry too much. He explains that pimples are common at the age of adolescence (તરુણાવસ્થા). He tells her not to get carried away by advertisements (જાહેરાતોથી ભરમાવું નહીં) of various creams. Instead, he suggests seeing a skin specialist (ચામડીના નિષ્ણાત) if needed and maintaining natural hygiene rather than applying many chemicals.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Dilshad = 'Pimples' + 'Cream side effects'. Advice: 'Don't worry' + 'Avoid Ads' + 'Natural skin care'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "How did Antim get the habit of chewing gutkha and what advice was given to him to quit?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Antim started chewing gutkha two years ago because his friends chewed it. Slowly, it became a habit, and now his teeth are spoiled (દાંત બગડી ગયા છે). He wants to get rid of this addiction. <br><br>Mr. Bakshi advises him to keep his mind engaged (મનને વ્યસ્ત રાખવું). Whenever he feels the urge to chew gutkha, he should eat fruits, chew cardamom (એલચી), or ginger (આદુ). He should also engage in hobbies like reading newspapers, listening to music, or talking to friends. This way, the mind will be diverted from the addiction.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Antim = 'Gutkha' + 'Spoiled teeth'. Solution: 'Divert Mind' + 'Healthy alternatives (Fruits/Elchi)' + 'Hobbies'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "Explain the myth and reality regarding HIV/AIDS mentioned by the anonymous caller.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> An anonymous caller (અજ્ઞાત ફોન કરનાર) asks if a person can get HIV by donating blood (રક્તદાન કરવાથી) to an HIV patient. <br><br>Mr. Bakshi clarifies that this is a myth. It is absolutely safe to donate blood to an HIV patient because the instruments and needles used for blood donation are always sterilized and new (નવી અને જંતુરહિત સોય). One cannot get HIV by donating blood. However, the patient's blood is not taken if it is infected, but the donor remains safe.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Myth: 'Blood donation = HIV'. Reality: 'Sterilized needles' = 'Total Safety'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Write a short note on: The Role of Counselors in 'Adolescents Speak'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> In this chapter, Mr. Bakshi and Dr. Shah play the role of guides for teenagers. They provide a 'Video Conference' platform where students can express their hidden fears. <br><br>The counselors are patient, non-judgmental, and practical. They don't just give lectures but provide logical solutions. For Jignesh, they gave a planning strategy; for Dilshad, they gave medical clarity; and for Antim, they gave a psychological trick to quit addiction. Their role is to help adolescents navigate through the 'confusing years' of life with confidence.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Counselors = 'Bakshi & Shah' + 'Logical solutions' + 'Confidence boosters'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "Why does Jignesh feel that he lacks self-confidence? How does it affect him?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Jignesh lacks self-confidence because he sets over-ambitious goals (ખૂબ ઊંચા લક્ષ્યો). He prepares a monthly timetable but fails to follow it even for a day. This frequent failure makes him feel that he is 'good for nothing'. <br><br>This affects his mental peace. He feels depressed (નિરાશ) and starts doubting his own abilities. This 'indecisiveness' (અનિર્ણાયકતા) is the main reason for his lack of confidence, as explained by Mr. Bakshi.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Jignesh's Cycle: 'Over-ambition' -> 'Failure to follow' -> 'Depression' -> 'Low Confidence'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "What advice is given to the student who is afraid of HIV?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> A student is worried about getting HIV. Mr. Bakshi and Dr. Shah explain that HIV is not spread by sharing food, clothing, or looking after an HIV patient (સાથે જમવાથી કે સેવા કરવાથી HIV ફેલાતો નથી). <br><br>They clarify that there is only one way to stay safe from HIV: 'By knowing the facts' and avoiding infected needles or unsafe practices. They encourage the students to treat HIV patients with dignity and not to fear casual contact.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): HIV Safety = 'Facts' + 'No fear of casual contact' + 'Safe practices'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "What is the importance of 'Self-shredding' or 'Self-discipline' as discussed in Jignesh's case?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> In the context of Jignesh, self-discipline means sticking to the plan. Mr. Bakshi emphasizes that 'Self-confidence comes from following the goals we set'. <br><br>If Jignesh follows a one-day plan successfully, it will boost his morale. This small success will lead to a habit of discipline. Therefore, instead of being a prisoner of a long-term impossible timetable, one should practice being 'True to oneself' (પોતાની જાત પ્રત્યે વફાદાર રહેવું) for short-term achievable tasks.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Discipline = 'Small tasks' + 'Daily success' = 'Boosted Confidence'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "How can hobbies help in overcoming bad habits according to the chapter?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Hobbies act as a powerful tool to divert the mind (મનનું ડાયવર્ઝન). When Antim wanted to quit gutkha, the counselor suggested that he should fill his free time with activities he loves. <br><br>Engaging in hobbies like reading, music, or sports keeps the brain occupied. When the mind is busy with constructive work (રચનાત્મક કાર્ય), the craving (તલપ) for bad habits like chewing tobacco or gutkha gradually decreases. Hobbies provide a healthy 'replacement' for the addiction.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Empty mind = House of habits. Busy mind (Hobbies) = Exit of habits.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "What is the concluding message of the video conference 'Adolescents Speak'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The concluding message of the conference is that adolescents should not hide their problems. They should speak out and seek guidance from experts. <br><br>The conference ends with the slogan 'Good bye and wish you a bright future'. It teaches students that every problem—whether physical (pimples), mental (confidence), or social (addiction)—has a logical solution. The key is to be realistic, stay informed, and stay away from myths.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Message = 'Speak Up' + 'Seek Help' + 'Be Realistic' = 'Bright Future'.</p></div>"
+    }
+  ]
+}
