@@ -1,0 +1,44 @@
+name: Std 7 MCQ & Jodaka Formatter Agent
+
+on:
+  workflow_dispatch:
+  # જો દર ૨ કલાકે ઓટોમેટિક ૩-૩ પ્રકરણ પૂરા કરાવવા હોય તો નીચેની બે લાઇન આગળથી # હટાવી દેવો:
+  # schedule:
+  #   - cron: '30 */2 * * *'
+
+concurrency:
+  group: std7-formatter-lock
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  format-std7-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install AI Libraries
+        run: pip install google-genai
+
+      - name: Run Std 7 Formatter Agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python edit_std7_agent.py
+
+      - name: Save Formatted Data Safely
+        run: |
+          git config --global user.name "NJ-Formatter-Bot"
+          git config --global user.email "bot@njclasses"
+          git pull --rebase origin main
+          git add .
+          git commit -m "Format Std7 MCQ & Jodaka to standard structure [skip ci]" || echo "No changes to commit"
+          git push
+          
