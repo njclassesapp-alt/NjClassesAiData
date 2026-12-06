@@ -462,3 +462,61 @@ var Std9_English_SL_Long_QA = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "Friendship Never Dies",
+  "contentType": "મુદ્દાસર અને સવિસ્તર ઉત્તરો (3 અને 4 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Write a character sketch of Sudama based on the chapter.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sudama was a poor Brahmin and a childhood friend of Lord Krishna. He lived a very simple and miserable life due to extreme poverty (ગરીબી). Despite his condition, he was a man of great self-respect and deep devotion (ભક્તિ). He did not want to ask Krishna for any material help. He wore torn clothes and walked barefoot to Dwarka. His character shows that true friendship is not based on wealth but on pure love and mutual respect.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Sudama માટે 'P-S-D' યાદ રાખો: P-Poor, S-Simple, D-Devoted.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Describe the emotional meeting between Krishna and Sudama at Dwarka.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> When Krishna heard that his childhood friend Sudama was at the palace gate, he rushed out barefoot (ખુલ્લા પગે) to meet him. He did not care about his status as a King. He hugged Sudama tightly with tears of joy in his eyes. He took Sudama inside the palace, washed his feet with his own hands, and treated him with great honor. This meeting proves that status does not matter in true friendship.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ ઉત્તર માટે 'B-H-T' સૂત્ર યાદ રાખો: B-Barefoot, H-Hug, T-Tears.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "What was the significance of the 'Parched Rice' (Poha) brought by Sudama?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sudama’s wife had given him a small bundle of parched rice (પૌંઆ) as a gift for Krishna. Sudama was hesitant (અચકાતો હતો) to give such a poor gift to a King. However, Krishna noticed it and snatched the bundle. He ate it with great delight, saying it was the most delicious gift. This shows that God and true friends value the love behind the gift, not the cost of the gift.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Gift over Price' - ભેટની કિંમત નહીં પણ ભાવ મહત્વનો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "How did Krishna help Sudama without being asked?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sudama spent a few days in Dwarka but never asked Krishna for any money or help because of his self-respect. When he returned to his village, he could not find his old hut (ઝૂંપડી). Instead, he saw a magnificent palace. His family was dressed in royal clothes. Krishna had understood Sudama's silent needs and turned his poverty into prosperity (સમૃદ્ધિ) through divine power.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Silent Help' - સાચો મિત્ર કહ્યા વગર દુઃખ સમજી જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Why were the gatekeepers of Dwarka surprised to see Sudama?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The gatekeepers (દ્વારપાળો) were surprised because Sudama looked like a very poor beggar. He was wearing torn clothes, had a lean body, and was covered in dust. He claimed to be the best friend of their King, Lord Krishna. They could not believe that a King like Krishna could have such a miserable-looking person as a friend. However, they were even more shocked when they saw the King's reaction.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Look vs Reality' - દેખાવ ગરીબ પણ સંબંધ અમીર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "Write a note on the theme of 'Friendship Never Dies'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The theme of the chapter is the eternal (શાશ્વત) nature of true friendship. It teaches us that time, distance, and social status cannot change the bond of true friends. Krishna was a King and Sudama was a poor Brahmin, yet their love remained the same as it was in Sandipani Rishi's Ashram. It emphasizes that loyalty and purity of heart are the foundations of friendship.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Theme માટે 'E-E-E' યાદ રાખો: Eternal, Equal, Emotional.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "How did Sudama's wife play an important role in this story?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sudama's wife was the one who encouraged (પ્રેરણા આપી) him to go and meet Krishna. She knew about their childhood friendship. She was worried about their children's hunger and believed that Krishna, being kind, would definitely help them. She even borrowed parched rice from the neighbors so Sudama wouldn't go empty-handed. Her faith led to the family's salvation from poverty.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Wife’s Faith' - પત્નીની શ્રદ્ધા જ સુદામાને દ્વારકા લઈ ગઈ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "Describe the lifestyle of Krishna as a King of Dwarka.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Lord Krishna lived in a grand golden palace in Dwarka. He was surrounded by wealth, luxury, and many servants. He was a powerful and respected King. However, despite this royal lifestyle (શાહી જીવનશૈલી), he remained humble and grounded. He never forgot his past and his humble friends from the ashram, which shows his great character.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Royal yet Humble' - રાજા હોવા છતાં નમ્ર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "What lesson does the story of Krishna and Sudama teach the modern world?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> This story teaches us that we should value people based on their heart, not their bank balance. In the modern world, people often make friends for personal gain (સ્વાર્થ). But Krishna and Sudama's story teaches us 'Selfless Love'. It also teaches us to help our friends in need without making them feel small or obligated.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Value the Soul, not the Gold'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "Why did Sudama hesitate to show the bundle of parched rice to Krishna?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sudama hesitated because he felt embarrassed (શરમ અનુભવતો હતો). He saw the immense wealth of Krishna's palace and compared it with the simple, dry parched rice he had brought in a torn cloth. He thought such a small and cheap gift was not worthy of a great King like Krishna. He tried to hide it behind his back out of modesty.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Hesitation = Poverty vs Royalty'.</p></div>"
+    }
+  ]
+}
