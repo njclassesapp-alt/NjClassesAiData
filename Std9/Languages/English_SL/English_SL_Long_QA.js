@@ -520,3 +520,61 @@ var Std9_English_SL_Long_QA = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "Ecology for Peace",
+  "contentType": "મુદ્દાસર અને સવિસ્તર ઉત્તરો (3 અને 4 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Explain the vision of the sage from Atharva Veda about the whole world being a 'nest'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The sage of the Atharva Veda gives us a beautiful vision of the world. He says, 'Vishwa Needam', which means the whole world is a single nest. Just as birds from different places come together and live peacefully in one nest, all human beings and living creatures should live together on this earth. The idea is that the world is not divided by borders, but it is one big family where everyone shares the same resources and lives in harmony. This vision promotes global unity and peace.<br><br><strong>ગુજરાતી ભાવાર્થ:</strong> અથર્વવેદના ઋષિ વિશ્વને એક 'માળો' ગણાવે છે. પક્ષીઓ જેમ માળામાં હળીમળીને રહે છે તેમ આપણે પણ વિશ્વમાં એક પરિવાર તરીકે રહેવું જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Needam = Nest = Unity'. વિશ્વ એક માળો છે, જ્યાં બધા જ જીવોએ હળીમળીને રહેવાનું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "What does the Shanti Mantra pray for in terms of environment?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The Shanti Mantra from the Vedas is a universal prayer for peace in the entire universe. It prays for peace in:<br>1. The sky (Dyaus) and the space (Antariksha).<br>2. The earth (Prithvi) and the waters (Apah).<br>3. The plants (Oshadhayah) and the trees (Vanaspatayah).<br>The mantra seeks that everything in nature should be in its natural and peaceful state. If nature is disturbed, human life will also be disturbed. Therefore, protecting the environment is the first step towards global peace.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'P-W-P' યાદ રાખો - Plants, Water, Peace. જો કુદરતના તત્વો શાંત હશે તો જ માનવ શાંત રહેશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "Explain the concept of 'Vasudhaiva Kutumbakam' as mentioned in the chapter.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'Vasudhaiva Kutumbakam' is a Sanskrit phrase which means 'The whole world is one family'. This lesson emphasizes that we are all part of one ecology. Our Vedas teach us that we should not only think about our own country or religion but about the welfare of the entire world. This includes not just humans, but also animals, birds, and plants. When we treat the world as a family, there will be no wars, no hatred, and no destruction of nature.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): World = Family. વસુધા (ધરતી) + એવ (જ) + કુટુંબકમ્ (પરિવાર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "Why should we look at all beings with a 'friendly eye'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The sage prays, 'May all beings look at me with a friendly eye (Mitrasya Chakshusha)'. This means we should live without fear of others and others should not fear us. When we have a friendly attitude towards animals and nature, we stop exploitng them. Peace is only possible when there is mutual respect and love among all living creatures. Friendship removes the feeling of 'mine' and 'thine', leading to a balanced ecology.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Friendly Eye = No Fear'. જ્યારે આપણે બધાને મિત્ર માનીશું ત્યારે દુશ્મનાવટ અને ડર દૂર થશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "What is the relationship between 'Man' and 'Nature' according to the Vedas?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> According to the Vedas, the relationship between man and nature is like a mother and a son. The Shanti Mantra says, 'Mata Bhumih Putroham Prithivyah' (The Earth is my mother and I am her son). This shows deep respect for the environment. A son never destroys his mother; instead, he protects her. Similarly, humans should not pollute or destroy the earth but should live as responsible children of Mother Nature.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Earth = Mother & Human = Son. માતાનું રક્ષણ એ પુત્રની ફરજ છે, તેમ ધરતીનું રક્ષણ આપણી ફરજ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "Explain: 'Sam No Astu Dvipade Sam Catuspade'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> This Vedic prayer asks for peace and happiness for all. 'Dvipade' refers to two-legged beings (humans) and 'Catuspade' refers to four-legged beings (animals). The prayer teaches us that human peace is incomplete without the peace of animals. We should wish for the well-being of all creatures. If animals are suffering or becoming extinct, the balance of ecology is broken, which eventually affects human survival.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 2 (Humans) + 4 (Animals) = Happiness for ALL. બધા જ જીવો સુખી થાય તેવી પ્રાર્થના.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "How does the lesson 'Ecology for Peace' connect environmental protection with world peace?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The lesson explains that 'Ecology' is the science of the relationship between living things and their environment. If we destroy forests, pollute water, and kill animals, we create an imbalance. This imbalance leads to natural disasters and scarcity of resources, which causes wars. Thus, true peace (Shanti) can only be achieved if we protect our ecology. Peace is not just the absence of war; it is a state where everything in nature is in harmony.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Better Ecology = Better Peace. પર્યાવરણની જાળવણી એ જ શાંતિનો રસ્તો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "What is the message of the verse that says 'May the earth be peaceful, may the water be peaceful'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> This verse is a deep prayer for environmental stability. When the sage prays for the 'peace of water', he means that water should remain pure and flow naturally. When he prays for the 'peace of earth', he means the soil should be fertile and not eroded. This poetic expression tells us that every element of nature has its own 'peace'. Human greed should not disturb this peace by polluting or over-exploiting these resources.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Peace = Pure (શુદ્ધતા). કુદરતી તત્વોની શુદ્ધતા જાળવવી એ જ તેમની શાંતિ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "What is 'The Unity of Life' as described in the chapter?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The 'Unity of Life' means that the same life force or soul flows through all living beings. Whether it is a small insect, a giant elephant, or a human being, everyone is interconnected. If one part of this life chain is hurt, the whole system suffers. The Vedas teach us to see ourselves in others. This realization stops us from being violent and encourages us to live in peace with all forms of life.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): One Soul, Many Bodies. આત્મા એક છે, રૂપો અનેક છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "Discuss the relevance of ancient Vedic wisdom in today's world of pollution and climate change.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Today, the world is facing global warming, pollution, and extinction of species. The ancient Vedic wisdom of 'Ecology for Peace' is more relevant now than ever. It teaches us that humans are not masters of the earth, but part of it. The Shanti Mantras remind us to respect nature. If we follow the Vedic path of 'Vasudhaiva Kutumbakam' and 'Non-violence towards nature', we can solve modern problems like climate change and live in a peaceful world.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Old Wisdom = New Solution. પ્રાચીન જ્ઞાનથી આધુનિક સમસ્યાઓ ઉકેલી શકાય છે.</p></div>"
+    }
+  ]
+}
