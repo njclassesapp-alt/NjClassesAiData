@@ -314,3 +314,161 @@ var Std9_English_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "Mohan's Veena",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Give the Synonym (સમાન અર્થ) of the word: 'Passion'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Ardent love / Strong desire / Zeal (તીવ્ર ઈચ્છા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'P' for Passion and 'P' for 'Prabal' (પ્રબળ) ઈચ્છા - આ રીતે યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Give the Synonym of the word: 'Determined'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Resolute / Firm (દ્રઢ નિશ્ચયી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Determine' માં 'Term' આવે છે, જે લાંબા સમય સુધી 'ટકી રહેવાનો' નિર્ધાર સૂચવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "Give the Synonym of the word: 'Depressed'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Sad / Unhappy / Dejected (ઉદાસ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે મન 'Press' (દબાઈ) જાય ત્યારે માણસ 'Depressed' (ઉદાસ) થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "Give the Synonym of the word: 'Melodious'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Musical / Sweet-sounding (મધુર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Melody' ચોકલેટ મધુર હોય છે, તેમ Melodious અવાજ પણ મધુર હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Give the Synonym of the word: 'Incorporate'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Include / Combine (સમાવેશ કરવો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'In' એટલે અંદર લેવું (સમાવવું). Mohan wanted to 'Incorporate' Western guitar with Indian Veena.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "Give the Synonym of the word: 'Dedicate'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Devote (અર્પણ કરવું/સમર્પિત કરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'D' for Dedicate and 'D' for Devote - બંનેનો અર્થ ભક્તિભાવથી અર્પણ કરવું થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "Give the Synonym of the word: 'Talent'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Natural ability / Gift (કુદરતી બક્ષિસ/કસબ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Talent એટલે અંદર રહેલું 'તત્વ' (કુદરતી આવડત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "Give the Synonym of the word: 'Perform'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Play / Present / Recite (રજૂ કરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સ્ટેજ પર જે 'Form' (દેખાવ) બતાવે તેને 'Perform' કર્યું કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "Give the Antonym (વિરોધી અર્થ) of: 'Famous'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Unknown / Infamous (અજાણ્યું/બદનામ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Famous' માંથી 'F' કાઢી 'Un' લગાવો તો 'Unknown' (અજાણ્યું) થઈ જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "Give the Antonym of: 'Accept'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Reject / Refuse (અસ્વીકાર કરવો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Accept = અંદર લેવું, Reject = રદ કરવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "Give the Antonym of: 'Success'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Failure (નિષ્ફળતા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'S' for Success, 'F' for Failure. (પાસ vs નાપાસ જેવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "Give the Antonym of: 'Support'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Oppose (વિરોધ કરવો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સપોર્ટ એટલે ટેકો, ઓપોઝ એટલે પપ્પોઝ (વિરોધ) - રમૂજમાં યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "Give the Antonym of: 'Natural'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Artificial (કૃત્રિમ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કુદરતી (Natural) vs બનાવટી (Artificial).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "Give the Antonym of: 'Deep'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Shallow (છીછરું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Deep એટલે ઉંડુ, Shallow એટલે ઉપરછલ્લું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "Give the Antonym of: 'Classical'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Modern (આધુનિક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Classical એટલે શાસ્ત્રીય/જૂનું, Modern એટલે નવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "Give the Antonym of: 'Appreciate'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Criticize (ટીકા કરવી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વખાણ (Appreciate) vs વાંક કાઢવો (Criticize).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "Choose the Correct Spelling: (A) Inshtrument (B) Instrument (C) Instroment",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> (B) Instrument (સાધન/વાજિંત્ર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): In + stru + ment. ત્રણ ટુકડામાં યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "Choose the Correct Spelling: (A) Guitar (B) Gitar (C) Guiter",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> (A) Guitar</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GUI-TAR. યાદ રાખો કે G પછી 'U' ફરજિયાત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "Choose the Correct Spelling: (A) Tecknique (B) Technic (C) Technique",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> (C) Technique (તકનીક/પદ્ધતિ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): TECH + NIQUE. છેલ્લે 'QUE' આવે છે તે ખાસ જુઓ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "Choose the Correct Spelling: (A) Performance (B) Performence (C) Parformance",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> (A) Performance</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Per-form-ance. અંતે 'ANCE' આવે છે, 'ENCE' નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "Choose the Correct Spelling: (A) Musician (B) Muzician (C) Musicien",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> (A) Musician</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Music + ian = Musician.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "Choose the Correct Spelling: (A) Clasical (B) Classical (C) Classikal",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> (B) Classical</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Class + i + cal. બે 'S' (Double S) આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "Give the meaning of the Idiom/Phrase: 'Heart and soul'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> With all efforts / Completely (પૂરેપૂરી તાકાત કે લગનથી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દિલ (Heart) અને આત્મા (Soul) બંને લગાડી દેવા એટલે 'જી-જાનથી' મહેનત કરવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "Give the meaning of the Phrase: 'Moved to tears'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> To become very emotional (ગળગળા થઈ જવું / રડવું આવી જવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આંખ સુધી આંસુ (Tears) આવી જાય તેટલું ભાવુક થઈ જવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "Give the meaning of the Phrase: 'In course of time'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Eventually / Over a period of time (સમય જતાં)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેમ સમયનો 'Course' (પ્રવાહ) આગળ વધે તેમ - એટલે કે સમય જતાં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "Give the meaning of the Phrase: 'Give up'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> To stop doing something / To quit (છોડી દેવું / હાર માની લેવી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Mohan did NOT give up. હાર માનીને 'ઉપર' હાથ કરી દેવા (શરણાગતિ) - Give up.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "Give One Word for: 'A person who plays a musical instrument'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Musician / Instrumentalist (સંગીતકાર/વાદક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Instrument + alist = જે સાધન વગાડવામાં નિષ્ણાત હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "Give One Word for: 'A performance given by one person'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Solo (એકલ પ્રદર્શન)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Solo' એટલે 'Single' (એકલો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "Give One Word for: 'Something handed down from ancestors'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> Heritage / Legacy (વારસો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Mohan inherited his musical 'Heritage' (વારસો) from his family.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "Give the meaning of: 'Express'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>Answer:</strong> To state or show feelings (વ્યક્ત કરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Ex' એટલે બહાર લાવવું, તમારા વિચારોને બહાર (Express) લાવવા.</p></div>"
+    }
+  ]
+}
