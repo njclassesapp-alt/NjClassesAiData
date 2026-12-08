@@ -630,3 +630,161 @@ var Std9_English_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "Rani Ki Vav",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "1",
+      "question": "Find the synonym of the word 'Magnificent' from the lesson.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Splendid (ભવ્ય)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Magni' એટલે મોટું અથવા ભવ્ય. પાઠમાં વાવની વિશાળતા માટે આ શબ્દ વપરાયો છે.</p></div>"
+    },
+    {
+      "questionNumber": "2",
+      "question": "What is the antonym of the word 'Ancient'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Modern (આધુનિક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Ancient એટલે પ્રાચીન (જૂનું), Modern એટલે નવું (આધુનિક). A થી M યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "3",
+      "question": "Give one word for: 'A person who studies human history through excavations'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Archaeologist (પુરાતત્વશાસ્ત્રી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Archaeo' એટલે જૂનું અને 'Logist' એટલે ભણનાર. જૂની વસ્તુઓનો અભ્યાસ કરનાર.</p></div>"
+    },
+    {
+      "questionNumber": "4",
+      "question": "Identify the correct spelling of the word related to building design.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Architecture (સ્થાપત્યકલા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Archi + tecture. સ્પેલિંગ યાદ રાખવા માટે Archi (આર્કી) અને Tecture (ટેકચર) એમ બે ભાગ પાડો.</p></div>"
+    },
+    {
+      "questionNumber": "5",
+      "question": "What is the synonym of 'Heritage'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Legacy (વારસો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Heritage એટલે વડીલો તરફથી મળેલી અમૂલ્ય ભેટ. UNESCO હંમેશા Heritage સાઇટ જાહેર કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "6",
+      "question": "Give the opposite word of 'Complex'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Simple (સરળ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Complex એટલે અટપટું. વાવની કોતરણી Complex છે, જ્યારે સાદું ચિત્ર Simple હોય.</p></div>"
+    },
+    {
+      "questionNumber": "7",
+      "question": "Find the synonym of 'Preserve' from the text.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Conserve / Protect (સાચવવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Pre-serve એટલે અગાઉથી રક્ષણ કરવું. વાવને સાચવવા ASI પ્રયત્ન કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "8",
+      "question": "Give one word for: 'A well with steps leading down to it'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Step-well (વાવ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Step (પગથિયા) + Well (કૂવો) = Stepwell. પગથિયા વાળો કૂવો એટલે વાવ.</p></div>"
+    },
+    {
+      "questionNumber": "9",
+      "question": "What is the meaning of 'Masterpiece'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> An outstanding work of art (શ્રેષ્ઠ કલાત્મક કૃતિ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Master (નિષ્ણાત) દ્વારા બનાવાયેલ Piece (નમૂનો). રાણીની વાવ એ સ્થાપત્યનો Masterpiece છે.</p></div>"
+    },
+    {
+      "questionNumber": "10",
+      "question": "Antonym of 'Beautiful'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Ugly (કદરૂપું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સુંદરનું વિરોધી કદરૂપું થાય, જે પાઠમાં મૂર્તિઓની સુંદરતાના સંદર્ભમાં યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "11",
+      "question": "What does 'Sanctioned' mean in the lesson?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Formally approved (મંજૂર કરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ સંસ્થા (જેમ કે UNESCO) કોઈ યાદી મંજૂર કરે, ત્યારે Sanction શબ્દ વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "12",
+      "question": "Choose the correct spelling of the figures carved in stone.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sculpture (શિલ્પકૃતિ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): S-C-U-L-P-T-U-R-E. 'Sculp' (સ્કલ્પ) યાદ રાખો એટલે સ્પેલિંગ આવડી જશે.</p></div>"
+    },
+    {
+      "questionNumber": "13",
+      "question": "Find the synonym of 'Delightful'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Enchanting / Charming (મનમોહક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Delight એટલે આનંદ. જે જોઈને મન ખુશ થાય તે Delightful.</p></div>"
+    },
+    {
+      "questionNumber": "14",
+      "question": "Give the meaning of the idiom: 'Nominated for'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Formally suggested for a prize or position (નામ સૂચવવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈ એવોર્ડ માટે નામ મોકલવું એટલે Nominate કરવું. રાણીની વાવ વર્લ્ડ હેરિટેજ માટે Nominate થઈ હતી.</p></div>"
+    },
+    {
+      "questionNumber": "15",
+      "question": "What is the antonym of 'Unique'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Common / Ordinary (સામાન્ય)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Unique એટલે અજોડ, જેવું બીજું કોઈ નથી. Common એટલે જે બધે જોવા મળે.</p></div>"
+    },
+    {
+      "questionNumber": "16",
+      "question": "One word for: 'Something that is handed down from the past'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Heritage (વારસો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આપણને આપણા પૂર્વજો પાસેથી જે મળે તે Heritage.</p></div>"
+    },
+    {
+      "questionNumber": "17",
+      "question": "Find the word from the chapter which means 'Very large'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Massive (વિશાળ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Mass એટલે જથ્થો. ખૂબ મોટા કદ માટે Massive વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "18",
+      "question": "Correct the spelling: 'Archeology'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Archaeology</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Arch' + 'aeo' + 'logy'. વચ્ચે 'ae' લખવાનું ભૂલતા નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "19",
+      "question": "Synonym of 'Recognized'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Identified / Acknowledged (ઓળખ મેળવી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Recognize એટલે ઓળખવું. UNESCO એ વાવની કિંમત Recognize કરી.</p></div>"
+    },
+    {
+      "questionNumber": "20",
+      "question": "What is the meaning of 'Sculptor'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> An artist who makes sculptures (શિલ્પી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Sculpture એટલે શિલ્પ અને Or એટલે કરનાર. મૂર્તિ બનાવનાર કલાકાર.</p></div>"
+    },
+    {
+      "questionNumber": "21",
+      "question": "Antonym of 'Vanish'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Appear (દેખાવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Vanish એટલે અદ્રશ્ય થવું (જેમ ડાઘ Vanish પાવડરથી થાય). Appear એટલે સામે આવવું.</p></div>"
+    },
+    {
+      "questionNumber": "22",
+      "question": "Synonym of 'Marvel'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Wonder (અજાયબી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Marvel' મુવીઝની જેમ જે અદ્ભુત હોય તે 'Wonder'.</p></div>"
+    },
+    {
+      "questionNumber": "23",
+      "question": "Meaning of 'Exquisite' in the chapter.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Extremely beautiful and delicate (અતિ સુંદર અને નાજુક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Exquisite એટલે શ્રેષ્ઠ કોટિની સુંદરતા. વાવની કોતરણી માટે આ શબ્દ યોગ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "24",
+      "question": "Give the opposite of 'Major'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Minor (ગૌણ / નાનું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Major એટલે મોટું/મુખ્ય, Minor એટલે નાનું. આ શબ્દો સંખ્યા કે મહત્વ માટે વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "25",
+      "question": "One word for: 'The study of the art and science of building'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Architecture (સ્થાપત્ય)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મકાન કે સ્મારક બનાવવાની કળા એટલે Architecture.</p></div>"
+    },
+    {
+      "questionNumber": "26",
+      "question": "Find the meaning of 'Buried' as per the lesson.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Covered with earth/silt (દટાઈ ગયેલું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સરસ્વતી નદીના પૂરને કારણે વાવ વર્ષો સુધી કાદવ નીચે Buried (દટાયેલી) રહી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "27",
+      "question": "What is the synonym of 'Approval'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sanction / Acceptance (મંજૂરી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Approve કરવું એટલે હા પાડવી. વાવને UNESCO એ Approval આપ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "28",
+      "question": "Meaning of the word 'Intricate'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Very detailed or complicated (ઝીણવટભર્યું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Intricate carving એટલે એવી કોતરણી જેમાં ખૂબ નાની-નાની વિગતો હોય.</p></div>"
+    },
+    {
+      "questionNumber": "29",
+      "question": "Identify the opposite of 'Depth'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Height (ઊંચાઈ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Depth એટલે ઊંડાઈ (વાવની નીચે તરફ), Height એટલે ઊંચાઈ (ઉપર તરફ).</p></div>"
+    },
+    {
+      "questionNumber": "30",
+      "question": "Complete the phrase used in the lesson: 'Masterpiece of ______'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Architecture (સ્થાપત્યનો નમૂનો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠની શરૂઆતમાં જ 'Masterpiece of architecture' શબ્દસમૂહ આપ્યો છે.</p></div>"
+    }
+  ]
+}
