@@ -472,3 +472,161 @@ var Std9_English_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "Call of the Hills",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "Question 1",
+      "question": "Find the synonym of the word 'Gloomy'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sad / Unhappy (ઉદાસ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Gloomy ને 'Gloom' (ગમગીન) તરીકે યાદ રાખો. જ્યારે અબુ ખાનની બકરી જતી રહી ત્યારે તેઓ Gloomy (ઉદાસ) હતા.</p></div>"
+    },
+    {
+      "questionNumber": "Question 2",
+      "question": "Give the opposite word for 'Freedom'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Slavery / Captivity (ગુલામી / કેદ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Free' એટલે મુક્ત, અને 'Slavery' એટલે સેવક (ગુલામ) જેવું બંધન. આ પાઠમાં ચાંદનીને Freedom જોઈતી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "Question 3",
+      "question": "What is the synonym of 'Ferocious'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Cruel / Fierce (ક્રૂર / ભયાનક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Ferocious = Fierce. બંને 'F' થી શરૂ થાય છે. વરુ (Wolf) હંમેશા Ferocious હોય.</p></div>"
+    },
+    {
+      "questionNumber": "Question 4",
+      "question": "Select the correct spelling: (A) Horizon (B) Horrizon (C) Horizone (D) Horizan",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (A) Horizon (ક્ષિતિજ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Horizon ને 'Hori' + 'zon' (Zone જેવું) યાદ રાખો. ડબલ 'r' ક્યારેય ન મૂકવો.</p></div>"
+    },
+    {
+      "questionNumber": "Question 5",
+      "question": "Give one word for: 'The line where the earth and the sky appear to meet'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Horizon (ક્ષિતિજ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પૃથ્વી અને આકાશ જ્યાં ભેગા થાય તે 'H'orizon (High line).</p></div>"
+    },
+    {
+      "questionNumber": "Question 6",
+      "question": "Find the synonym of 'Vanished'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Disappeared (અદ્રશ્ય થઈ ગયું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Vanish' પાવડર ડાઘને 'ગાયબ' (Disappear) કરી દે છે, તેમ યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "Question 7",
+      "question": "What does the idiom 'To make up one's mind' mean?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To decide (નક્કી કરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Mind' ને 'Make up' કરવું એટલે કે કોઈ ચોક્કસ નિર્ણય પર આવવું.</p></div>"
+    },
+    {
+      "questionNumber": "Question 8",
+      "question": "Give the opposite of 'Attractive'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Unattractive / Repulsive (અણગમતું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈપણ શબ્દની આગળ 'Un' લગાવવાથી તે મોટાભાગે વિરોધી બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "Question 9",
+      "question": "Choose the correct meaning of 'Appetite'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Hunger (ભૂખ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અબુ ખાને ચાંદનીને ખાવાનું આપ્યું પણ તેને Appetite (ભૂખ) નહોતી.</p></div>"
+    },
+    {
+      "questionNumber": "Question 10",
+      "question": "Correct the spelling: (A) Atractive (B) Attractive (C) Atractivee (D) Attrective",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Attractive (આકર્ષક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Attract + ive. 'Double t' યાદ રાખવા.</p></div>"
+    },
+    {
+      "questionNumber": "Question 11",
+      "question": "What is the synonym of 'Tiny'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Small (નાનું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Tiny' એટલે સાવ નાનું, જેમ કે ચાંદનીના 'Tiny horns'.</p></div>"
+    },
+    {
+      "questionNumber": "Question 12",
+      "question": "Give the opposite of 'Fresh'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Stale (વાસી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Fresh ઘાસ અને Stale (વાસી) ખોરાક વચ્ચેનો તફાવત યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "Question 13",
+      "question": "Find the synonym of 'Struggle'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Fight / Effort (સંઘર્ષ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચાંદનીએ આખી રાત Wolf સામે Struggle (લડત) આપી.</p></div>"
+    },
+    {
+      "questionNumber": "Question 14",
+      "question": "Give one word for: 'Moving hands gently over something'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Caressing (પંપાળવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અબુ ખાન ચાંદનીને Caress (વહાલથી પંપાળતા) કરતા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "Question 15",
+      "question": "Find the opposite of 'Distant'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Near / Close (નજીક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Distance' એટલે અંતર, તેથી 'Distant' એટલે દૂરનું.</p></div>"
+    },
+    {
+      "questionNumber": "Question 16",
+      "question": "Select the correct spelling: (A) Ferosious (B) Ferocious (C) Ferosius (D) Ferocous",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Ferocious (ક્રૂર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Fero + cious. યાદ રાખો 'cious' વાળા સ્પેલિંગમાં 'c' આવે છે, 's' નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "Question 17",
+      "question": "What is the meaning of 'Prickly'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Thorny (કાંટાળું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Prick' એટલે ખૂંચવું, જે કાંટા (Thorns) દ્વારા થાય.</p></div>"
+    },
+    {
+      "questionNumber": "Question 18",
+      "question": "What does the idiom 'Break the prison' mean in the chapter?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To become free (કેદમાંથી મુક્ત થવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અબુ ખાનનું ઘર ચાંદની માટે જેલ (Prison) જેવું હતું, જે તેણે તોડી નાખ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "Question 19",
+      "question": "Find the synonym of 'Faint'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Weak / Dim (ઝાંખું / નબળું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સવારે ચાંદની લોહીલુહાણ અને Faint (નબળી/બેભાન જેવી) હાલતમાં હતી.</p></div>"
+    },
+    {
+      "questionNumber": "Question 20",
+      "question": "Give the opposite of 'Enemy'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Friend (મિત્ર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વરુ ચાંદનીનો Enemy (દુશ્મન) હતો.</p></div>"
+    },
+    {
+      "questionNumber": "Question 21",
+      "question": "One word for: 'To go away suddenly'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Disappear (અદ્રશ્ય થવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Appear' (દેખાવું) નું વિરોધી 'Disappear' છે.</p></div>"
+    },
+    {
+      "questionNumber": "Question 22",
+      "question": "Find the synonym of 'Abode'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Home / Residence (રહેઠાણ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Abode = A-Board (જ્યાં આપણે રહેવાનું બોર્ડ મારીએ એટલે કે ઘર).</p></div>"
+    },
+    {
+      "questionNumber": "Question 23",
+      "question": "Give the opposite of 'Victory'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Defeat (હાર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Winner' ને Victory મળે અને 'Loser' ને Defeat (હાર).</p></div>"
+    },
+    {
+      "questionNumber": "Question 24",
+      "question": "Correct the spelling: (A) Appitite (B) Appetite (C) Appetight (D) Appatite",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Appetite (ભૂખ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): App-e-tite. 'Double p' અને છેલ્લે 'ite' યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "Question 25",
+      "question": "What is the meaning of 'Gleaming'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Shining (ચમકતું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચાંદનીની આંખો 'Gleaming' (ચમકતી) હતી.</p></div>"
+    },
+    {
+      "questionNumber": "Question 26",
+      "question": "Find the synonym of 'Enthusiasm'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Eagerness / Interest (ઉત્સાહ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Enthusiasm એટલે કામ કરવાનો જોશ કે Eagerness.</p></div>"
+    },
+    {
+      "questionNumber": "Question 27",
+      "question": "Give the opposite of 'Cruel'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Kind / Gentle (દયાળુ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વરુ Cruel હતો પણ અબુ ખાન Kind (દયાળુ) હતા.</p></div>"
+    },
+    {
+      "questionNumber": "Question 28",
+      "question": "One word for: 'Full of blood'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Bloody (લોહીલુહાણ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Blood (નામ) + y = Bloody (વિશેષણ).</p></div>"
+    },
+    {
+      "questionNumber": "Question 29",
+      "question": "What is the synonym of 'Lustrous'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Bright / Shiny (ચમકદાર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Lustrous' એટલે તેજસ્વી. ચાંદની સફેદ અને Lustrous (ચમકતી) હતી.</p></div>"
+    },
+    {
+      "questionNumber": "Question 30",
+      "question": "What is the opposite of 'Tough'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Weak / Soft (નબળું / નરમ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચાંદની ભલે 'Tough' (મજબૂત) નહોતી, પણ તેની લડત બહાદુરીભરી હતી.</p></div>"
+    }
+  ]
+}
