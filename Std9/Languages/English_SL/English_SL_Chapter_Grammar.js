@@ -946,3 +946,161 @@ var Std9_English_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "Adolescents Speak",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Find the Synonym of: Adolescent",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Teenager (તરુણ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Teen' (13-19 વર્ષ) ઉંમર વાળા બાળકો એટલે Teenager, જેમને પાઠમાં Adolescent કહ્યા છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Find the Synonym of: Lack",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Shortage / Scarcity (અછત/ઉણપ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Lack' એટલે 'બાકી રહેવું' અથવા 'ઓછું હોવું'. પાઠમાં જીજ્ઞેશને 'Lack of self-confidence' (આત્મવિશ્વાસની ઉણપ) હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "Find the Synonym of: Counselor",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Advisor / Guide (સલાહકાર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Council' એટલે સમિતિ અને તેમાં સલાહ આપનાર એટલે 'Counselor'. પાઠમાં ડૉ. મન્સુરી કાઉન્સેલર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "Find the Synonym of: Depressed",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Sad / Low in spirits (નિરાશ/ઉદાસ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Press' એટલે દબાવવું, જ્યારે મન વિચારોથી દબાયેલું (Depressed) હોય ત્યારે માણસ ઉદાસ (Sad) હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Find the Synonym of: Essential",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Necessary / Important (જરૂરી/આવશ્યક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'E' for Essential, 'I' for Important. બંનેનો અર્થ ખૂબ જ જરૂરી થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "Find the Antonym (Opposite) of: Success",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Failure (નિષ્ફળતા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જીજ્ઞેશ તેના ગોલ સેટ કરે છે પણ Success નથી મળતી એટલે કે Failure મળે છે. 'S' નો વિરોધી 'F'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "Find the Antonym (Opposite) of: Confident",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Diffident / Nervous (આત્મવિશ્વાસ વગરનું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Con-' એટલે સાથે, 'Dif-' એટલે અલગ. આત્મવિશ્વાસ સાથે એટલે Confident, તેના વગર એટલે Diffident.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "Find the Antonym (Opposite) of: Increase",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Decrease (ઘટાડો કરવો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): In- (અંદર/વધવું), De- (નીચે/ઘટવું). In-crease vs De-crease.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "Find the Antonym (Opposite) of: Regular",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Irregular (અનિયમિત)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે શબ્દ 'R' થી શરૂ થાય તેના વિરોધી માટે આગળ 'Ir-' લગાડવું. Regular -> Irregular.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "Find the Antonym (Opposite) of: Beneficial",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Harmful / Detrimental (નુકસાનકારક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Benefit' એટલે ફાયદો. 'Harm' એટલે નુકસાન. ગુટખા ખાવો એ Harmful છે, છોડવો એ Beneficial છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "Give one word for: The period of life between childhood and adulthood.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Adolescence (તરુણાવસ્થા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાળક (Child) અને પુખ્ત (Adult) ની વચ્ચેનો 'A' વાળો સમય એટલે Adolescence.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "Give one word for: Small red spots on the face of young people.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Acne / Pimples (ખીલ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં દિલશાદને 'Acne' ની સમસ્યા હતી. મોઢા પરના લાલ ટપકાં એટલે Acne.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "Give one word for: A person who gives blood.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Blood donor (રક્તદાતા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Donate કરનાર વ્યક્તિને Donor કહેવાય. Blood + Donor = રક્તદાતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "Meaning of the Idiom: To get rid of",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To be free from (નાથી છુટકારો મેળવવો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હરીશ ગુટખાની ટેવમાંથી 'Get rid of' (મુક્તિ) મેળવવા માંગતો હતો. Rid = મુક્ત થવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "Meaning of the Phrase: To be addicted to",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Having a bad habit of something (ના રવાડે ચઢવું / બંધાણી હોવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Add' એટલે ઉમેરવું, જે વસ્તુ વારંવાર લેવાની આદત પડી જાય તે Addiction કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "Choose the Correct Spelling:",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Counselor (સાચો સ્પેલિંગ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): C-O-U-N-S-E-L-O-R. યાદ રાખો 'Sel' (વેચવું જેવો ઉચ્ચાર) આવે છે 'Sal' નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "Meaning of: Consultation",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> A meeting with an expert to seek advice (સલાહ-સૂચન માટેની મુલાકાત)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Consult' (ક્રિયાપદ) પરથી 'Consultation' (નામ) બન્યું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "Find the Synonym of: Guidance",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Advice / Direction (માર્ગદર્શન)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Guide' જે આપે તે 'Guidance'. રસ્તો બતાવવો તે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "Antonym of: Possible",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Impossible (અશક્ય)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'P' થી શરૂ થતા શબ્દોની આગળ 'Im-' લગાડવાથી વિરોધી બને છે. Possible -> Impossible.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "Find the Synonym of: Habit",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Practice / Routine (ટેવ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે કામ આપણે રોજેરોજ (Routine) કરીએ તે આપણી 'Habit' બની જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "Meaning of the idiom: Keep in mind",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To remember (યાદ રાખવું / ધ્યાનમાં રાખવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Mind' માં કોઈ વાત 'Keep' (રાખવી) એટલે કે તેને યાદ રાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "Find the Antonym of: Fresh",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Stale / Tired (વાસી/થાકેલું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સવારે આપણે Fresh હોઈએ, આખો દિવસ કામ કરીને થાકી જઈએ ત્યારે તેને વિરોધી કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "Choose the correct spelling of the word meaning 'job' or 'profession':",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Career (કારકિર્દી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): C-A-R-E-E-R. યાદ રાખો કે ડબલ 'E' આવે છે, 'Carrier' (સામાન ઉંચકનાર) સાથે મિક્સ ન કરવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "Give one word for: The state of being sure of one's own abilities.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Self-confidence (આત્મવિશ્વાસ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Self (પોતાના પર) + Confidence (વિશ્વાસ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "Find the Synonym of: Cheer up",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To make happy / Encourage (પ્રોત્સાહિત કરવું / ખુશ કરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ ઉદાસ હોય ત્યારે તેને 'Up' (ઉપર/ખુશ) કરવા માટે 'Cheer up' બોલાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "Antonym of: Direct",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Indirect (પરોક્ષ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Direct ની આગળ 'In-' પ્રત્યય લગાવવાથી વિરોધી શબ્દ બની જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "Synonym of: Solution",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Answer / Remedy (ઉકેલ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Problem હોય તો Solution (ઉકેલ) શોધવો પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "Spelling Correction: 'Adolesent' - Is it correct?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> No. Correct spelling is: Adolescent</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): યાદ રાખો 'sc' આવે છે. A-D-O-L-E-S-C-E-N-T.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "Find the Synonym of: Peer",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Equal / Companion (સમવયસ્ક / સાથીદાર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં 'Peer group' એટલે કે સમાન ઉંમરના મિત્રોનું ગ્રુપ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "Meaning of the phrase: Go for",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Choose / Select (પસંદ કરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ડૉક્ટરે હરીશને શોખ (Hobbies) તરફ 'Go for' (જવા) એટલે કે પસંદ કરવા કહ્યું હતું.</p></div>"
+    }
+  ]
+}
