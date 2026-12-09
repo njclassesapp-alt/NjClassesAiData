@@ -788,3 +788,161 @@ var Std9_English_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "The Night Train at Deoli",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Find the synonym of the word 'Pale' from the options: (A) Bright (B) Dull/Colorless (C) Dark (D) Strong",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Dull/Colorless (નિસ્તેજ/ફિક્કું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Pale' ને 'Fail' સાથે જોડો. જ્યારે કોઈ પરીક્ષામાં નાપાસ થાય ત્યારે તેનો ચહેરો 'Pale' (નિસ્તેજ) પડી જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Choose the synonym for 'Glittering': (A) Shining (B) Hiding (C) Dirty (D) Broken",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (A) Shining (ચમકતું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Glitter' એટલે ચમકતી વસ્તુઓ. યાદ રાખો: 'All that glitters is not gold'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "Give the synonym of 'Gracefully': (A) Roughly (B) Elegantly (C) Quickly (D) Sadly",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Elegantly (મોહક રીતે/લવચિક રીતે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Grace' એટલે કૃપા કે સુંદરતા. પાઠમાં છોકરીની ચાલ 'Graceful' હતી, એટલે કે સુંદર હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "What is the synonym of 'Intently' as used in the chapter? (A) Casually (B) Carefully/Attentively (C) Sleepily (D) Angrily",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Carefully/Attentively (ખૂબ જ એકાગ્રતાથી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Intent' એટલે ઈરાદો. જ્યારે આપણે પૂરા ઈરાદા સાથે જોઈએ ત્યારે તેને 'Intently' જોયું કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Find the synonym of 'Searching': (A) Looking for (B) Finding (C) Losing (D) Keeping",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (A) Looking for (શોધવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Google પર આપણે 'Search' કરીએ છીએ, એટલે કે માહિતી 'Look for' કરીએ છીએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "Select the synonym of 'Determination': (A) Weakness (B) Firm decision (C) Doubt (D) Laziness",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Firm decision (દ્રઢ નિશ્ચય)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Term' એટલે શરત કે સમયગાળો. જેણે પોતાના મનથી ટર્મ નક્કી કરી લીધી હોય તે 'Determined' હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "Choose the synonym for 'Clanging': (A) Whispering (B) Ringing loudly (C) Singing (D) Silence",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Ringing loudly (રણકાર/મોટો અવાજ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં સ્ટેશનનો બેલ (ઘંટ) વાગે છે ત્યારે 'Clanging' શબ્દ વપરાય છે. બેલનો અવાજ 'ટંગ-ટંગ' એટલે Clanging.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "What is the synonym of 'Distant'? (A) Near (B) Far away (C) Close (D) Inside",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Far away (દૂરનું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Distance' એટલે અંતર. જો અંતર વધારે હોય તો તેને 'Distant' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "Find the Antonym of 'Graceful': (A) Beautiful (B) Awkward (C) Charming (D) Nice",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Awkward (બેડોળ/કઢંગું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Graceful એટલે 'સીધું અને સુંદર'. તેનું ઉલટું Awkward એટલે 'અટપટું કે વિચિત્ર'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "What is the opposite of 'Familiar'? (A) Known (B) Strange (C) Common (D) Regular",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Strange (અજાણ્યું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Family' ના સભ્યો 'Familiar' (જાણીતા) હોય, પણ બહારના લોકો 'Strange' (અજાણ્યા) હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "Give the antonym of 'Impatient': (A) Eager (B) Patient (C) Restless (D) Angry",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Patient (ધીરજવાળું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Im' દૂર કરો એટલે વિરોધી મળી જશે. Patient = ધીરજ, Impatient = ઉતાવળું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "Find the antonym of 'Forgotten': (A) Remembered (B) Lost (C) Hidden (D) Missed",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (A) Remembered (યાદ રાખવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Forget એટલે ભૂલવું અને Remember એટલે યાદ રાખવું. લેખક તે છોકરીને ભૂલી શકતા નહોતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "Choose the antonym of 'Gradually': (A) Slowly (B) Suddenly (C) Step-by-step (D) Gently",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Suddenly (એકાએક/અચાનક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Grade' ધીમે ધીમે વધે (Gradually), પણ અકસ્માત 'Suddenly' (અચાનક) થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "Select the antonym of 'Bright': (A) Shining (B) Pale/Dim (C) Clear (D) Happy",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Pale/Dim (ઝાંખું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સૂરજ Bright હોય, પણ સાંજે અજવાળું 'Dim' કે 'Pale' થઈ જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "What is the opposite of 'Depart'? (A) Go (B) Leave (C) Arrive (D) Move",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (C) Arrive (આવી પહોંચવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રેલવે સ્ટેશન પર બે બોર્ડ હોય છે: 'Arrival' (આગમન) અને 'Departure' (પ્રસ્થાન).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "Find the antonym of 'Strong': (A) Weak (B) Powerful (C) Tough (D) Solid",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (A) Weak (નબળું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સપ્તાહના સાત દિવસ એટલે 'Week' અને નબળાઈ એટલે 'Weak'. સ્પેલિંગમાં ભૂલ ન કરતા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "One word substitution: 'A container made of woven strips of cane or wire.'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Basket (ટોપલી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં પેલી છોકરી 'Baskets' વેચતી હતી. 'B' for Baskets, 'B' for Bamboo.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "One word substitution: 'A piece of cloth worn around the shoulders.'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Shawl (શાલ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઠંડીમાં ખભા પર શું ઓઢાય? Shawl. છોકરીએ તેના ખભા પર શાલ ઓઢી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "One word substitution: 'The raised surface along the side of a track at a railway station.'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Platform (પ્લેટફોર્મ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ટ્રેન જ્યાં ઉભી રહે અને મુસાફરો જ્યાં ચાલે તેને પ્લેટફોર્મ કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "One word substitution: 'To look steadily for a long time in surprise or admiration.'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Gaze / Stare (તાકીને જોવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): લેખક અને છોકરી એકબીજાને 'Gaze' કરતા હતા, એટલે કે એકધારું જોતા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "One word substitution: 'A person who travels on a journey.'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Passenger (મુસાફર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ટ્રેનમાં મુસાફરી કરનારને આપણે 'Passenger' કહીએ છીએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "One word substitution: 'A small station where very few trains stop.'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Halt (વિરામ/નાનું સ્ટેશન)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Deoli એ એક નાનું સ્ટેશન (Halt) હતું જ્યાં ટ્રેન 10 મિનિટ ઉભી રહેતી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "Identify the correct spelling: (A) Journy (B) Journey (C) Jurney (D) Jorney",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Journey (મુસાફરી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Our' ની વચ્ચે 'n' અને છેલ્લે 'ey' - J-our-n-ey.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "Identify the correct spelling: (A) Gracefully (B) Gracfully (C) Grassfully (D) Gracefuly",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (A) Gracefully</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): યાદ રાખો: Grace + ful + ly. છેલ્લે ડબલ 'L' આવશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "Choose the correct phrase: He was ________ for the girl at the station. (A) looking at (B) looking for (C) looking after (D) looking down",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) looking for (શોધી રહ્યો હતો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Look for' એટલે શોધવું, 'Look at' એટલે જોવું, 'Look after' એટલે સંભાળ રાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "Choose the correct phrase: The train ________ Deoli. (A) pulled out of (B) pulled into (C) pushed out (D) pushed into",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) pulled into (સ્ટેશનમાં પ્રવેશવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ટ્રેન સ્ટેશનમાં આવે ત્યારે 'Pulled into' અને સ્ટેશન છોડે ત્યારે 'Pulled out of' વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "Idiom/Phrase: 'To lose heart' means: (A) To have heart attack (B) To feel discouraged (C) To fall in love (D) To be happy",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) To feel discouraged (હિંમત હારી જવી/નિરાશ થવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દિલ ખોઈ નાખવું એટલે અહીં હિંમત હારી જવી એવો અર્થ થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "Give the meaning of the phrase 'To be in a hurry'. (A) To be very slow (B) To be late (C) To do something quickly (D) To sleep",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (C) To do something quickly (ઉતાવળમાં હોવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Hurry = ઉતાવળ. લેખક છોકરીને મળવા માટે 'Hurry' માં હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "Complete the idiom: 'To make up one's ________' (To decide). (A) brain (B) head (C) mind (D) heart",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (C) mind (નક્કી કરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Make up your mind' એટલે કે તમારો નિર્ણય નક્કી કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "Find the synonym of 'Unchanged': (A) Different (B) New (C) Same (D) Modified",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (C) Same (બદલાયા વગરનું/તેવું જ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): Change એટલે બદલવું, 'Un' એટલે નહીં. જે બદલાયું નથી તે 'Unchanged'.</p></div>"
+    }
+  ]
+}
