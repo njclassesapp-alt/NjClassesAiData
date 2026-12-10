@@ -1105,3 +1105,161 @@ var Std9_English_SL_Chapter_Grammar = {
   ]
 }
 };
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "A Day in the Life of an Indian Air Force Fighter Pilot",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "1",
+      "question": "Choose the synonym for the word: 'Sortie'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> A flight in a military aircraft (લશ્કરી વિમાનની ઉડાન)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Sortie' ને 'Short Trip' (ટૂંકી સફર) તરીકે યાદ રાખો, જે પાઠમાં મિશન માટે વપરાયેલ છે.</p></div>"
+    },
+    {
+      "questionNumber": "2",
+      "question": "Find the synonym of 'Hostile' as used in the chapter.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Unfriendly or Enemy (દુશ્મનાવટભર્યું અથવા શત્રુતાપૂર્ણ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Hostile' માં 'Host' છે પણ તે મહેમાનગતિ નહીં, પણ 'Hospital' (ઈજા) પહોંચાડે તેવા દુશ્મન માટે વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "3",
+      "question": "Give the meaning of the word 'Briefing'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Giving instructions or information (સૂચનાઓ આપવી તે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Brief' એટલે ટૂંકું. કોઈ પણ કામ શરૂ કરતા પહેલા ટૂંકમાં અપાતી સમજૂતી એટલે Briefing.</p></div>"
+    },
+    {
+      "questionNumber": "4",
+      "question": "Select the correct synonym for 'Commence'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To start or begin (શરૂ કરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Commence' અને 'Common Start' બંને C થી શરૂ થાય છે. મિશન શરૂ કરવા માટે આ શબ્દ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "5",
+      "question": "What does the word 'Decoy' mean?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Something used to trick or distract an enemy (દુશ્મનને છેતરવા માટે રાખેલી વસ્તુ/છેતરામણું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Decoy' એટલે 'D-Don't come near'. દુશ્મનને ભટકાવવા માટે વપરાતી યુક્તિ.</p></div>"
+    },
+    {
+      "questionNumber": "6",
+      "question": "Choose the antonym (opposite) of 'Visible'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Invisible (અદ્રશ્ય)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અંગ્રેજીમાં મોટાભાગે 'Visible' ની આગળ 'In' લગાડવાથી તેનું વિરોધી બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "7",
+      "question": "Give the antonym of 'Brave'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Cowardly (ડરપોક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ફાઈટર પાઈલટ 'Brave' હોય, જ્યારે ડરપોકને 'Coward' કહેવાય. (Cow-ગાય જેવો ભોળો/ડરપોક - માત્ર યાદ રાખવા માટે).</p></div>"
+    },
+    {
+      "questionNumber": "8",
+      "question": "What is the opposite of 'Ascent'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Descent (નીચે ઉતરવું/ઢાળ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): A ફોર Above (ઉપર જવું - Ascent), D ફોર Down (નીચે આવવું - Descent).</p></div>"
+    },
+    {
+      "questionNumber": "9",
+      "question": "Find the opposite of 'Major' from the text context.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Minor (નાનું/ગૌણ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ પાઠમાં મિશનની વિગતો માટે આ શબ્દ વપરાય છે. Major vs Minor (મોટું vs નાનું).</p></div>"
+    },
+    {
+      "questionNumber": "10",
+      "question": "Antonym of 'Safe'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Dangerous or Risky (જોખમી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઈલટનું જીવન 'Dangerous' હોય છે, એટલે કે 'Not Safe'.</p></div>"
+    },
+    {
+      "questionNumber": "11",
+      "question": "Choose the correctly spelled word.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Squadron (લશ્કરી ટુકડી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Squad' (ટીમ) + 'ron'. પાઠમાં K.S. Suresh '79 Squadron' ના લીડર છે.</p></div>"
+    },
+    {
+      "questionNumber": "12",
+      "question": "Identify the correct spelling.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Lieutenant (લશ્કરી હોદ્દો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આને યાદ રાખવા 'L-I-E-U-TEN-ANT' (લિયુ-ટેન-એન્ટ) બોલો, ક્યારેય જોડણી ભૂલ નહીં થાય.</p></div>"
+    },
+    {
+      "questionNumber": "13",
+      "question": "Pick the correct spelling: (A) Reconnisance (B) Reconnaissance",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Reconnaissance (સર્વેક્ષણ કે તપાસ કરવી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આમાં ડબલ 'n' અને ડબલ 's' આવે છે તે ખાસ યાદ રાખવું (RE-CONNAI-SSANCE).</p></div>"
+    },
+    {
+      "questionNumber": "14",
+      "question": "Which spelling is correct?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Maintenance (જાળવણી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Maintain' માં 'ai' આવે છે પણ 'Maintenance' માં 'e' થઈ જાય છે. આ બોર્ડમાં વારંવાર પૂછાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "15",
+      "question": "Correct the spelling: 'Fighter'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Fighter (લડાયક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Fight' (લડવું) + 'er'. પાઠનું નામ જ 'Fighter Pilot' છે.</p></div>"
+    },
+    {
+      "questionNumber": "16",
+      "question": "One word substitution: 'A person who flies an aircraft'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Pilot (ચાલક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિમાન ચલાવે તે 'Pilot' અને બસ ચલાવે તે 'Driver'.</p></div>"
+    },
+    {
+      "questionNumber": "17",
+      "question": "One word substitution: 'A building where aircraft are kept'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Hangar (વિમાનઘર)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કપડાં લટકાવવા 'Hanger' વપરાય અને પ્લેન રાખવા 'Hangar' (છેલ્લે 'ar') વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "18",
+      "question": "One word substitution: 'A specific task given to a person or group'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Mission (લક્ષ્ય અથવા મિશન)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Mission Impossible' મૂવી યાદ કરો, પાઈલટ કુકી સુરેશ પણ એક મિશન પર જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "19",
+      "question": "One word substitution: 'The speed of an object in a particular direction'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Velocity (વેગ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિજ્ઞાનમાં ભણો છો તેમ 'Speed with Direction' એટલે 'Velocity'.</p></div>"
+    },
+    {
+      "questionNumber": "20",
+      "question": "One word substitution: 'To leave the ground and begin to fly'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Take off (ઉડાન ભરવી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જમીન છોડવી એટલે 'Take off' અને ઉતરવું એટલે 'Landing'.</p></div>"
+    },
+    {
+      "questionNumber": "21",
+      "question": "Idioms and Phrases: What does 'To keep an eye on' mean?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To watch carefully (ધ્યાન રાખવું/નજર રાખવી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઈલટ રડાર અને દુશ્મન પર 'Eye' (આંખ) રાખે છે એટલે કે ચોકસાઈથી જુએ છે.</p></div>"
+    },
+    {
+      "questionNumber": "22",
+      "question": "Phrase: Give the meaning of 'In charge of'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Responsible for (ના હવાલે હોવું/જવાબદારી હોવી)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કુકી સુરેશ આખા મિશનના 'In charge' છે, એટલે કે તે મુખ્ય વ્યક્તિ છે.</p></div>"
+    },
+    {
+      "questionNumber": "23",
+      "question": "Phrase: What is 'Touch down'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To land an aircraft (વિમાનનું જમીન પર ઉતરવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે ટાયર જમીનને 'Touch' કરે ત્યારે તેને 'Touch down' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "24",
+      "question": "Select the meaning of: 'Go through'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To examine or read carefully (તપાસવું અથવા ધ્યાનથી વાંચવું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઈલટ ઉડતા પહેલા 'Checklist' માંથી 'Go through' થાય છે (પસાર થાય છે).</p></div>"
+    },
+    {
+      "questionNumber": "25",
+      "question": "Give the meaning of the phrase: 'Shake hands'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To hold someone's hand as a greeting (હાથ મિલાવવા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠના અંતે કુકી અને ત્યાગી હાથ મિલાવે છે. આ શિષ્ટાચાર દર્શાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "26",
+      "question": "Synonym: 'Assigned'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Given or Allocated (સોંપાયેલું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Assignment' લેસન તમને સોંપવામાં આવે છે, તેમ પાઈલટને કામ સોંપાય તેને 'Assigned' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "27",
+      "question": "Synonym: 'Alert'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Watchful or Attentive (સાવધ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Alert' એટલે સાવધાન રહેવું, જે સૈનિકોનો મુખ્ય ગુણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "28",
+      "question": "Antonym: 'Early'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Late (મોડું)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઈલટની સવાર 'Early' (વહેલી) 5:20 એ શરૂ થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "29",
+      "question": "Spelling: Find the correct one - (A) Mi-21 (B) MiG-21",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) MiG-21 (એક પ્રકારનું ફાઈટર પ્લેન)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'MiG' માં 'G' હંમેશા કેપિટલ યાદ રાખવો, તે રશિયન બનાવટના વિમાનનું નામ છે.</p></div>"
+    },
+    {
+      "questionNumber": "30",
+      "question": "One word: 'The area where a battle takes place'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Battlefield (યુદ્ધભૂમિ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'Battle' (યુદ્ધ) + 'Field' (મેદાન). જ્યાં લડાઈ થાય તે મેદાન.</p></div>"
+    }
+  ]
+}
