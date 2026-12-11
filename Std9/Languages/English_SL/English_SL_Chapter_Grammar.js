@@ -1421,3 +1421,161 @@ var Std9_English_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "Ecology for Peace",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "Give the synonym of the word 'Ecology'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Environmental Science (પર્યાવરણ વિજ્ઞાન - જીવ અને પર્યાવરણ વચ્ચેના સંબંધનો અભ્યાસ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Eco = Environment. જ્યાં પણ 'Eco' શબ્દ આવે ત્યાં પર્યાવરણ સાથે સંબંધ હોય જ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "What is the synonym of 'Harmony' as used in the chapter?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Unity / Agreement / Accord (સુમેળ અથવા સંવાદિતા).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Harmony માં 'Harm' (નુકસાન) નથી, એટલે બધું 'H'appy અને 'H'armony માં છે તેમ યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "Find the antonym of the word 'Hostile'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Friendly / Amiable (મૈત્રીપૂર્ણ). Hostile એટલે શત્રુતાપૂર્ણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Hostile ને 'Hostel' ના વોર્ડન સાથે જોડો જે કડક (Hostile) હોય, તેનું વિરોધી 'Friendly' મિત્ર જેવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "Give one word for: 'The plants of a particular region, habitat, or geological period'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Flora (વનસ્પતિ સૃષ્ટિ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Flora = Flower (ફૂલ-છોડ). F થી Flower અને F થી Flora.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "Give one word for: 'The animals of a particular region, habitat, or geological period'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Fauna (પ્રાણી સૃષ્ટિ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Fauna માં 'Fawn' (હરણનું બચ્ચું) શબ્દ છુપાયેલો છે, જે એક પ્રાણી છે. એટલે Fauna = Animals.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "Select the correctly spelled word: (A) Enviornment (B) Environment (C) Environmant (D) Envaironment",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) Environment (પર્યાવરણ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: En + Viron + Ment. યાદ રાખો કે વચ્ચે 'Iron' (લોખંડ) જેવો સ્પેલિંગ આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "What is the meaning of the word 'Sacred'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Holy / Pious / Religious (પવિત્ર).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Sacred ને 'Scared' (ડરવું) સાથે ન મેળવતા. જે પવિત્ર (Sacred) હોય તેની આપણે મર્યાદા રાખીએ છીએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "Find the synonym of 'Bliss' from the text.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Extreme Happiness / Joy / Delight (પરમાનંદ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Bliss = Blessings. જ્યારે આશીર્વાદ મળે ત્યારે ખૂબ જ આનંદ (Bliss) થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "What does the word 'Celestial' mean?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Relating to the sky or outer space as observed in astronomy (આકાશી અથવા ખગોળીય).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Celestial' માં 'C' થી Cosmos (બ્રહ્માંડ) યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "Give the antonym of 'Ancient'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Modern / Recent (આધુનિક). Ancient એટલે પ્રાચીન.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: A for Ancient (જૂનું), M for Modern (નવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "What is the one-word substitute for 'A person who studies the relationship between living things and their environment'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Ecologist (પર્યાવરણશાસ્ત્રી).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિષય Ecology + વ્યક્તિ માટે 'ist' = Ecologist.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "Give the synonym of 'Dominion'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Control / Sovereignty / Territory (વર્ચસ્વ અથવા આધિપત્ય).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Dominate' (દબાવવું) શબ્દ પરથી Dominion યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "Correct the spelling: (A) Vegitation (B) Vegatation (C) Vegetation (D) Vegitasion",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (C) Vegetation (વનસ્પતિ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Vegetable (શાકભાજી) નો સ્પેલિંગ આવડે તો Vegetation પણ આવડે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "What is the synonym of 'Proclaim'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Announce / Declare (જાહેર કરવું).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Claim એટલે દાવો કરવો, Pro-claim એટલે મોટેથી જાહેર કરવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "Give the antonym of 'Unity'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Division / Diversity / Discord (વિભાજન અથવા અનેકતા).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Unit એટલે 'એક', Division એટલે 'ભાગ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "Meaning of the idiom 'To live and let live'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> To accept how others live and not try to change them (જીવો અને જીવવા દો).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ શાંતિનો મંત્ર છે, સહ-અસ્તિત્વ (Co-existence) માટે જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "Find the synonym of 'Universal'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Global / Worldwide / All-embracing (વૈશ્વિક).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Universe = બ્રહ્માંડ, Universal = આખા બ્રહ્માંડનું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "What is the synonym of 'Insight'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Understanding / Wisdom / Perception (ઊંડી સમજ અથવા અંતર્દ્રષ્ટિ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: In + Sight (અંદરની દ્રષ્ટિ) = ઊંડી સમજ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "Choose the correct spelling: (A) Civilization (B) Civilisation (C) Sivilization (D) Both A and B",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (D) Both A and B (A-American English, B-British English - સંસ્કૃતિ/સભ્યતા).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Civil (નાગરિક) + ization/isation.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "What is the antonym of 'Divine'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Mortal / Earthly / Profane (લૌકિક અથવા નાશવંત). Divine એટલે દૈવી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: God = Divine, Man = Mortal.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "Meaning of the word 'Sustainable' in ecology.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Able to be maintained at a certain rate or level (ટકાવી શકાય તેવું).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Sustain એટલે ટકાવી રાખવું. 'Ability' to 'Sustain' = Sustainable.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "What is the synonym of 'Compassion'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Pity / Sympathy / Kindness (દયા અથવા કરુણા).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Passion' (લાગણી) ની સાથે 'Com' (સાથે) એટલે કે બીજા પ્રત્યેની લાગણી (દયા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "Find the synonym of 'Atmosphere' from the lesson.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Surroundings / Air / Ambience (વાતાવરણ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Atmo = Vapor (વરાળ/હવા) + Sphere = મંડળ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "What is the meaning of 'Co-existence'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Living together in peace at the same time and place (સહ-અસ્તિત્વ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Co = Together, Existence = હોવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "Give the antonym of 'Conflict'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Peace / Agreement / Harmony (શાંતિ અથવા સમાધાન).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Conflict એટલે ઝગડો, Peace એટલે ટાઢક!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "Give one word for: 'The whole world is one family'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Vasudhaiva Kutumbakam (વસુધૈવ કુટુંબકમ્).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વસુધા (ધરતી) + એવ (જ) + કુટુંબકમ્ (પરિવાર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "What is the synonym of 'Cherish'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Treasure / Nurture / Protect (જાળવવું અથવા વહાલ કરવું).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Cherish' ને 'Cherry' ફળ જેવું માનો, જેને આપણે પ્રેમથી ખાઈએ અને સાચવીએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "Give the antonym of 'Wisdom'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Foolishness / Ignorance (મૂર્ખતા અથવા અજ્ઞાનતા).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Wise = ડાહ્યું, Wisdom = ડહાપણ. તેનું ઉલટું 'Fool' (મૂર્ખ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "Meaning of the word 'Serenity'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> The state of being calm, peaceful, and untroubled (સ્થિરતા અથવા ગંભીર શાંતિ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Serenity = Silent (શાંત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "Identify the part of speech for 'Peacefully' in: 'They live peacefully'.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> Adverb (ક્રિયા વિશેષણ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સામાન્ય રીતે શબ્દના છેડે '-ly' હોય એટલે તે Adverb હોય.</p></div>"
+    }
+  ]
+}
