@@ -131,3 +131,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "न्यायमंत्री (कहानी)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘न्यायमंत्री’ कहानी के लेखक का नाम बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘न्यायमंत्री’ कहानी के लेखक श्री सुदर्शन हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સુદર્શન (ચક્ર) જેવો ન્યાય = સુદર્શન લેખક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "‘न्यायमंत्री’ किस प्रकारની સાહિત્યિક કૃતિ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘न्यायमंत्री’ एक कहानी (गद्य) है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ન્યાયની 'કહાની' હંમેશા યાદગાર હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "शिशुपाल के द्वार पर शाम को कौन आया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शिशुपाल के द्वार पर शाम को एक परदेशी युवक आया, जो वास्तव में सम्राट अशोक थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દ્વાર પર આયા 'પરદેશી', વેશ બદલીને આયા 'અશોક'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "शिशुपाल ने न्याय के बारे में क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शिशुपाल ने कहा कि आजकल न्याय नहीं हो रहा है, चारों ओर अन्याय फैला हुआ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શિશુપાલની શિકાયત = અન્યાયની ફરિયાદ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "सम्राट अशोक ने शिशुपाल को न्यायमंत्री बनाने के बाद पहचान के रूप में क्या दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सम्राट अशोक ने शिशुपाल को अपनी राजमुद्रा (अंगूठी) दी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ન્યાયની નિશાની = રાજમુદ્રા (વીંટી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "शिशुपाल किस अवसर की तलाश में था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शिशुपाल यह सिद्ध करने के लिए अवसर की तलाश में था कि न्याय किसे कहते हैं और वह निष्पक्ष होना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અવસર + ન્યાય = સાચો ન્યાય બતાવવાની તક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "सम्राट अशोक ने शिशुपाल से क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सम्राट अशोक ने शिशुपाल से पूछा कि क्या वह न्याय का डंका बजा सकते हैं और अपराधी को दंड दे सकते हैं?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અશોકનો પ્રશ્ન = ન્યાયનો ડંકો વાગશે?</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "पहरदार की हत्या किसने की थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पहरदार की हत्या स्वयं सम्राट अशोक ने की थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખૂની કોણ? = પોતે રાજા અશોક!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "मुहावरा: 'आँखें खुल जाना' का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: वास्तविकता का ज्ञान होना या भ्रम दूर होना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આંખ ખુલી = ભ્રમ ઉતરી ગયો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "मुहावरा: 'डंका बजाना' का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: प्रभाव जमाना या सुप्रसिद्ध होना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડંકો વાગ્યો = નામ ગાજ્યું (પ્રસિદ્ધિ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "शिशुपाल के न्यायमंत्री बनने पर राज्य की स्थिति कैसी हो गई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शिशुपाल के न्यायमंत्री बनते ही राज्य में पूरी तरह शांति हो गई और लोगों ने घरों के दरवाजे खुले छोड़ना शुरू कर दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામ-રાજ્ય જેવું = દરવાજા ખુલ્લા, ચોરી બંધ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "शिशुपाल ने अपराधी के रूप में किसे पेश किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शिशुपाल ने स्वयं सम्राट अशोक को अपराधी के रूप में राजदरबार में पेश किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અસલી હિરો = જે રાજાને પણ મુજરિમ માને.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "शास्त्रों के अनुसार राजा को किसका अंश माना गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शास्त्रों के अनुसार राजा को ईश्वर का अंश माना गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાજા = ઈશ્વરનો અંશ (શાસ્ત્ર મુજબ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "शिशुपाल ने सम्राट अशोक को क्या सजा सुनाई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शिशुपाल ने अपराधी सम्राट को मृत्युदंड की सजा सुनाई, लेकिन राजा ईश्वर का रूप होने के कारण उनकी सोने की मूर्ति को फांसी पर लटकाने का आदेश दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાજા માટે સજા = સોનાની મૂર્તિને ફાંસી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "मुहावरा: 'सहम जाना' का वाक्य में प्रयोग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: डर जाना। वाक्य: जब शिशुपाल ने सम्राट को अपराधी घोषित किया, तो सब दरबारी सहम गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અચાનક ડર લાગે તો 'સહમ' ગયા કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "शिशુपाल ने न्यायमंत्री का पद छोड़ने की इच्छा क्यों प्रकट की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शिशुपाल को लगा कि न्यायमंत्री का बोझ बहुत भारी है और वह सम्राट जैसे महान व्यक्ति को दंडित करने की मानसिक दुविधा में थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારે જવાબદારી = પદ છોડવાની ઈચ્છા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "शिशुपाल के न्याय से सम्राट अशोक पर क्या प्रभाव पड़ा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सम्राट अशोक शिशुपाल के न्याय और साहस से अत्यंत प्रसन्न हुए और उनकी प्रशंसा की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાચો ન્યાય = રાજા ખુશ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "शिशुपाल ने अपराधी का पता कैसे लगाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शिशुपाल ने अपनी बुद्धिमानी और रात-दिन एक करके कड़ी मेहनत से अपराधी का पता लगाया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મહેનત + બુદ્ધિ = ગુનેગાર પકડાઈ ગયો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "न्याय के बारे में सुदर्शन जी का संदेश क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> न्याय निष्पक्ष होना चाहिए और न्याय के सामने राजा और रंक (गरीब) दोनों समान होने चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ન્યાયની ત્રાજવે રાજા-રંક બરાબર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "कहानी का मुख्य पात्र कौन है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस कहानी का मुख्य पात्र 'शिशुपाल' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હીરો = શિશુપાલ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "शिशुपाल ने परदेशी का स्वागत कैसे किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शिशुपाल ने परदेशी का स्वागत 'अतिथि देवो भव' की भावना से बड़े आदर-सत्कार के साथ किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મહેમાન = ભગવાન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "सम्राट अशोक ने शिशुपाल को न्यायमंत्री क्यों बनाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सम्राट अशोक ने शिशुपाल की न्याय के प्रति निष्ठा और उसके निर्भीक विचारों को परखने के बाद उसे न्यायमंत्री बनाया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આવડતની પરખ = મંત્રીનું પદ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "मुहावरा: 'कलेजा धड़कना' का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: बहुत अधिक घबरा जाना या डर लगना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધબકારા વધવા = ગભરામણ થવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "शिशुपाल ने सोने की मूर्ति को फाँसी पर क्यों लटकाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शास्त्रों के अनुसार राजा को केवल ईश्वर ही दंड दे सकता है, इसलिए जनता को न्याय का संदेश देने के लिए प्रतीकात्मक रूप से सोने की मूर्ति को फाँसी दी गई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાયદો પણ રહ્યો અને મર્યાદા પણ જળવાઈ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "सम्राट अशोक ने अंत में शिशुपाल को क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सम्राट अशोक ने कहा कि आपने मेरी आँखें खोल दी हैं, आपके जैसा न्यायमंत्री ही इस राज्य के लिए उचित है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાજાની સ્વીકૃતિ = શિશુપાલની જીત.</p></div>"
+    }
+  ]
+}
