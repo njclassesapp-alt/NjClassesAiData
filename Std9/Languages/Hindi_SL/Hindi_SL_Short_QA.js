@@ -264,3 +264,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "क्या निराश हुआ जाए (निबंध)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘क्या निराश हुआ जाए’ पाठ के लेखक का नाम बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘क्या निराश हुआ जाए’ पाठ के लेखक आचार्य हजारीप्रसाद द्विवेदी हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'हज़ारों' बार द्विविधा में भी 'निराश' नहीं होना चाहिए - हजारीप्रसाद द्विवेदी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "‘क्या निराश हुआ जाए’ साहित्य का कौन-सा प्रकार है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘क्या निराश हुआ जाए’ साहित्य का ‘निबंध’ प्रकार है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: विचारों का बंध यानी 'निबंध' - द्विवेदी जी के विचारों का सुंदर संग्रह।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "लेखक आजकल के समाचार पत्रों में क्या देखकर दुखी होते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक समाचार पत्रों में ठगी, डकैती, चोरी, तस्करी और भ्रष्टाचार के समाचार देखकर दुखी होते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'नकारात्मक खबरें' = लेखक की चिंता का कारण।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "समाज में किन लोगों की प्रतिष्ठा बढ़ रही है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> समाज में उन लोगों की प्रतिष्ठा बढ़ रही है जो गलत तरीके से धन कमाते हैं और जो भ्रष्ट हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: गलत कमाई = खोखली प्रतिष्ठा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "मुहावरे का अर्थ और वाक्य प्रयोग: ‘पर्दाफाश करना’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: भेद खोलना। <br>वाक्य: अखबारों ने भ्रष्ट अधिकारियों का पर्दाफाश कर दिया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पर्दा + फाश = छुपा हुआ सच बाहर लाना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "भारतवर्ष ने कभी भी किन चीजों को अधिक महत्त्व नहीं दिया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारतवर्ष ने कभी भी भौतिक वस्तुओं के संग्रह को बहुत अधिक महत्त्व नहीं दिया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: भारतीय संस्कृति = आध्यात्मिक लाभ > भौतिक संग्रह।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "मनुष्य के भीतर कौन-से विकार स्वाभाविक रूप से विद्यमान रहते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मनुष्य के भीतर काम, क्रोध, लोभ, मोह आदि विकार स्वाभाविक रूप से विद्यમાન रहते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'षड्रिपु' (6 दुश्मन) - याद रखें: काम, क्रोध, लोभ, मोह।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "धर्म को भारतवर्ष में किस रूप में देखा जाता रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारतवर्ष में धर्म को हमेशा कानून से बड़ा माना गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: धर्म > कानून (भारत की सोच)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "‘फलना-फूलना’ मुहावरे का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: समृद्ध होना या उन्नति करना। <br>वाक्य: आज के युग में ईमानदार व्यक्ति की तुलना में बेईमान अधिक फल-फूल रहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: फल और फूल = समृद्धि की निशानी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "लेखक ने रेलवे स्टेशन पर कितने रुपए का नोट दिया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने दस रुपए के बजाय सौ रुपए का नोट दिया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10 की जगह 100 (एक शून्य की भूल)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "टिकट बाबू लेखक को ढूँढ़ते हुए गाड़ी के डिब्बे में क्यों आए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> टिकट बाबू लेखक के बचे हुए नब्बे रुपए लौटाने के लिए उन्हें ढूँढ़ते हुए आए थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ईमानदारी का सबूत = 90 रुपए वापस करना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "बस कंडक्टर अपने साथ क्या लेकर आया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बस कंडक्टर एक खाली लोटे में दूध और थोड़ा पानी लेकर आया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सेवा भाव = भूखे बच्चों के लिए दूध।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "कहावत का अर्थ: ‘बुराई में रस लेना बुरी बात है’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: किसी की बुराई सुनकर आनंदित होना गलत है। हमें अच्छाई को उजागर करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: रस = आनंद। दूसरों की गलतियों में आनंद न लें।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "तिलक और गांधी ने किस तरह के भारत का सपना देखा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तिलक और गांधी ने एक महान और गौरवशाली भारतवर्ष का सपना देखा था, जहाँ मानवीय मूल्यों का महत्त्व हो।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: तिलक + गांधी = महान आर्य-द्रविड़ भारत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "लेखक ने किसे ‘मूर्खता का पर्याय’ माना जाने लगा है ऐसा कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक के अनुसार आज के समय में ‘ईमानदारी’ को मूर्खता का पर्याय माना जाने लगा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ईमानदारी = मूर्खता (आज की गलत सोच)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "‘कातर ढंग से देखना’ मुहावरे का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: भयभीत होकर या लाचारी से देखना। <br>वाक्य: जब डाकुओं ने बस घेरी, तो यात्री ड्राइवर को कातर ढंग से देखने लगे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: कातर = डरपोक/डरा हुआ।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "भारतवर्ष में किस बात को सबसे बुरा माना जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारतवर्ष में लोभ, मोह, काम, क्रोध को प्रधान मानकर मन को उनके इशारे पर छोड़ देना सबसे बुरा माना जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: विकार के अधीन मन = सबसे बुरा आचरण।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "लेखक को बस यात्रा के दौरान क्या अनुभव हुआ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक को अनुभव हुआ कि आज भी दुनिया में मनुष्यता पूरी तरह समाप्त नहीं हुई है, लोग दूसरों की मदद करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: बस घटना = मनुष्यता का जीवंत प्रमाण।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "रवींद्रनाथ ठाकुर ने अपने प्रार्थना गीत में भगवान से क्या प्रार्थना की थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उन्होंने प्रार्थना की थी कि यदि संसार में केवल नुकसान ही उठाना पड़े, तो भी हे प्रभु! मुझे ऐसी शक्ति दो कि मैं तुम्हारे ऊपर संदेह न करूँ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: नुकसान में भी 'अटल विश्वास' - रवींद्रनाथ की प्रार्थना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "लेखक का मन क्यों बैठ जाता है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक जब अखबारों में ठगी, डकैती, चोरी और भ्रष्टाचार के समाचार पढ़ते हैं, तब उनका मन बैठ जाता है। उन्हें लगता है कि समाज में ईमानदारी खत्म हो गई है और हर व्यक्ति दोषी दिखाई दे रहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अखबार की नकारात्मकता = लेखक का 'मन बैठना' (उदास होना)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "‘जीते-जी मरना’ मुहाવરે का अर्थ स्पष्ट करें।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: बहुत कष्ट में जीवन बिताना। <br>वाक्य: गरीबी के कारण कई लोग जीते-जी मर रहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जीवित होकर भी लाश जैसा दुःख सहना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "धर्म और कानून के अंतर को स्पष्ट कीजिए। (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारत में धर्म को कानून से बड़ा माना गया है। कानून में लोग कमियाँ ढूँढ़कर धोखा दे सकते हैं, लेकिन धर्म से लोग डरते हैं। लोग कानून की त्रुटियों से लाभ उठा सकते हैं, पर धर्म के साथ छल करना पाप समझते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: कानून = नियम (छल संभव); धर्म = नैतिकता (छल मुश्किल)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "बस के यात्रियों ने ड्राइवर के साथ कैसा व्यवहार किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जब बस खराब हुई, तो यात्रियों को लगा कि कंडक्टर डाकुओं को बुलाने गया है। उन्होंने गुस्से में ड्राइवर को घेर लिया और उसे मारने-पीटने पर उतारू हो गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: शक = हिंसा का व्यवहार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "लेखक अंत में क्या निष्कर्ष निकालते हैं? क्या निराश हुआ जाए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक निष्कर्ष निकालते हैं कि समाज में अभी भी अच्छाई और मनुष्यता जीवित है। इसलिए हमें निराश होने की आवश्यकता नहीं है। जीवन में कई ऐसी घटनाएँ होती हैं जो आशा जगाती हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मनुष्यता जीवित है = निराशा की कोई जगह नहीं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "‘हवाइयां उड़ना’ मुहावरे का अर्थ और वाक्य प्रयोग।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: बहुत घबरा जाना / चेहरे का रंग उड़ना। <br>वाक्य: जब यात्रियों ने ड्राइवर को घेर लिया, तो उसके चेहरे पर हवाइयां उड़ने लगीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: हवाइयां = डर का अहसास चेहरे पर दिखना।</p></div>"
+    }
+  ]
+}
