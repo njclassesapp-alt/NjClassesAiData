@@ -2368,3 +2368,4 @@ var Std7_Gujarati_1_Mark = {
     }
   ]
 }
+};
