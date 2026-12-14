@@ -397,3 +397,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "कर्ण का जीवन-दर्शन (काव्य)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘कर्ण का जीवन-दर्शन’ कविता के कवि कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘कर्ण का जीवन-दर्शन’ कविता के कवि रामधारी सिंह ‘दिनकर’ हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘कर्ण’ का तेज ‘दिनकर’ (सूर्य) जैसा होता है। याद रखें: कर्ण = दिनकर।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "रामधारी सिंह ‘दिनकर’ को कौन-सा गौरवपूर्ण पद प्राप्त हुआ था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रामधारी सिंह ‘दिनकर’ को भारत सरकार द्वारा ‘राष्ट्रकवि’ के रूप में सम्मानित किया गया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): दिनकर यानी सूरज, और सूरज पूरे ‘राष्ट्र’ को प्रकाश देता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "कर्ण के अनुसार मनुष्य को वैभव पाकर क्या मिलता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कर्ण के अनुसार वैभव पाकर मनुष्य को ढेर सारी चिंताएँ और अल्प मात्रा में हँसी-खुशी मिलती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): वैभव = बहुत चिंता + थोड़ी हँसी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "कर्ण अपनी दान-वृत्ति के बारे में क्या कहता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कर्ण कहता है कि उसकी हथेलियों से दान की पवित्र नदी हमेशा बहती रहनी चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कर्ण की पहचान = दान। दान की सदा बहती रहे धार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "सोने के महलों के शिखरों पर कौन निवास करते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सोने के महलों के शिखरों पर कबूतर निवास करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): महल में कबूतर, पहाड़ पर गरुड़।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "गरुड़ पक्षी कहाँ रहता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गरुड़ पक्षी महलों में नहीं, बल्कि पहाड़ों की फटी हुई दरारों में रहता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): गरुड़ = पहाड़ की दरारें (Real Hero traits).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "कर्ण के अनुसार कायर पुरुष वैभव पाकर क्या बन जाते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कर्ण के अनुसार स्वर्ण की आभा से चकाचौंध होकर मनुष्य अपना तेज खो देता है और वह दास (गुलाम) बन जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): सोना = तेज की हानि + गुलामी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "पहाड़ों में से क्या निकलता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पहाड़ों को तोड़कर झरनों का अमृत जल निकलता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): पर्वत = प्रपात (झरना)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "कृष्ण कर्ण को क्या प्रलोभन देते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कृष्ण कर्ण को राज्य का प्रलोभन देते हैं और उसे पांडवों का बड़ा भाई होने के नाते सिंहासन पर बैठने को कहते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कृष्ण का ऑफर = राज्य का सिंहासन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "कर्ण को ‘कंचन’ (सोना) की क्या इच्छा नहीं है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कर्ण कहता है कि उसे धन-दौलत या सोने की कोई लालसा नहीं है, क्योंकि यह सब नश्वर है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कर्ण = No कंचन (सोना), No राज्य।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "विषैले साँपों से युद्ध कौन करता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विषैले फणों वाले साँपों के फन पर केवल गरुड़ ही विश्राम करता है और युद्ध करता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): विषैले भुजंग = गरुड़ का शिकार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "कर्ण के अनुसार मनुष्य का सच्चा आभूषण क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कर्ण के अनुसार मनुष्य का सच्चा आभूषण उसकी करुणा और दान की भावना है, न कि स्वर्ण।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): गहना = करुणा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "गरुड़ पक्षी क्या नहीं पहनता?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गरुड़ पक्षी सिर पर किरीट (मुकुट) नहीं पहनता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): गरुड़ = No मुकुट (Crown)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "विपदाओं और संकटों में कौन चमकते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विपदाओं और संकटों में केवल वे ही पुरुष चमकते हैं जो साहसी और धैर्यवान होते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): आंधी-तूफ़ान = वीर पुरुष का निखार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "‘कंचन का भार न ढोते हैं’ - इस पंक्ति का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इसका अर्थ है कि वीर पुरुष और गरुड़ जैसे व्यक्तित्व धन-दौलत के मोह में पड़कर अपना कर्तव्य नहीं भूलते।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): वीर = वजन (सोना) नहीं, कर्तव्य ढोते हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "कर्ण ने स्वयं को गरुड़ क्यों कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि गरुड़ की तरह कर्ण भी महलों के सुख त्यागकर रणक्षेत्र में चुनौतियों का सामना करना चाहता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): गरुड़ = कर्ण (दोनों साहसी और निर्भीक हैं)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "कवि ने ‘वारिधि’ किसे कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि ने ‘वारिधि’ समुद्र को कहा है, जो अपनी मर्यादा में रहता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): वारि + धि = समुद्र (जल को धारण करने वाला)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "कर्ण के अनुसार राज्य पाकर मनुष्य के स्वभाव में क्या परिवर्तन आता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> राज्य पाकर मनुष्य विलासी बन जाता है और उसका आत्मतेज नष्ट हो जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): राज्य = विलासिता + तेज का विनाश।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "कर्ण कृष्ण से क्या विनती करता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कर्ण विनती करता है कि उन्हें उसे राज्य का लोभ नहीं देना चाहिए क्योंकि वह दुर्योधन का साथ नहीं छोड़ सकता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कर्ण की शर्त = मित्रता > साम्राज्य।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "‘फणिबंध’ का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘फणिबंध’ का अर्थ है साँपों का बंधन या नागपाश, जिससे केवल वीर पुरुष ही मुक्ति दिला सकते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): फणि (साँप) + बंध (बंधन) = मुश्किल संकट।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "कर्ण के अनुसार सुख-सुविधाओं में पलने वाले लोगों का क्या हश्र होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुख-सुविधाओं में पलने वाले लोग बाहर से सुंदर दिखते हैं पर अंदर से कमजोर (शक्तिहीन) हो जाते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): सुख = कोमलता + कमजोरी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "कर्ण के चरित्र की दो मुख्य विशेषताएँ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 1. दानवीरता (हमेशा दान देना), 2. निस्वार्थ मित्रता (दुर्योधन के प्रति वफादारी)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कर्ण = दान + दोस्ती।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "‘अमृत क्लेश का पीना’ मुहावरे जैसी पंक्ति का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इसका अर्थ है दुखों और कष्टों को हँसते-हँसते सहन करना ताकि वे अमृत के समान शक्ति प्रदान करें।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): दुःख = शक्ति का स्रोत (अमृत)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "कवि के अनुसार असली पुरुषार्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> असली पुरुषार्थ संघर्षों से लड़ना, गरीबों की सहायता करना और अधर्म के विरुद्ध खड़े रहना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): पुरुषार्थ = संघर्ष + सेवा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "कर्ण ने स्वयं को ‘विपदाओं का दास’ क्यों नहीं माना?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि कर्ण का मानना है कि जो कठिनाइयों से डरता नहीं, वही वास्तव में जीवन जीता है; विपदाएँ उसे निखारती हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): योद्धा विपदा का दास नहीं, उसका स्वामी होता है।</p></div>"
+    }
+  ]
+}
