@@ -530,3 +530,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "स्वराज्य की नींव (एकांकी)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'स्वराज्य की नींव' एकांकी के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'स्वराज्य की नींव' एकांकी के लेखक 'विष्णु प्रभाकर' हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): स्वराज्य का विष्णु (विष्णु प्रभाकर) - याद रखें कि स्वराज्य की नींव रखने वाले 'विष्णु' जी हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'स्वराज्य की नींव' किस साहित्यिक विधा की रचना है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह रचना 'एकांकी' विधा की है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): एक ही दृश्य में स्वराज की नींव = एकांकी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "लक्ष्मीबाई की चिंता का मुख्य कारण क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लक्ष्मीबाई की चिंता का मुख्य कारण यह था कि बहुत यत्न करने पर भी स्वराज्य हाथ में नहीं आ रहा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): स्वराज्य की दूरी = रानी की चिंता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "जूही किसकी सेना के साथ युद्ध करना चाहती थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जूही रानी लक्ष्मीबाई की सेना के साथ अंग्रेजों के विरुद्ध युद्ध करना चाहती थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जूही + झांसी = अटूट प्रेम।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "रानी लक्ष्मीबाई ने किसे अपनी दासी नहीं माना था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी लक्ष्मीबाई ने जूही और मुंदर को अपनी सखी माना था, दासी नहीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): सखी, दासी नहीं - रानी का बड़प्पन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "तात्या टोपे कौन थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तात्या टोपे रानी लक्ष्मीबाई की सेना के महान सेनापति थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): तात्या = तलवार (सेनापति)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "जूही किसे अपना स्वामी मानती थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जूही सेनापति तात्या को अपना स्वामी मानती थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): तात्या के प्रति प्रेम = जूही का समर्पण।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "मुंदर किसके साथ रहना चाहती थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुंदर रानी लक्ष्मीबाई के साथ मरना और जीना चाहती थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): मुंदर + लक्ष्मीबाई = छाया और काया।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "ग्वालियर को फिर से जीतने की खबर किसने दी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ग्वालियर को फिर से जीतने की खबर रघुनाथ राव ने दी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): रघुनाथ = समाचार का साथ।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "स्वराज्य की नींव किसे कहा गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वराज्य की नींव उन शहीदों को कहा गया है जिन्होंने देश की आजादी के लिए अपने प्राणों का बलिदान दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): बलिदान = नींव का पत्थर।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "रानी लक्ष्मीबाई किसके लिए युद्ध कर रही थीं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी लक्ष्मीबाई अपनी झांसी और स्वराज्य की प्राप्ति के लिए युद्ध कर रही थीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): झांसी मेरी है = स्वराज मेरा है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "जूही किस कला में निपुण थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जूही नृत्य कला (नाचने) में निपुण थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जूही का जोश = नृत्य और युद्ध।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "रानी लक्ष्मीबाई को किस बात का दुख था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी को दुख था कि उनके अपने ही लोग विलासिता में डूबे हुए थे और स्वराज्य की उपेक्षा कर रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): भोग-विलास = स्वराज का विनाश।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "मुंदर ने क्या प्रतिज्ञा की थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुंदर ने प्रतिज्ञा की थी कि वह रानी लक्ष्मीबाई के साथ ही रहेगी और उन्हीं के साथ शहीद होगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): साथ रहेंगे, साथ मरेंगे - मुंदर का प्रण।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "शत्रु की सेना कहाँ तक पहुँच गई थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शत्रु की सेना ग्वालियर के बहुत करीब पहुँच गई थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ग्वालियर = मुख्य युद्ध क्षेत्र।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "झांसी की रानी को 'मर्दानी' क्यों कहा गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उनके अदम्य साहस और युद्ध क्षेत्र में पुरुषों की भांति पराक्रम दिखाने के कारण उन्हें 'मर्दानी' कहा गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): साहस = मर्दानी पहचान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "स्वराज्य की नींव के लिए क्या आवश्यक है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वराज्य की नींव के लिए देशभक्ति, त्याग और बलिदान का जज्बा होना आवश्यक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): त्याग + बलिदान = स्वराज्य की नींव।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "तात्या टोपे क्यों विलासिता में खो गए थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तात्या टोपे ग्वालियर के ऐशो-आराम और राव साहब की संगत के कारण विलासिता में खो गए थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): बुरी संगत = लक्ष्य से भटकाव।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "रानी लक्ष्मीबाई ने जूही को क्या आदेश दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी ने जूही को युद्ध की तैयारी करने और विलासिता में डूबे वीरों को जगाने का संकेत दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जागो वीरों - लक्ष्मीबाई का संदेश।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "एकांकी का मुख्य संदेश क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस एकांकी का संदेश है कि स्वराज्य प्राप्ति के लिए व्यक्तिगत मोह त्याग कर राष्ट्रहित को सर्वोपरि रखना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): राष्ट्र प्रथम, स्वार्थ अंतिम।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "लक्ष्मीबाई ग्वालियर पर अपना अधिकार क्यों जमाना चाहती थीं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि ग्वालियर एक रणनीतिक स्थान था जहाँ से वे अंग्रेजों के विरुद्ध युद्ध को अधिक मजबूती से लड़ सकती थीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ग्वालियर = युद्ध का आधार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "मुहावरा: 'आकाश-पाताल एक करना' का अर्थ लिखकर वाक्य में प्रयोग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> कठिन परिश्रम करना। <br><strong>वाक्य:</strong> लक्ष्मीबाई ने स्वराज्य के लिए आकाश-पाताल एक कर दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): आकाश-पाताल = चरम सीमा की मेहनत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "मुहावरा: 'मैदान छोड़ देना' का अर्थ लिखकर वाक्य में प्रयोग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> हार मानकर भाग जाना। <br><strong>वाक्य:</strong> भारतीय वीरों ने युद्ध में कभी मैदान नहीं छोड़ा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): मैदान छोड़ना = कायरता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "मुहावरा: 'प्राणों की बाजी लगाना' का अर्थ लिखकर वाक्य में प्रयोग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> जान की परवाह न करना। <br><strong>वाक्य:</strong> रानी लक्ष्मीबाई ने स्वराज्य की रक्षा के लिए अपने प्राणों की बाजी लगा दी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): बाजी लगाना = सर्वोच्च बलिदान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "लक्ष्मीबाई की सेना का मुख्य आदर्श क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लक्ष्मीबाई की सेना का मुख्य आदर्श 'देश की स्वतंत्रता और गौरव की रक्षा' करना था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): स्वतंत्रता = एकमात्र लक्ष्य।</p></div>"
+    }
+  ]
+}
