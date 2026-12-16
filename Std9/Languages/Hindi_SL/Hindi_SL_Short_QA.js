@@ -929,3 +929,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "गुलमર્ગ કી ખિડકી સે એક રાત (यात्रा-वृत्तांत)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'गुलमर्ग की खिड़की से एक रात' पाठ के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'गुलमर्ग की खिड़की से एक रात' पाठ के लेखक 'मोहन राकेश' हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ગુલ' (ફૂલ) જોઈને 'મોહન' પ્રસન્ન થયા - મોહન રાકેશ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'गुलमर्ग की खिड़की से एक रात' साहित्य का कौन-सा प्रकार है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह साहित्य की 'यात्रा-वृत्तांत' विधा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ક્યાંક 'યાત્રા' કરવા જઈએ તો જ 'ખિડકી' (બારી) માંથી દ્રશ્ય દેખાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "लेखक के अनुसार गुलमर्ग क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक के अनुसार गुलमर्ग केवल एक सैरगाह नहीं है, बल्कि वह एक कोमल एहसास और आत्मीयता का अनुभव है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગુલમર્ગ = દિલથી અનુભવવાની જગ્યા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "गुलमर्ग की हरियाली कैसी दिखाई देती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गुलमर्ग की हरियाली चारों ओर विस्तृत है, जो मखमली और कोमल प्रतीत होती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હરિયાળી = મખમલ જેવી મુલાયમ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "लेखक ने अपनी खिड़की से क्या देखा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने अपनी खिड़की से सामने के मैदान में बरसते बादल और प्रकृति का अद्भुत रूप देखा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખિડકી + વાદળ = અદભૂત દ્રશ્ય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "गुलमर्ग में शाम कैसी होती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गुलमर्ग में शाम के समय बादल नीचे उतर आते हैं और कोहरा सब कुछ अपने आगोश में ले लेता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સાંજે વાદળો નીચે ઉતરીને મિત્ર બની જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "लेखक को क्या लगा कि बादल क्या करेंगे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक को लगा कि बादल नीचे आकर उन्हें अपनी बाहों में समेट लेंगे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વાદળ = ગળે લગાડવાનો અહેસાસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "गुलमर्ग की रात के सन्नाटे में क्या सुनाई देता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गुलमर्ग की रात के सन्नाटे में झींगुरों की आवाज़ और प्रकृति की अपनी खामोशी सुनाई देती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શાંતિ + ઝીંગુર = ગુલમર્ગની રાત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "मुहावरे का अर्थ दें: 'आँखें भर आना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आँखें भर आना - बहुत भावुक हो जाना या आँसू आ जाना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આંખમાં પાણી = અત્યંત લાગણીશીલતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "लेखक ने गुलमर्ग के मैदान को कैसा बताया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने गुलमर्ग के मैदान को एक बड़े हरे-भरे कालीन की तरह बताया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મેદાન = ગ્રીન કાર્પેટ (કાલીન).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "गुलमर्ग में कौन-सा एहसास लेखक के मन में बस गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वहाँ की सुंदरता और आत्मीयता का एहसास लेखक के मन में बस गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સુંદરતા + આત્મીયતા = મનનો અહેસાસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "पहाड़ों पर कोहरा छा जाने पर कैसा अनुभव होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पहाड़ों पर कोहरा छा जाने पर ऐसा लगता है जैसे धरती और आकाश एक हो गए हों।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ધુમ્મસ (કોહરા) = ધરતી-આકાશનું મિલન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "पर्यायवाची शब्द लिखें: 'नभ' और 'समीर'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नभ - आकाश, गगन; समीर - हवा, वायु।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નભમાં પક્ષી ઊડે, સમીર (પવન) લહેરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "लेखक ने गुलमर्ग में बिताई रात को अनोखा क्यों कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि उस रात लेखक ने प्रकृति के अत्यंत निकट होने का अनुभव किया और बादलों की हलचल को करीब से देखा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રકૃતિની નિકટતા = અનોખો અનુભવ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "गुलमर्ग जाने पर लेखक को शुरुआत में कैसा लगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शुरुआत में लेखक को गुलमर्ग एक साधारण जगह जैसा लगा, लेकिन धीरे-धीरे वे इसके मोहपाश में बँध गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પહેલા સાધારણ, પછી ખાસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "विलोम शब्द लिखें: 'शीतल' और 'आत्मीय'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शीतल × उष्ण; आत्मीय × पराया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઠંડુ (શીતલ) સામે ગરમ (ઉષ્ણ), આપણું (આત્મીય) સામે પારકું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "गुलमर्ग में बरफ कब गिरती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गुलमर्ग में सर्दियों के मौसम में भारी बर्फबारी होती है, जो पूरे दृश्य को सफेद कर देती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શિયાળો = બરફની ચાદર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "लेखक ने अपनी यात्रा का वर्णन किस शैली में किया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने अपनी यात्रा का वर्णन वर्णनात्मक और भावात्मक शैली में किया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વર્ણન + ભાવના = લેખકની શૈલી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "गुलमर्ग में लेखक को अकेलेपन का अहसास क्यों नहीं हुआ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि वहाँ की प्रकृति और वातावरण इतना जीवंत था कि वह स्वयं को उसका हिस्सा महसूस करने लगे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રકૃતિ સાથે દોસ્તી = એકલતા દૂર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "गुलमर्ग की खूबसूरती का मुख्य आधार क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वहाँ की अनियंत्रित हरियाली, शांत वातावरण और बादलों का लुका-छिपी का खेल।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હરિયાળી + વાદળ = અસલી સુંદરતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21 (2 ગુણ)",
+      "question": "गुलमर्ग के मैदान में बादल और बिजली का दृश्य कैसा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने देखा कि बादल बहुत नीचे आ गए थे और बिजली की कड़क के साथ बारिश होने वाली थी। उन्हें ऐसा महसूस हो रहा था जैसे बादल उन्हें घेर रहे हैं। यह दृश्य अत्यंत रोमांचक और थोड़ा डरावना भी था, जो लेखक के मन को उद्वेलित कर रहा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નીચે નમેલા વાદળ + કડાકા સાથે વીજળી = રોમાંચક દ્રશ્ય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22 (2 ગુણ)",
+      "question": "गुलमर्ग में हरियाली का वर्णन लेखक ने किस प्रकार किया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक कहते हैं कि गुलमर्ग में चारों ओर हरियाली ही हरियाली है। यहाँ घास इतनी कोमल और मखमली है कि उस पर चलने का अनुभव सुखद होता है। यह हरियाली मैदानों से लेकर पहाड़ों की ढलानों तक फैली हुई है, जो आँखों को बहुत शांति प्रदान करती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મખમલી ઘાસ + ચારેબાજુ લીલોતરી = આંખોને ઠંડક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23 (2 ગુણ)",
+      "question": "लेखक को गुलमर्ग की कौन-सी बात सबसे अधिक प्रभावित करती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक को गुलमर्ग की वह आत्मीयता प्रभावित करती है जो वहाँ जाने वाले हर व्यक्ति को महसूस होती है। उन्हें लगता है कि गुलमर्ग केवल देखने की चीज़ नहीं, बल्कि अपने अंदर समा लेने वाला एक अनुभव है। वहाँ की शांति और प्रकृति का जादुई असर व्यक्ति को स्वयं से जोड़ देता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આત્મીયતા + મનનો અનુભવ = ગુલમર્ગનું જાદુ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24 (2 ગુણ)",
+      "question": "गुलमर्ग में 'रात की खिड़की' से लेखक ने क्या महसूस किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रात के समय जब लेखक होटल की खिड़की के पास खड़े थे, तब उन्होंने बाहर के सन्नाटे और बादलों की गर्जना का अनुभव किया। उन्हें लगा कि प्रकृति अपना रौद्र और सुंदर दोनों रूप दिखा रही है। वह क्षण लेखक के लिए बहुत व्यक्तिगत और भावुक था, जिसे वे कभी भूल नहीं पाए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ખિડકીમાંથી રાતનું અવલોકન = પ્રકૃતિના બે રૂપ (શાંત અને રૌદ્ર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25 (2 ગુણ)",
+      "question": "लेखक ने गुलमर्ग को एक 'एहसास' क्यों कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि गुलमर्ग केवल एक पर्यटन स्थल नहीं है जहाँ लोग फोटो खींचकर वापस आ जाएँ। वहाँ की हवा, हरियाली और खामोशी मनुष्य के अंतर्मन को छू लेती है। लेखक को वहाँ जाकर ऐसा लगा जैसे वह अपनी जड़ों की ओर लौट आए हों, इसलिए उन्होंने इसे एक गहरा एहसास कहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પર્યટન નહીં પણ આંતરિક શાંતિ = એક અહેસાસ.</p></div>"
+    }
+  ]
+}
