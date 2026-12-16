@@ -2671,539 +2671,541 @@ var Std10_Hindi_SL_Short_QA = {
     }
   ]
 },
+
   "17": {
   "chapterNumber": 17,
-  "chapterTitle": "दोहे",
+  "chapterTitle": "कश्मीर",
   "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
   "qa_list": [
     {
       "questionNumber": "પ્રશ્ન 1",
-      "question": "‘दोहे’ पाठ के रचनाकार कौन-कौन से तीन महान कवि हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संत कबीर, गोस्वामी तुलसीदास और रहीम</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘K-T-R’ યાદ રાખો — K = કબીર, T = તુલસીદાસ, R = રહીમ!</p></div>"
+      "question": "‘कश्मीर’ कविता के कवि कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वीरेन्द्र मिश्र</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘વીર’ સૈનિકો જેની રક્ષા કરે છે તેવું સુંદર ‘કશ્મીર’ — એટલે કવિ ‘વીરેન્દ્ર મિશ્ર’ યાદ રાખો!</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 2",
-      "question": "‘दोहे’ पाठ का साहित्य प्रकार क्या है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पद्य (नीतिपरक दोहे / मुक्तक काव्य)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દોહા ગાઈ શકાય તેવી પદ્ય રચના છે, જેમાં જીવનની નીતિમત્તા શીખવવામાં આવી છે.</p></div>"
+      "question": "‘कश्मीर’ पाठ का साहित्य प्रकार क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कविता (प्रकृति एवं सौंदर्य परक गीत / पद्य)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કશ્મીરની સુંદરતાનું ગીત ગાતી રચના એટલે ‘કવિતા (પદ્ય)’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 3",
-      "question": "‘दोहा’ छंद में कितनी पंक्तियाँ और कितने चरण होते हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दो पंक्तियाँ और चार चरण होते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘દો’ એટલે બે — બે લીટી અને ચાર ચરણ ધરાવતો છંદ એટલે ‘દોહા’.</p></div>"
+      "question": "कश्मीर को किस प्रसिद्ध उपमा से जाना जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धरती का स्वर्ग (भूसुरग / भारत का मुकुटमणि)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પૃથ્વી પરનું સ્વર્ગ = ‘કશ્મીર’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 4",
-      "question": "संत कबीर भक्तिकाल की किस काव्यधारा के प्रमुख कवि हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निर्गुण भक्तिधारा (ज्ञानाश्रयी शाखा) के।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કબીર મૂર્તિપૂજાને બદલે નિરાકાર ઈશ્વરને માનતા, એટલે ‘નિર્ગુણ ભક્તિધારા’.</p></div>"
+      "question": "‘कश्मीर’ कविता में किसकी अनुपम छटा का वर्णन किया गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कश्मीर की प्राकृतिक सुंदरता, घाटियों, झीलों और पर्वतों की छटा का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કશ્મીરની ઓળખ = ‘પર્વતો, ખીણો અને સરોવરોનું પ્રાકૃતિક સૌંદર્ય’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 5",
-      "question": "गोस्वामी तुलसीदास भक्तिकाल की किस शाखा के सर्वश्रेष्ठ कवि हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सगुण भक्तिधारा (रामभक्ति शाखा) के।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘રામચરિતમાનસ’ ના રચયિતા તુલસીદાસ = ‘રામભક્તિ શાખા’.</p></div>"
+      "question": "कश्मीर के पर्वत किससे ढके रहते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उज्ज्वल और श्वेत बर्फ (हिम) से।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સફેદ ‘બરફ (હિમ)’ થી ઢંકાયેલા પર્વતો કશ્મીરની શોભા છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 6",
-      "question": "कवि रहीम का पूरा नाम क्या था?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अब्दुल रहीम खानखाना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અકબરના નવરત્નોમાંના એક — ‘અબ્દુલ રહીમ ખાનખાના’.</p></div>"
+      "question": "कश्मीर की झीलों में क्या तैरते हुए दिखाई देते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुंदर शिकारे (नावें) और कमल के फूल।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કશ્મીરની દાલ ઝીલમાં ચાલતી સુંદર લાકડાની હોડીને ‘શિકારા’ કહેવાય.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 7",
-      "question": "कबीर के अनुसार यदि सामने गुरु और गोविंद (ईश्वर) दोनों खड़े हों, तो पहले किसके चरण स्पर्श करने चाहिए?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गुरु के चरण स्पर्श करने चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઈશ્વર સુધી પહોંચવાનો રસ્તો ‘ગુરુ’ બતાવે છે, એટલે પહેલું સ્થાન ગુરુનું!</p></div>"
+      "question": "कश्मीर में किस सुगंधित और मूल्यवान फसल की खेती होती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> केसर (कुंकुम) की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતમાં ‘કેસર’ ની ખેતી માત્ર કશ્મીરમાં જ થાય છે!</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 8",
-      "question": "कबीर ने गुरु को गोविंद से भी पहले स्थान क्यों दिया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि गुरु ने ही हमें ज्ञान देकर ईश्वर (गोविंद) को पहचानने का मार्ग दिखाया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘ગોવિંદ દિયો બતાય’ — ભગવાનની ઓળખ ગુરુ કરાવે છે.</p></div>"
+      "question": "कश्मीर की घाटियों में कौन-से प्रसिद्ध वृक्ष पाए जाते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> चिनार और देवदार के ऊँचे-ऊँचे वृक्ष।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કશ્મીરના બે ખાસ વૃક્ષો = ‘ચિનાર અને દેવદાર’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 9",
-      "question": "‘जब मैं था तब हरि नहीं, अब हरि हैं मैं नाहिं’ — यहाँ ‘मैं’ शब्द का क्या अर्थ है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अहंकार (घमंड)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘હું જ બધું છું’ એવો ભાવ એટલે ‘મેં = અહંકાર’.</p></div>"
+      "question": "सूर्य की किरणें जब बर्फ से ढके पर्वतों पर पड़ती हैं, तो कैसा दृश्य उत्पन्न होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पर्वतों की चोटियाँ सोने (स्वर्ण) की तरह चमकने लगती हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સફેદ બરફ + સૂરજનાં કિરણો = ‘સોનેરી ચમક’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 10",
-      "question": "मनुष्य के हृदय में ईश्वर (हरि) का निवास कब होता है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जब हृदय से ‘मैं’ अर्थात् अहंकार और अज्ञान का अंधकार मिट जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘અહંકાર જાય -> ઈશ્વર આવે’ — બંને એકસાથે રહી શકતા નથી.</p></div>"
+      "question": "कश्मीर की वादियों में बहने वाले झरने कैसा संगीत सुनाते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कल-कल और मधुर संगीत।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝરણાનો અવાજ હંમેશા ‘કલ-કલ’ મધુર હોય છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 11",
-      "question": "कस्तूरी कहाँ बसती है, जिसे मृग अज्ञानवश पूरे वन में ढूँढ़ता फिरता है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वयं मृग की नाभि (कुंडल) में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સુગંધિત કસ્તૂરી હરણની ‘નાભિ’ માં જ હોય છે, છતાં તે જંગલમાં શોધે છે.</p></div>"
+      "question": "कश्मीर की धरती पर किसका साम्राज्य दिखाई देता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्राकृतिक सौंदर्य, शांति और सद्भाव का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કશ્મીર = ‘સૌંદર્ય અને શાંતિ’ નું ધામ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 12",
-      "question": "कस्तूरी और मृग के दृष्टांत से कबीर क्या संदेश देते हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कि ईश्वर प्रत्येक प्राणी के हृदय (घट-घट) में बसते हैं, पर अज्ञानी मनुष्य उन्हें बाहर तीर्थों और जंगलों में ढूँढ़ता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘ઘટ-ઘટ રામ હૈ’ — ભગવાન આપણી અંદર જ છે.</p></div>"
+      "question": "भारत के मानचित्र में कश्मीर का स्थान किसके समान शोभा पाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारतमाता के मस्तक के मुकुट के समान।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નકશામાં સૌથી ઉપર = ‘ભારતમાતાનો મુગટ’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 13",
-      "question": "कबीर जब संसार में बुरा व्यक्ति खोजने निकले, तो उन्हें अंत में क्या ज्ञान हुआ?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कि बाहर कोई बुरा नहीं है; अपने मन में झाँकने पर पता चला कि स्वयं से बुरा कोई नहीं है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બીજાના દોષ જોવાને બદલે ‘પોતાનું મન તપાસવું’.</p></div>"
+      "question": "कश्मीर में किस ऋतु में रंग-बिरंगे फूलों की बहार आ जाती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बसंत ऋतु में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફૂલોની ઋતુ એટલે ‘વસંત ઋતુ’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 14",
-      "question": "कबीर के अनुसार सच्चा पंडित (ज्ञानी) कौन होता है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जो ‘ढाई आखर प्रेम का’ (ईश्वर और प्राणीमात्र से सच्चा प्रेम) पढ़ता और जीवन में अपनाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટા પુસ્તકો નહીં, પણ ‘ઢાઈ આખર પ્રેમ’ ભણનાર જ સાચો પંડિત!</p></div>"
+      "question": "शरद ऋतु में चिनार के पत्ते किस रंग के हो जाते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुनहरे और लाल (सिंदूरी) रंग के।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાનખર (શરદ) માં ચિનારના પાંદડા ‘લાલ-સોનેરી’ બની જાય છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 15",
-      "question": "तुलसीदास के अनुसार हमें किस घर में भूलकर भी नहीं जाना चाहिए?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जिस घर में हमारे जाने पर लोगों के मन में प्रसन्नता (हर्ष) न हो और आँखों में स्नेह (प्रेम) न दिखाई दे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યાં ‘આવકાર અને આંખોમાં પ્રેમ’ ન હોય ત્યાં સોનું વરસતું હોય તોય ન જવું.</p></div>"
+      "question": "कश्मीर की संस्कृति किस भावना का प्रतीक है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आपसी प्रेम, भाईचारे, कला और साहित्य की समृद्धि का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કશ્મીરિયત = ‘પ્રેમ અને ભાઈચારો’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 16",
-      "question": "तुलसीदास ने संसार में सबके साथ कैसा व्यवहार करने का उपदेश दिया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नदी और नाव के संयोग की तरह सबसे प्रेम और सद्भाव से हिल-मिलकर रहने का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેમ ‘નદી અને નાવ’ હળીમળીને ચાલે, તેમ સૌની સાથે હળીમળીને રહેવું.</p></div>"
+      "question": "कवि वीरेन्द्र मिश्र हिंदी साहित्य की किस विधा के लिए विशेष रूप से प्रसिद्ध हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नवगीत और लयात्मक गीतों के लिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વીરેન્દ્ર મિશ્ર જાણીતા ‘ગીતકાર / નવગીત કવિ’ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 17",
-      "question": "तुलसीदास के अनुसार धर्म का मूल और पाप का मूल क्या-क्या हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धर्म का मूल ‘दया’ है और पाप का मूल ‘अभिमान’ (घमंड) है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘ધર્મ = દયા’ અને ‘પાપ = અભિમાન’ — આ જોડી કાયમ યાદ રાખો.</p></div>"
+      "question": "‘कश्मीर’ कविता में प्रकृति के किन-किन तत्वों का सुंदर चित्रण हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हिमशिखर, झीलें, झरने, बादल, वन-उपवन, फूल और सुगंधित पवन का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘પર્વત, ઝીલ, ઝરણાં, વાદળ અને ફૂલો’ — પ્રકૃતિના પાંચ રત્નો.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 18",
-      "question": "तुलसीदास ने मीठे वचनों को किसके समान प्रभावशाली बताया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वशीकरण मंत्र के समान (जो सबको अपना बना लेता है और चारों ओर सुख फैलाता है)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મીઠી વાણી = ‘વશીકરણ મંત્ર’ (બધાને વશ કરી લે તેવી શક્તિ).</p></div>"
+      "question": "कश्मीर की प्राकृतिक सुंदरता देखकर मन पर क्या प्रभाव पड़ता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मन आनंद, शांति और दिव्य अनुभूति से भर जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુદરતનું સૌંદર્ય મનને ‘શાંતિ અને આનંદ’ આપે છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 19",
-      "question": "रहीम ने प्रेम रूपी धागे को झटके से न तोड़ने की सलाह क्यों दी है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि प्रेम का धागा एक बार टूटने पर पुनः पहले जैसा नहीं जुड़ता, और जुड़ने पर भी उसमें गाँठ (मनमुटाव) पड़ जाती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તૂટેલો દોરો જોડીએ તો ‘ગાંઠ’ પડે, તેમ સંબંધ તૂટ્યા પછી મનમાં ખટરાગ રહી જાય.</p></div>"
+      "question": "संधि-विच्छेद कीजिए: ‘हिमाच्छादित’ और ‘भूसुरग’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हिमाच्छादित = हिम + आच्छादित; भूसुरग = भू + सुरग (स्वर्ग)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિમ + આચ્છાદિત = હિમાચ્છાદિત; ભૂ (ધરતી) + સુરગ (સ્વર્ગ) = ભૂસુરગ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 20",
-      "question": "‘तरुवर फल नहिं खात है, सरवर पियहि न पान’ — इस पंक्ति के माध्यम से रहीम किस गुण की महिमा बताते हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> परोपकार (दूसरों की भलाई के लिए संपत्ति का संचय करने) की महिमा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વૃક્ષ, સરોવર અને સજ્જન પુરુષો — ત્રણેય ‘પરોપકાર’ માટે જીવે છે.</p></div>"
+      "question": "‘कश्मीर’ कविता का मुख्य संदेश क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रकृति के अनुपम सौंदर्य से प्रेम करने तथा कश्मीर की शांति, अखंडता और गौरव की रक्षा करने का संदेश।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘પ્રકૃતિ પ્રેમ + શાંતિ + રાષ્ટ્રીય અખંડિતતા’ — આ જ કવિતાનો સંદેશ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 21",
-      "question": "रहीम ने बड़े लोगों को देखकर छोटे लोगों की उपेक्षा न करने के लिए किन दो वस्तुओं का उदाहरण दिया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुई और तलवार का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાની ‘સોય’ અને મોટી ‘તલવાર’ — જ્યાં સોય કામ આવે ત્યાં તલવાર નકામી છે!</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: ‘कश्मीर’ कविता के रचनाकार _______ हैं।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वीरेन्द्र मिश्र</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિનું નામ ‘વીરેન્દ્ર મિશ્ર’ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 22",
-      "question": "उत्तम स्वभाव वाले व्यक्ति पर बुरी संगति का असर क्यों नहीं होता? रहीम ने किसका उदाहरण दिया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> चंदन के वृक्ष और विषैले साँपों का (साँप लिपटे रहने पर भी चंदन में विष नहीं फैलता)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘ચંદનનું ઝાડ + ઝેરી સાપ’ — સાપ વીંટળાયેલા રહે તોય ચંદન પોતાની શીતળતા છોડતું નથી.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: अपनी अनुपम प्राकृतिक सुंदरता के कारण कश्मीर को धरती का _______ कहा जाता है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वर्ग</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધરતીનું ‘સ્વર્ગ’ = કશ્મીર.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 23",
-      "question": "ખાલી જગ્યા પૂરો: गुरु गोविंद दोऊ खड़े, काके लागूं _______।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पाय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બીજી લીટીમાં ‘બતાય’ છે, એટલે પ્રાસ મેળવવા ‘પાય’ આવશે.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: कश्मीर की घाटियों में _______ और देवदार के वृक्ष शोभा बढ़ाते हैं।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> चिनार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દેવદાર સાથે ‘ચિનાર’ ની જોડી યાદ રાખો.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 24",
-      "question": "ખાલી જગ્યા પૂરો: पोथी पढ़ि-पढ़ि जग मुआ, _______ भया न कोय।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पंडित</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોથી વાંચવાથી ‘પંડિત’ બનાતું નથી.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: कश्मीर भारतमाता के मस्तक के _______ के समान सुशोभित है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुकुट / ताज</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મસ્તક પર શોભતો ‘મુગટ’ = કશ્મીર.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 25",
-      "question": "ખાલી જગ્યા પૂરો: दया धर्म का मूल है, पाप मूल _______।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अभिमान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાપનું મૂળ = ‘અભિમાન’.</p></div>"
+      "question": "શબ્દાર્થ લખો: ‘वादि’ (वादी) અને ‘शिकारा’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वादी = घाटी (Valley); शिकारा = कश्मीर की झीलों में चलने वाली सुंदर छोटी नाव</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાદી = ખીણ; શિકારા = કશ્મીરી હોડી.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 26",
-      "question": "ખાલી જગ્યા પૂરો: रहिमन धागा _______ का, मत तोड़ो चटकाय।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रेम</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘પ્રેમ’ નો દોરો ઝાટકાથી તોડવો નહીં.</p></div>"
+      "question": "શબ્દાર્થ લખો: ‘छटा’ અને ‘सुरभित’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> छटा = शोभा / सुंदरता / आभा; सुरभित = सुगंधित / महकता हुआ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છટા = શોભા; સુરભિત = સુગંધિત.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 27",
-      "question": "શબ્દાર્થ લખો: ‘तरुवर’ અને ‘सरवर’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तरुवर = वृक्ष / पेड़; सरवर = सरोवर / तालाब</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તરુ = વૃક્ષ અને સર = સરોવર.</p></div>"
+      "question": "વિરોધી શબ્દ લખો: ‘स्वर्ग’ અને ‘सौंदर्य’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वर्ग × नरक; सौंदर्य × कुरूपता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્વર્ગ × નરક અને સૌંદર્ય × કુરૂપતા.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 28",
-      "question": "શબ્દાર્થ લખો: ‘बलिहारी’ અને ‘भुजंग’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बलिहारी = न्योछावर / समर्पित; भुजंग = साँप / सर्प</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બલિહારી = ઓવારી જવું; ભુજંગ = સાપ.</p></div>"
+      "question": "વિરોધી શબ્દ લખો: ‘शीतल’ અને ‘शांति’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शीतल × उष्ण (तप्त); शांति × अशांति</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શીતળ × ઉષ્ણ અને શાંતિ × અશાંતિ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 29",
-      "question": "વિરોધી શબ્દ લખો: ‘अभिमान’ અને ‘उत्तम’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अभिमान × नम्रता (विनय); उत्तम × अधम (निकृष्ट)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અભિમાન × નમ્રતા અને ઉત્તમ × અધમ.</p></div>"
+      "question": "શબ્દસમૂહ માટે એક શબ્દ લખો: ‘दो पर्वतों के बीच की समतल भूमि’ અને ‘बर्फ से ढकी पर्वत की चोटी’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> घाटी (वादी); हिमशिखर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે પર્વત વચ્ચે = ખીણ (વાદી); બરફનું શિખર = હિમશિખર.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 30",
-      "question": "ખરું કે ખોટું જણાવો: रहीम के अनुसार तलवार बड़ी होती है, इसलिए समाज में सुई जैसे छोटे लोगों का कोई महत्व नहीं होता।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ખોટું (गलत) — रहीम ने स्पष्ट कहा है कि जहाँ सुई का काम होता है, वहाँ तलवार कुछ नहीं कर सकती।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દરેક નાની વસ્તુનું પણ પોતાનું અલગ મહત્વ હોય છે — તેથી વિધાન ખોટું.</p></div>"
+      "question": "ખરું કે ખોટું જણાવો: ‘कश्मीर’ कविता में कवि वीरेन्द्र मिश्र ने कश्मीर को एक शुष्क और मरुस्थलीय प्रदेश बताया है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ખોટું (गलत) — कवि ने कश्मीर को बर्फ से ढके पर्वतों, झीलों, झरनों और फूलों से भरपूर धरती का स्वर्ग बताया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કશ્મીર રણ નહીં પણ ‘ધરતીનું સ્વર્ગ’ છે — તેથી વિધાન ખોટું.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 31",
-      "question": "(2 ગુણ) ‘गुरु गोविंद दोऊ खड़े...’ दोहे में कबीर ने गुरु की महिमा किस प्रकार बताई है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कबीरदास कहते हैं कि यदि मेरे सामने गुरु और गोविंद (ईश्वर) दोनों एक साथ खड़े हों, तो मैं पहले अपने गुरु के ही चरण स्पर्श करूँगा। मैं अपने गुरु पर बलिहारी (न्योछावर) जाता हूँ, क्योंकि उन्होंने ही मुझे ज्ञान और भक्ति का मार्ग दिखाकर ईश्वर की पहचान कराई है। इस प्रकार गुरु का स्थान ईश्वर से भी श्रेष्ठ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુરુ અને ગોવિંદ સામે ઊભા છે -> પહેલા ગુરુને પ્રણામ -> કારણ કે ગુરુએ જ ભગવાનની ઓળખ કરાવી.</p></div>"
+      "question": "(2 ગુણ) कश्मीर को ‘धरती का स्वर्ग’ क्यों कहा जाता है? कविता के आधार पर स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कश्मीर की प्राकृतिक सुंदरता इतनी अद्भुत और अलौकिक है कि वह स्वर्ग के समान प्रतीत होती है। यहाँ उज्ज्वल बर्फ से ढकी पर्वत चोटियाँ, निर्मल जल से भरी झीलें, कल-कल बहते झरने, चिनार व देवदार के हरे-भरे वन तथा केसर और रंग-बिरंगे फूलों की घाटियाँ हैं। प्रकृति की इसी अनुपम छटा के कारण कश्मीर को ‘धरती का स्वर्ग’ कहा जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 4 પ્રાકૃતિક તત્વો લખો — (1) બરફીલા પર્વતો, (2) નિર્મળ ઝીલો અને ઝરણાં, (3) ચિનાર-દેવદારના વનો, (4) કેસર અને ફૂલોની ખીણો.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 32",
-      "question": "(2 ગુણ) कबीर ने प्रेम के ‘ढाई आखर’ को पोथियों के ज्ञान से श्रेष्ठ क्यों माना है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कबीर का मानना है कि केवल बड़ी-बड़ी धार्मिक पुस्तकें (पोथियाँ) पढ़ने से कोई व्यक्ति सच्चा ज्ञानी या पंडित नहीं बन जाता, जब तक उसके हृदय में प्राणीमात्र के प्रति प्रेम और करुणा न हो। जो व्यक्ति ‘प्रेम’ के ढाई अक्षरों के मर्म को समझकर सबके साथ सद्भाव रखता है, वही वास्तव में सबसे बड़ा ज्ञानी और पंडित है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પુસ્તકિયું જ્ઞાન = અધૂરું; પ્રેમ અને કરુણાનું આચરણ = સાચું જ્ઞાન.</p></div>"
+      "question": "(2 ગુણ) प्रातःकाल सूर्योदय के समय कश्मीर के पर्वतों की शोभा कैसी दिखाई देती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रातःकाल जब उगते हुए सूर्य की सुनहरी किरणें कश्मीर के बर्फ से ढके श्वेत पर्वत शिखरों पर पड़ती हैं, तो वे चोटियाँ सोने (स्वर्ण) के मुकुट की भाँति चमकने लगती हैं। चारों ओर शीतल और सुगंधित पवन बहने लगती है तथा प्रकृति नवचेतना और आनंद से खिल उठती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂર્યોદયના સોનેરી કિરણો + સફેદ હિમશિખરો = ‘સોનાના મુગટ જેવી ચમક’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 33",
-      "question": "(2 ગુણ) तुलसीदास के अनुसार मीठे वचन बोलने के क्या लाभ हैं? स्पष्ट कीजिए।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुलसीदास जी के अनुसार मीठे और मधुर वचन बोलने से चारों ओर सुख और शांति का वातावरण फैलता है। मीठी वाणी एक वशीकरण मंत्र के समान कार्य करती है, जो पराए लोगों को भी अपना बना लेती है। इसलिए मनुष्य को कठोर वचन त्यागकर सदैव मधुर वाणी का प्रयोग करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મીઠી વાણી = (1) ચારેબાજુ સુખ, (2) વશીકરણ મંત્ર જેવી અસર, (3) પારકાને પોતાના બનાવે.</p></div>"
+      "question": "(2 ગુણ) कश्मीर की झीलों और घाटियों के सौंदर्य का वर्णन अपने शब्दों में कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कश्मीर की झीलों का जल दर्पण के समान स्वच्छ और शांत है, जिसमें आसपास के पर्वतों और बादलों की सुंदर परछाई दिखाई देती है। इन झीलों में कमल के फूल खिले रहते हैं और रंग-बिरंगे शिकारे तैरते रहते हैं। वहीं घाटियों में केसर की महक और बसंत के फूलों की बहार दर्शकों का मन मोह लेती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝીલ (દર્પણ જેવું પાણી + કમળ + શિકારા) અને ખીણો (કેસર + રંગબેરંગી ફૂલો).</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 34",
-      "question": "(2 ગુણ) रहीम ने ‘तरुवर’ और ‘सरवर’ के उदाहरण द्वारा परोपकार का महत्व कैसे समझाया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रहीम कहते हैं कि जिस प्रकार वृक्ष (तरुवर) अपने फल स्वयं नहीं खाता और सरोवर (सरवर) अपना पानी स्वयं नहीं पीता, उसी प्रकार सज्जन और महापुरुष भी अपने लिए नहीं बल्कि दूसरों की भलाई (परोपकार) के लिए ही धन-संपत्ति का संचय करते हैं। प्रकृति हमें निस्वार्थ सेवा करने की प्रेरणा देती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વૃક્ષ (ફળ) + સરોવર (પાણી) + સજ્જન (સંપત્તિ) = ત્રણેય બીજાના ભલા માટે!</p></div>"
+      "question": "(2 ગુણ) कश्मीर को ‘भारत का मुकुटमणि’ क्यों कहा जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारत के मानचित्र में कश्मीर सबसे ऊपर उत्तर दिशा में स्थित है, जैसे किसी राजा या देवी के मस्तक पर सुंदर मुकुट सुशोभित होता है। अपनी अपार प्राकृतिक सुषमा, समृद्ध सांस्कृतिक विरासत और सामरिक महत्व के कारण कश्मीर भारत के गौरव का प्रतीक है। इसलिए इसे ‘भारत का मुकुटमणि’ कहा जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભૌગોલિક સ્થાન (ઉત્તર દિશામાં મસ્તક પર) + પ્રાકૃતિક અને સાંસ્કૃતિક ગૌરવ = મુગટમણિ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 35",
-      "question": "(2 ગુણ) ‘रहिमन देख बड़ेन को, लघु न दीजिए डारि’ — इस दोहे का भावार्थ लिखिए।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस दोहे में रहीम समझाते हैं कि बड़े या शक्तिशाली लोगों का साथ मिल जाने पर छोटे या साधारण लोगों की उपेक्षा (तिरस्कार) नहीं करनी चाहिए। जिस प्रकार कपड़े सिलने के लिए छोटी-सी सुई की आवश्यकता होती है और वहाँ बड़ी तलवार कोई काम नहीं कर सकती, उसी प्रकार जीवन में हर छोटे-बड़े व्यक्ति का अपना विशेष महत्व होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટા લોકો મળે તો નાનાને ભૂલવા નહીં — જ્યાં ‘સોય’ કામ લાગે ત્યાં ‘તલવાર’ ન ચાલે.</p></div>"
+      "question": "(2 ગુણ) ‘कश्मीर’ कविता का केंद्रीय भाव (संदेश) लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘कश्मीर’ कविता में कवि वीरेन्द्र मिश्र ने कश्मीर के अलौकिक प्राकृतिक सौंदर्य और सांस्कृतिक महिमा का मनोहारी चित्रण किया है। कविता हमें प्रकृति से प्रेम करने, पर्यावरण की सुंदरता को बनाए रखने तथा देश के इस अनुपम भूभाग में सदैव शांति, प्रेम और सद्भाव कायम रखने का संदेश देती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘પ્રકૃતિનું જતન + શાંતિ અને સદ્ભાવની રક્ષા’ — આ જ કવિતાનો મુખ્ય સંદેશ છે.</p></div>"
     }
   ]
 },
+
 "18": {
   "chapterNumber": 18,
-  "chapterTitle": "मुक्ति",
+  "chapterTitle": "रचना",
   "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
   "qa_list": [
     {
       "questionNumber": "પ્રશ્ન 1",
-      "question": "‘मुक्ति’ कहानी के लेखक कौन हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यादवेंद्र शर्मा 'चंद्र'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાત્રે ‘ચંદ્ર’ નો પ્રકાશ અંધકારમાંથી ‘મુક્તિ’ અપાવે છે — એટલે ‘યાદવેન્દ્ર શર્મા ચંદ્ર’ યાદ રાખો!</p></div>"
+      "question": "‘रचना’ एकांकी के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रघुवीर चौधरी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુજરાતી-હિન્દીના જ્ઞાનપીઠ વિજેતા સાહિત્યકાર ‘રઘુવીર ચૌધરી’ એ ‘રચના’ એકાંકી લખી છે!</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 2",
-      "question": "‘मुक्ति’ पाठ का साहित्य प्रकार क्या है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कहानी (संवेदनशील सामाजिक एवं मनोवैज्ञानिक कहानी)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માનવીય સંવેદના અને સ્વતંત્રતાની ભાવના વર્ણવતી ‘કહાની’ છે.</p></div>"
+      "question": "‘रचना’ पाठ का साहित्य प्रकार क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एकांकी (एक अंक वाला नाटक)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક જ અંકમાં પૂરું થતું નાટક એટલે ‘એકાંકી’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 3",
-      "question": "यादवेंद्र शर्मा 'चंद्र' मुख्य रूप से किस प्रदेश के जनजीवन के प्रसिद्ध कथाकार हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> राजस्थान के।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાજસ્થાનની માટી અને સંસ્કૃતિના જાણીતા લેખક = યાદવેન્દ્ર શર્મા ‘ચંદ્ર’.</p></div>"
+      "question": "रघुवीर चौधरी को भारतीय साहित्य के किस सर्वोच्च पुरस्कार से सम्मानित किया गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ज्ञानपीठ पुरस्कार से।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘અમૃતા’ નવલકથા અને સમગ્ર સાહિત્ય માટે તેમને ‘જ્ઞાનપીઠ પુરસ્કાર’ મળ્યો છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 4",
-      "question": "‘मुक्ति’ कहानी का केंद्रीय भाव (मूल संवेदना) क्या है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वतंत्रता (मुक्ति) का महत्व और प्राणीमात्र के प्रति करुणा एवं सहानुभूति।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આખા પાઠનો આત્મા = ‘સ્વતંત્રતાનું મહત્વ અને જીવ-દયા’.</p></div>"
+      "question": "‘रचना’ एकांकी की केंद्रीय एवं प्रमुख पात्र कौन है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रचना (एक शिक्षित, संवेदनशील और स्वाभिमानी युवती)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠનું શીર્ષક જ મુખ્ય નાયિકા ‘રચના’ ના નામ પરથી છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 5",
-      "question": "संसार के प्रत्येक जीव-जंतु और मनुष्य को सबसे प्रिय वस्तु क्या होती है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपनी स्वतंत्रता (आजादी)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દરેક પ્રાણી માટે સૌથી મોટું સુખ = ‘આઝાદી’.</p></div>"
+      "question": "‘रचना’ शब्द के दो प्रमुख अर्थ क्या हैं जो इस एकांकी में सार्थक होते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पहला अर्थ नायिका ‘रचना’ का व्यक्तित्व और दूसरा अर्थ ‘नवनिर्माण या सृजन (Creation)’।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘રચના’ = (1) પાત્રનું નામ અને (2) સર્જન/નવનિર્માણ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 6",
-      "question": "बंधन या कैद में रहने वाले प्राणी के मन में कौन-सी प्रबल इच्छा सदैव बनी रहती है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बंधन से मुक्त होकर स्वतंत्र वातावरण में स्वच्छंद विचरण करने की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કેદમાં રહેનારની એક જ ઝંખના = ‘બંધનમાંથી મુક્તિ’.</p></div>"
+      "question": "एकांकी की मुख्य पात्र रचना का स्वभाव कैसा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वह अत्यंत स्पष्टवादी, विवेकशील, आत्मसम्मानी और रचनात्मक सोच रखने वाली युवती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રચનાના 3 ગુણ = ‘સ્પષ્ટવક્તા, વિવેકશીલ અને સ્વાભિમાની’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 7",
-      "question": "सोने के पिंजरे और स्वादिष्ट भोजन के बावजूद बंदी प्राणी सुखी क्यों नहीं रहता?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि पराधीनता (गुलामी) में जीवन का वास्तविक आनंद और स्वाभिमान नष्ट हो जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પિંજરું સોનાનું હોય તોય તે ‘કેદ’ જ કહેવાય!</p></div>"
+      "question": "‘रचना’ एकांकी में किस प्रकार की सामाजिक और पारिवारिक समस्या को उठाया गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आधुनिक पीढ़ी और पुरानी पीढ़ी के विचारों के अंतर तथा नारी के आत्मसम्मान और निर्णय-स्वतंत्रता की समस्या को।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જૂની અને નવી પેઢીના વિચારોનું સંતુલન તથા ‘નારીનું આત્મસન્માન’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 8",
-      "question": "किसी प्राणी पर सच्ची दया दिखाने का सर्वोत्तम रूप क्या है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उसे बंधन से मुक्त करके स्वतंत्र जीवन जीने का अधिकार देना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાચી દયા = ‘સ્વતંત્રતાનું દાન’ (મુક્તિ આપવી).</p></div>"
+      "question": "रचना जीवन में किस बात को सर्वाधिक महत्व देती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सत्य, पारदर्शिता, परस्पर विश्वास और सृजनात्मक कार्य को।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રચના માટે ‘સત્ય અને પરસ્પર વિશ્વાસ’ સૌથી મોટા મૂલ્યો છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 9",
-      "question": "स्वार्थवश दूसरों को कैद या नियंत्रण में रखने की प्रवृत्ति किसका प्रतीक है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संकीर्ण मानसिकता और अमानवीय क्रूरता का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બીજાની આઝાદી છીનવી લેવી તે ‘ક્રૂરતા અને સ્વાર્થ’ છે.</p></div>"
+      "question": "रचना किस प्रकार के दिखावे और आडंबर का विरोध करती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> झूठी प्रतिष्ठा, दहेज या धन के प्रदर्शन और खोखली सामाजिक औपचारिकताओं का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખોટા ‘દેખાડા અને ઔપચારિકતા’ નો રચના વિરોધ કરે છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 10",
-      "question": "कहानी में ‘मुक्ति’ शब्द किस व्यापक अर्थ को प्रकट करता है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शारीरिक बंधन, पराधीनता और मानसिक पीड़ा से छुटकारा पाकर स्वतंत्र होने को।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘શારીરિક + માનસિક બંધનમાંથી છુટકારો’ = મુક્તિ.</p></div>"
+      "question": "किसी भी संबंध की मजबूती के लिए रचना किसे अनिवार्य मानती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विचारों की स्पष्टता, आपसी समझ और एक-दूसरे के प्रति सम्मान को।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંબંધનો પાયો = ‘સમજણ અને સન્માન’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 11",
-      "question": "परतंत्रता (गुलामी) को जीवन का सबसे बड़ा अभिशाप क्यों माना गया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि परतंत्र प्राणी अपनी इच्छा से चलने, बोलने या जीने के लिए भी स्वतंत्र नहीं होता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરાધીન વ્યક્તિ બીજાની ઈચ્છાનો ‘ગુલામ’ બની જાય છે.</p></div>"
+      "question": "एकांकी विधा की सबसे प्रमुख विशेषता क्या होती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संक्षिप्तता, एक ही मुख्य घटना (कथानक), सजीव संवाद और रंगमंचीय प्रभाव।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકાંકી = ‘ટૂંકું કથાનક + ચોટદાર સંવાદ + અભિનયક્ષમતા’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 12",
-      "question": "जब किसी बंदी प्राणी को मुक्ति मिलती है, तो उसके व्यवहार में क्या परिवर्तन दिखाई देता है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उसमें नया उत्साह, स्फूर्ति, आनंद और जीवन के प्रति उमंग जाग उठती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુક્તિ મળતા જ ‘ઉત્સાહ અને આનંદ’ નો સંચાર થાય છે.</p></div>"
+      "question": "रघुवीर चौधरी के लेखन की प्रमुख विशेषता क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मानवीय संवेदना, गांधीवादी एवं नैतिक जीवन-मूल्य तथा सहज-सजीव संवाद-शैली।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રઘુવીર ચૌધરી = ‘નૈતિક મૂલ્યો + સહજ સંવાદ’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 13",
-      "question": "सच्चा प्रेम अधिकार जमाने में है या स्वतंत्रता देने में?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सच्चा प्रेम दूसरे की खुशी और स्वतंत्रता का सम्मान करने में निहित है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘પ્રેમ બાંધતો નથી, મુક્ત કરે છે’ — આ વાક્ય યાદ રાખો.</p></div>"
+      "question": "शिक्षित और आत्मनिर्भर नारी समाज में किस प्रकार का परिवर्तन ला सकती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वह रूढ़ियों को तोड़कर परिवार और समाज में समानता, विवेक और सकारात्मक सृजन ला सकती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શિક્ષિત નારી = ‘સમાનતા અને સકારાત્મક પરિવર્તન’ ની વાહક.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 14",
-      "question": "प्रकृति के नियम के अनुसार सभी जीव-जंतुओं को कैसा जीवन जीने का अधिकार है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वतंत्र और भयमुक्त जीवन।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઈશ્વરે દરેક જીવને ‘સ્વતંત્ર’ બનાવ્યો છે.</p></div>"
+      "question": "रचना के विचारों से उसके परिवार के सदस्यों पर क्या प्रभाव पड़ता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वे उसकी तर्कपूर्ण और संवेदनशील बातों से सहमत होते हैं और उसके दृष्टिकोण का सम्मान करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાચી અને તર્કબદ્ધ વાત સામે પરિવાર પણ ‘સહમત’ થાય છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 15",
-      "question": "मनुष्य को पशु-पक्षियों और कमजोर प्राणियों के प्रति कैसा दृष्टिकोण रखना चाहिए?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> करुणा, दया और सह-अस्तित्व (जियो और जीने दो) का दृष्टिकोण।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘જીવો અને જીવવા દો’ — આ જ સાચી માનવતા છે.</p></div>"
+      "question": "मनुष्य के जीवन में ‘विध्वंस’ के स्थान पर किसकी आवश्यकता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘रचना’ अर्थात् सकारात्मक सृजन और नवनिर्माण की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘વિધ્વંસ’ નો વિરોધી ‘રચના’ (સર્જન) છે!</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 16",
-      "question": "किसी जीव को कैद करके अपने मनोरंजन का साधन बनाना किस प्रकार का कार्य है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अनैतिक और अमानवीय कार्य।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોતાના શોખ માટે બીજાને દુઃખ આપવું તે ‘અમાનવીય’ છે.</p></div>"
+      "question": "‘रचना’ एकांकी के संवाद कैसे हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> छोटे, चुस्त, स्वाभाविक, भावपूर्ण और पात्रों के चरित्र को उभारने वाले।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકાંકીના સંવાદ હંમેશા ‘ટૂંકા અને સ્વાભાવિક’ હોય છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 17",
-      "question": "‘पराधीन सपनेहुँ सुख नाहीं’ उक्ति ‘मुक्ति’ पाठ से किस प्रकार जुड़ी है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस उक्ति का अर्थ है कि गुलामी में सपने में भी सुख नहीं मिलता; यही सत्य ‘मुक्ति’ कहानी का आधार है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘પરાધીન = સપનામાં પણ સુખ નહીં’ — આ પંક્તિ નિબંધમાં પણ કામ આવશે!</p></div>"
+      "question": "रचना किस प्रकार की मानसिकता को समाज के विकास में बाधक मानती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संकीर्ण, स्वार्थी और अंधानुकरण करने वाली मानसिकता को।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘સંકુચિત અને સ્વાર્થી વિચારસરણી’ પ્રગતિમાં અવરોધ બને છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 18",
-      "question": "हृदय-परिवर्तन होने पर संवेदनशील व्यक्ति क्या निर्णय लेता है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपने स्वार्थ या मोह को त्यागकर बंदी प्राणी को बंधन से मुक्त करने का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હૃદય પરિવર્તન = ‘મોહ છોડીને મુક્તિ આપવી’.</p></div>"
+      "question": "जीवन में सही निर्णय लेने के लिए किन गुणों का होना आवश्यक है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धैर्य, विवेक, आत्मविश्वास और व्यावहारिक समझ का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાચા નિર્ણયની ચાવી = ‘ધૈર્ય અને વિવેક’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 19",
-      "question": "संधि-विच्छेद कीजिए: ‘पराधीन’ और ‘स्वतंत्र’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पराधीन = पर + अधीन; स्वतंत्र = स्व + तंत्र</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘પર’ (બીજા) + અધીન = પરાધીન; ‘સ્વ’ (પોતાનું) + તંત્ર = સ્વતંત્ર.</p></div>"
+      "question": "संधि-विच्छेद कीजिए: ‘एकांकी’ और ‘स्वाभिमान’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एकांकी = एक + अंकी; स्वाभिमान = स्व + अभिमान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક + અંકી = એકાંકી; સ્વ + અભિમાન = સ્વાભિમાન.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 20",
-      "question": "‘मुक्ति’ कहानी पाठकों को क्या मुख्य संदेश देती है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्राणीमात्र की स्वतंत्रता का सम्मान करने और प्रेम व करुणा के साथ उन्हें मुक्त जीवन जीने देने का संदेश।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘સ્વતંત્રતાનો આદર અને પ્રાણીપ્રેમ’ — આ જ વાર્તાનો મુખ્ય સંદેશ છે.</p></div>"
+      "question": "‘रचना’ एकांकी पाठकों को क्या मुख्य संदेश देती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विवेक, आत्मसम्मान और रचनात्मक दृष्टिकोण अपनाकर स्वस्थ समाज एवं सुंदर संबंधों का निर्माण करने का संदेश।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘વિવેક + આત્મસન્માન + સકારાત્મક સર્જન’ — આ જ એકાંકીનો સંદેશ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 21",
-      "question": "ખાલી જગ્યા પૂરો: ‘मुक्ति’ हिंदी के प्रसिद्ध कथाकार _______ की एक मार्मिक कहानी है।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यादवेंद्र शर्मा 'चंद्र'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાર્તાના લેખક યાદવેન્દ્ર શર્મા ‘ચંદ્ર’ છે.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: ‘रचना’ एकांकी के लेखक _______ हैं।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रघुवीर चौधरी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લેખકનું નામ ‘રઘુવીર ચૌધરી’ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 22",
-      "question": "ખાલી જગ્યા પૂરો: संसार में प्रत्येक प्राणी को अपनी _______ प्राणों से भी अधिक प्रिय होती है।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वतंत्रता / मुक्ति</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રાણથી પણ વધુ પ્રિય = ‘સ્વતંત્રતા / મુક્તિ’.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: एक अंक में समाप्त होने वाली नाट्य विधा को _______ कहते हैं।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एकांकी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક અંક = ‘એકાંકી’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 23",
-      "question": "ખાલી જગ્યા પૂરો: सोने के पिंजरे की सुविधाएँ भी _______ के सुख की बराबरी नहीं कर सकतीं।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आजादी / स्वतंत्रता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સોનાના પિંજરા કરતાં ખુલ્લા આકાશની ‘આઝાદી’ ચડિયાતી છે.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: ‘रचना’ शब्द का अर्थ निर्माण या _______ भी होता है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सृजन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રચના = નિર્માણ / ‘સર્જન’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 24",
-      "question": "ખાલી જગ્યા પૂરો: सच्चा प्रेम बंधन में बाँधने में नहीं, बल्कि _______ देने में है।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुक्ति / स्वतंत्रता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠનું શીર્ષક જ અહીં બંધ બેસે છે — ‘મુક્તિ’.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: स्वस्थ संबंधों की नींव परस्पर विश्वास और _______ पर टिकी होती है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सम्मान / समझ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિશ્વાસની સાથે ‘સન્માન / સમજ’ જરૂરી છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 25",
-      "question": "શબ્દાર્થ લખો: ‘मुक्ति’ અને ‘पराधीन’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुक्ति = छुटकारा / स्वतंत्रता; पराधीन = दूसरों के अधीन / गुलाम</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુક્તિ = આઝાદી; પરાધીન = ગુલામ.</p></div>"
+      "question": "શબ્દાર્થ લખો: ‘रचना’ અને ‘विवेक’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रचना = सृजन / निर्माण / कृति; विवेक = भले-बुरे की पहचान करने की बुद्धि</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રચના = સર્જન; વિવેક = સારા-નરસાની સમજ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 26",
-      "question": "શબ્દાર્થ લખો: ‘करुणा’ અને ‘उन्मुक्त’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> करुणा = दया / सहानुभूति; उन्मुक्त = बंधन रहित / स्वतंत्र</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કરુણા = દયા; ઉન્મુક્ત = ખુલ્લું/સ્વતંત્ર.</p></div>"
+      "question": "શબ્દાર્થ લખો: ‘आडंबर’ અને ‘पारदर्शिता’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आडंबर = दिखावा / ढोंग; पारदर्शिता = स्पष्टता / निष्कपटता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આડંબર = દેખાડો; પારદર્શિતા = સ્પષ્ટતા.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 27",
-      "question": "વિરોધી શબ્દ લખો: ‘मुक्ति’ અને ‘स्वतंत्र’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुक्ति × बंधन; स्वतंत्र × परतंत्र (पराधीन)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુક્તિ × બંધન અને સ્વતંત્ર × પરતંત્ર.</p></div>"
+      "question": "વિરોધી શબ્દ લખો: ‘रचना’ અને ‘आधुनिक’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रचना × विध्वंस (ध्वंस); आधुनिक × प्राचीन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રચના × વિધ્વંસ અને આધુનિક × પ્રાચીન.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 28",
-      "question": "વિરોધી શબ્દ લખો: ‘सुख’ અને ‘क्रूरता’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुख × दुख; क्रूरता × दयालुता (करुणा)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સુખ × દુઃખ અને ક્રૂરતા × દયાળુતા.</p></div>"
+      "question": "વિરોધી શબ્દ લખો: ‘विश्वास’ અને ‘संकीर्ण’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विश्वास × अविश्वास; संकीर्ण × उदार (विस्तृत)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિશ્વાસ × અવિશ્વાસ અને સંકીર્ણ × ઉદાર.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 29",
-      "question": "શબ્દસમૂહ માટે એક શબ્દ લખો: ‘दूसरों के अधीन रहने वाला’ અને ‘बंधन से मुक्त होने की अवस्था’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पराधीन (परतंत्र); मुक्ति (स्वतंत्रता)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બીજાને આધીન = પરાધીન; બંધનમાંથી છુટકારો = મુક્તિ.</p></div>"
+      "question": "શબ્દસમૂહ માટે એક શબ્દ લખો: ‘एक अंक वाला नाटक’ અને ‘जो स्वयं पर निर्भर हो’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एकांकी; आत्मनिर्भर (स्वावलंबी)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક અંક = એકાંકી; પોતાની જાત પર નિર્ભર = આત્મનિર્ભર.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 30",
-      "question": "ખરું કે ખોટું જણાવો: ‘मुक्ति’ कहानी के अनुसार अच्छा भोजन और आराम मिलने पर कोई भी प्राणी गुलामी में खुश रह सकता है।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ખોટું (गलत) — किसी भी प्राणी को भौतिक सुविधाओं से अधिक अपनी स्वतंत्रता प्यारी होती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સગવડ કરતાં સ્વતંત્રતા મોટી છે — તેથી વિધાન ખોટું.</p></div>"
+      "question": "ખરું કે ખોટું જણાવો: ‘रचना’ एकांकी की नायिका रचना बिना सोचे-समझे दूसरों के दबाव में निर्णय लेती है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ખોટું (गलत) — रचना अत्यंत विवेकशील, आत्मसम्मानी और स्वतंत्र विचार रखने वाली युवती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રચના દબાણમાં આવ્યા વગર વિવેકથી નિર્ણય લે છે — તેથી વિધાન ખોટું.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 31",
-      "question": "(2 ગુણ) ‘पराधीनता में सुख नहीं है’ — ‘मुक्ति’ कहानी के आधार पर इस कथन को स्पष्ट कीजिए।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वतंत्रता प्रत्येक जीव का जन्मसिद्ध अधिकार है। पराधीनता (गुलामी) में प्राणी को चाहे कितनी भी भौतिक सुविधाएँ, अच्छा भोजन या सुरक्षित स्थान क्यों न मिल जाए, उसका मन सदैव दुखी और बेचैन रहता है। अपनी इच्छा से जीने का अधिकार छिन जाने पर जीवन का वास्तविक आनंद समाप्त हो जाता है। इसलिए कहा गया है कि पराधीनता में कभी सुख नहीं मिल सकता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભૌતિક સુવિધાઓ ≠ સુખ; પોતાની ઈચ્છાથી જીવવાની આઝાદી = સાચું સુખ.</p></div>"
+      "question": "(2 ગુણ) ‘रचना’ एकांकी के शीर्षक की सार्थकता स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस एकांकी का शीर्षक ‘रचना’ दो दृष्टियों से पूर्णतः सार्थक है। प्रथम, एकांकी की केंद्रीय पात्र का नाम ‘रचना’ है, जिसके विचारों और चरित्र के इर्द-गिर्द संपूर्ण कथा घूमती है। द्वितीय, ‘रचना’ का अर्थ सकारात्मक सृजन और नवनिर्माण होता है। एकांकी में पुरानी रूढ़ियों को त्यागकर स्वस्थ एवं संवेदनशील जीवन-मूल्यों के निर्माण का संदेश दिया गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે અર્થ લખો — (1) મુખ્ય નાયિકા ‘રચના’ નું નામ અને (2) સકારાત્મક સર્જન/નવનિર્માણ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 32",
-      "question": "(2 ગુણ) किसी प्राणी को पिंजरे या बंधन में रखना अनुचित क्यों है? तर्क सहित उत्तर दीजिए।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ईश्वर ने प्रत्येक प्राणी को प्रकृति के खुले वातावरण में स्वतंत्र रूप से विचरण करने के लिए बनाया है। केवल अपने मनोरंजन या स्वार्थ के लिए किसी जीव को पिंजरे या बंधन में कैद करना उसके प्राकृतिक अधिकारों का हनन है। बंधन में प्राणी की स्वाभाविक गति, आनंद और उत्साह नष्ट हो जाते हैं। इसलिए किसी भी प्राणी को कैद रखना सर्वथा अनुचित और अमानवीय है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 કારણો લખો — (1) કુદરતી અધિકારનું હનન, (2) સ્વાર્થ/મનોરંજન માટે અન્યાય, (3) ઉત્સાહ અને આનંદનો નાશ.</p></div>"
+      "question": "(2 ગુણ) एकांकी की प्रमुख पात्र ‘रचना’ के चरित्र की विशेषताएँ लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रचना आधुनिक शिक्षा और भारतीय संस्कारों का सुंदर समन्वय है। वह स्पष्टवादी, तर्कशील और आत्मसम्मानी युवती है। वह बाहरी दिखावे और खोखली औपचारिकताओं के स्थान पर सत्य, पारदर्शिता और मानवीय संवेदनाओं को महत्व देती है। साथ ही, वह बड़ों का आदर करते हुए भी अपने सिद्धांतों पर अडिग रहती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 4 ગુણો લખો — (1) શિક્ષિત અને સંસ્કારી, (2) સ્પષ્ટવક્તા અને તર્કશીલ, (3) આત્મસન્માની, (4) સંવેદનશીલ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 33",
-      "question": "(2 ગુણ) सच्चे प्रेम और स्वार्थपूर्ण मोह में क्या अंतर है? ‘मुक्ति’ पाठ के संदर्भ में लिखिए।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वार्थपूर्ण मोह में व्यक्ति केवल अपनी इच्छा और सुख के लिए दूसरे प्राणी पर अधिकार जमाकर उसे अपने पास कैद रखना चाहता है, भले ही वह प्राणी दुखी रहे। इसके विपरीत, सच्चा प्रेम दूसरे की प्रसन्नता और स्वतंत्रता का सम्मान करता है। जब व्यक्ति अपने मोह को त्यागकर सामने वाले को बंधन से मुक्त कर देता है, तभी उसका प्रेम सार्थक होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોહ = ‘પોતાના સુખ માટે બાંધી રાખવું’; સાચો પ્રેમ = ‘બીજાના સુખ માટે મુક્ત કરવું’.</p></div>"
+      "question": "(2 ગુણ) ‘रचना’ एकांकी में पुरानी पीढ़ी और नई पीढ़ी के दृष्टिकोण को किस प्रकार प्रस्तुत किया गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक रघुवीर चौधरी ने इस एकांकी में दोनों पीढ़ियों के विचारों को अत्यंत संतुलित ढंग से प्रस्तुत किया है। जहाँ पुरानी पीढ़ी सामाजिक परंपराओं और लोक-व्यवहार की चिंता करती है, वहीं नई पीढ़ी की प्रतिनिधि रचना व्यावहारिकता, पारदर्शिता और आत्मसम्मान को प्राथमिकता देती है। संवाद के माध्यम से दोनों के बीच सुंदर सामंजस्य स्थापित होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જૂની પેઢી (પરંપરા) + નવી પેઢી (વિવેક અને પારદર્શિતા) = સંવાદ દ્વારા સમન્વય.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 34",
-      "question": "(2 ગુણ) पाठ का शीर्षक ‘मुक्ति’ किस प्रकार सार्थक है? स्पष्ट कीजिए।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस पूरी कहानी का कथानक बंधन की पीड़ा और स्वतंत्रता (मुक्ति) की उत्कट इच्छा के इर्द-गिर्द घूमता है। कहानी यह सत्य उजागर करती है कि प्रत्येक जीव का परम लक्ष्य मुक्ति प्राप्त करना है और किसी को बंधन से मुक्त करना ही सच्ची मानवता है। कहानी के आरंभ से अंत तक ‘मुक्ति’ की भावना ही प्रमुख रहने के कारण यह शीर्षक पूर्णतः सार्थक और सटीक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બંધનની પીડા -> મુક્તિની ઝંખના -> સ્વતંત્રતાનું દાન — આખા પાઠના કેન્દ્રમાં ‘મુક્તિ’ હોવાથી શીર્ષક સાર્થક છે.</p></div>"
+      "question": "(2 ગુણ) रघुवीर चौधरी की एकांकी-कला की प्रमुख विशेषताएँ लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रघुवीर चौधरी की एकांकियों में जीवन की वास्तविक समस्याओं का सहज और संवेदनशील चित्रण मिलता है। उनके संवाद संक्षिप्त, रोचक और स्वाभाविक होते हैं, जो बिना किसी उपदेशात्मक बोझ के गहरा नैतिक संदेश दे जाते हैं। पात्रों का मनोवैज्ञानिक विश्लेषण और सरल-प्रवाहपूर्ण भाषा उनकी एकांकी-कला की प्रमुख विशेषताएँ हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 વિશેષતાઓ લખો — (1) ટૂંકા અને સ્વાભાવિક સંવાદ, (2) મનોવૈજ્ઞાનિક ચિત્રણ, (3) સહજ નૈતિક સંદેશ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 35",
-      "question": "(2 ગુણ) ‘मुक्ति’ कहानी से हमें क्या संदेश (शिक्षा) मिलती है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘मुक्ति’ कहानी से हमें यह संदेश मिलता है कि हमें अपने स्वार्थ या मनोरंजन के लिए कभी किसी प्राणी की स्वतंत्रता नहीं छीननी चाहिए। सभी जीव-जंतुओं के प्रति दया, करुणा और सहानुभूति रखनी चाहिए तथा ‘जियो और जीने दो’ के सिद्धांत को अपनाकर प्रत्येक प्राणी को स्वतंत्र एवं आनंदमय जीवन जीने का अवसर देना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘સ્વાર્થ છોડો + કરુણા રાખો + જીવો અને જીવવા દો’ — આ જ વાર્તાનો મુખ્ય સંદેશ છે.</p></div>"
+      "question": "(2 ગુણ) ‘रचना’ एकांकी से हमें क्या प्रेरणा (संदेश) मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘रचना’ एकांकी से हमें यह प्रेरणा मिलती है कि हमें जीवन में झूठे दिखावे और रूढ़ियों के बजाय सत्य, विवेक और आत्मसम्मान को अपनाना चाहिए। किसी भी समस्या का समाधान टकराव से नहीं, बल्कि शांत और तर्कपूर्ण संवाद से निकाला जा सकता है। हमें सदैव समाज और परिवार में सकारात्मक सृजन करने का प्रयास करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘દેખાડો છોડો + સંવાદથી ઉકેલ લાવો + સકારાત્મક સર્જન કરો’ — આ જ એકાંકીની પ્રેરણા છે.</p></div>"
     }
   ]
 },
-  "19": {
+"19": {
   "chapterNumber": 19,
   "chapterTitle": "तोता और इन्द्र",
   "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
   "qa_list": [
     {
       "questionNumber": "પ્રશ્ન 1",
-      "question": "‘तोता और इन्द्र’ पाठ का साहित्य प्रकार क्या है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कहानी (जातक कथा / संकलित)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોપટ અને દેવરાજ ઈન્દ્રના સંવાદની આ એક પ્રેરક ‘કહાની (જાતક કથા)’ છે.</p></div>"
+      "question": "‘तोता और इन्द्र’ काव्य के कवि कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नरेन्द्र मालवीय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોપટ અને ઈન્દ્ર વચ્ચેનો સુંદર કાવ્ય-સંવાદ રચનાર કવિ = ‘નરેન્દ્ર માલવીય’!</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 2",
-      "question": "‘तोता और इन्द्र’ कहानी किस नगर के वन से संबंधित है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> काशी (वाराणसी) के वन से।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતનું સૌથી પ્રાચીન પવિત્ર નગર = ‘કાશી’.</p></div>"
+      "question": "‘तोता और इन्द्र’ पाठ का साहित्य प्रकार क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संवाद-काव्य (पद्य)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોપટ અને ઈન્દ્ર વચ્ચે કવિતાની લયમાં પ્રશ્ન-ઉત્તર (વાતચીત) થાય છે, એટલે ‘સંવાદ-કાવ્ય’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 3",
-      "question": "काशी के वन में तोता किस वृक्ष के कोटर में रहता था?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गूलर (अंजीर) के एक विशाल वृक्ष के कोटर में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જંગલના મીઠા ફળ આપતા ‘ગૂલર’ ના વૃક્ષના બખોલ (કોટર) માં પોપટ રહેતો હતો.</p></div>"
+      "question": "‘संवाद-काव्य’ से क्या तात्पर्य है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वह काव्य रचना जिसमें दो या अधिक पात्रों के बीच बातचीत (संवाद) के माध्यम से कथा और संदेश प्रस्तुत किया जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘સંવાદ’ (વાતચીત) + ‘કાવ્ય’ (કવિતા) = સંવાદ-કાવ્ય.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 4",
-      "question": "प्रारंभ में गूलर का वह वृक्ष कैसा था?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अत्यंत हरा-भरा, घना और मीठे फलों से लदा हुआ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સુખના દિવસોમાં વૃક્ષ ‘લીલુંછમ અને મીઠા ફળોથી ભરેલું’ હતું.</p></div>"
+      "question": "‘तोता और इन्द्र’ संवाद-काव्य में किन दो पात्रों के बीच वार्तालाप होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एक कृतज्ञ तोते और देवराज इन्द्र के बीच।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠના શીર્ષકમાં જ બંને પાત્રો છે — ‘તોતા’ અને ‘ઈન્દ્ર’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 5",
-      "question": "तोता उस वृक्ष पर किस प्रकार जीवन व्यतीत करता था?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वृक्ष के मीठे फल खाकर और उसकी शीतल छाया में सुखपूर्वक रहकर।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વૃક્ષે પોપટને ‘મીઠા ફળ’ અને ‘ઠંડો છાંયડો’ બંને આપ્યા હતા.</p></div>"
+      "question": "काशी के वन में तोता किस वृक्ष के कोटर में निवास करता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एक विशाल गूलर के वृक्ष के कोटर में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘કાશી’ ના વનમાં ‘ગૂલર’ ના વૃક્ષની બખોલ (કોટર) માં પોપટ રહેતો હતો.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 6",
-      "question": "एक दिन उस वन में कौन आ पहुँचा?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एक शिकारी (व्याध / बहेलिया)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જંગલની શાંતિ ભંગ કરવા હંમેશા ‘શિકારી’ આવે છે.</p></div>"
+      "question": "प्रारंभ में वह गूलर का वृक्ष कैसा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अत्यंत हरा-भरा, घना और मीठे फलों से लदा हुआ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલાં વૃક્ષ ‘લીલુંછમ અને મીઠા ફળોથી ભરપૂર’ હતું.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 7",
-      "question": "शिकारी ने हिरण पर निशाना साधने के लिए किस प्रकार का बाण चलाया?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विषबुझा (जहर लगा हुआ) बाण।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝાડ સુકાઈ જવાનું કારણ જ ‘વિષબુઝ્યું (ઝેરી) બાણ’ હતું.</p></div>"
+      "question": "हरा-भरा वृक्ष किस कारण सूखकर ठूँठ बन गया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एक शिकारी के विषबुझे (जहरीले) बाण के लग जाने के कारण।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શિકારીનું ‘વિષબુઝ્યું (ઝેરી) બાણ’ વાગવાથી વૃક્ષ સુકાઈ ગયું.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 8",
-      "question": "शिकारी का विषबुझा बाण हिरण से चूककर कहाँ जा लगा?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उस विशाल गूलर के वृक्ष के तने में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હરણ બચી ગયું અને બાણ સીધું ‘વૃક્ષના થડ’ માં વાગ્યું.</p></div>"
+      "question": "वृक्ष के सूख जाने पर अन्य पक्षियों ने क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सभी स्वार्थी पक्षी उस सूखे वृक्ष को छोड़कर अन्य हरे-भरे वृक्षों पर चले गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્વાર્થી પક્ષીઓ ફળ પૂરા થતાં જ ‘બીજા લીલા વૃક્ષો’ પર ઊડી ગયા.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 9",
-      "question": "विषबुझे बाण के लगने से वृक्ष पर क्या प्रभाव पड़ा?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विष के प्रभाव से वृक्ष धीरे-धीरे सूखने लगा और उसके सारे पत्ते व फल झड़ गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝેરની અસરથી લીલુંછમ વૃક્ષ ‘સૂકું ઠૂંઠું’ બની ગયું.</p></div>"
+      "question": "अन्य पक्षियों के चले जाने पर भी तोता कहाँ बना रहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वह अपने उसी पुराने और सूखे आश्रयदाता वृक्ष के कोटर में ही बना रहा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાચો મિત્ર સંકટમાં સાથ ન છોડે — પોપટ ‘સૂકા વૃક્ષ પર જ’ રહ્યો.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 10",
-      "question": "वृक्ष के सूख जाने पर उस पर रहने वाले अन्य पक्षियों ने क्या किया?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अन्य सभी पक्षी उस सूखे वृक्ष को छोड़कर हरे-भरे वृक्षों की ओर उड़ गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્વાર્થી પક્ષીઓ ફળ પૂરા થતાં જ ‘બીજા લીલા વૃક્ષો’ પર ઊડી ગયા.</p></div>"
+      "question": "वृक्ष के सूख जाने के बाद तोता किस प्रकार अपना जीवन निर्वाह करता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वृक्ष की सूखी छाल (अवशेष) खाकर और पास के सरोवर का जल पीकर।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મીઠા ફળને બદલે ‘સૂકી છાલ અને પાણી’ પીને સંતોષ માન્યો.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 11",
-      "question": "अन्य पक्षियों के चले जाने पर भी तोते ने क्या निश्चय किया?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तोते ने अपने पुराने आश्रयदाता सूखे वृक्ष को न छोड़ने और उसी के कोटर में रहने का निश्चय किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાચો મિત્ર સંકટમાં સાથ ન છોડે — પોપટે ‘વૃક્ષ ન છોડવાનો’ નિર્ણય કર્યો.</p></div>"
+      "question": "तोते की परीक्षा लेने के लिए देवराज इन्द्र किस रूप में वन में आए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एक सुंदर राजहंस के रूप में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દેવરાજ ઈન્દ્ર પક્ષીઓના રાજા ‘રાજહંસ’ નું રૂપ લઈને આવ્યા.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 12",
-      "question": "वृक्ष के सूख जाने के बाद तोता अपना पेट कैसे भरता था?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वृक्ष की सूखी छाल (ठूँठ के सूखे अवशेष) खाकर और पास के सरोवर का जल पीकर।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મીઠા ફળને બદલે ‘સૂકી છાલ અને સરોવરનું પાણી’ પીને સંતોષ માન્યો.</p></div>"
+      "question": "राजहंस रूपी इन्द्र ने संवाद के आरंभ में तोते से क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कि इस हरे-भरे वन में मीठे फलों से लदे अनेक वृक्ष होते हुए भी तुम इस सूखे ठूँठ पर क्यों बैठे हो?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઈન્દ્રનો સવાલ = ‘લીલા વૃક્ષો છોડીને આ સૂકા ઠૂંઠા પર કેમ બેઠો છે?’</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 13",
-      "question": "तोते की अद्भुत कृतज्ञता और निष्ठा की चर्चा कहाँ तक जा पहुँची?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> देवलोक (स्वर्ग) में देवराज इन्द्र तक।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાચા પ્રેમ અને ત્યાગની સુગંધ ‘દેવલોક’ સુધી પહોંચે જ છે.</p></div>"
+      "question": "संवाद में तोते ने सूखे वृक्ष को न छोड़ने का क्या कारण बताया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तोते ने कहा कि इस वृक्ष ने सुख के दिनों में मुझे आश्रय और फल दिए, अतः संकट में इसे छोड़ना कृतघ्नता होगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘સુખમાં જેણે આશરો આપ્યો, દુઃખમાં તેને છોડવું એ કૃતઘ્નતા છે’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 14",
-      "question": "तोते की परीक्षा लेने के लिए देवराज इन्द्र किस रूप में पृथ्वी पर आए?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एक सुंदर राजहंस के रूप में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષી સાથે વાત કરવા દેવરાજ ઈન્દ્ર પક્ષીઓના રાજા ‘રાજહંસ’ બનીને આવ્યા.</p></div>"
+      "question": "तोते के अनुसार सच्चे मित्र का क्या धर्म होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुख के साथ-साथ विपत्ति और दुख के समय भी अपने मित्र का साथ निभाना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘વિપત્તિમાં સાથ ન છોડવો’ એ જ સાચો મિત્રધર્મ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 15",
-      "question": "राजहंस रूपी इन्द्र ने तोते से क्या प्रश्न पूछा?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कि इस हरे-भरे वन में मीठे फलों से लदे अनेक वृक्ष होते हुए भी तुम इस सूखे ठूँठ वृक्ष पर क्यों बैठे हो?</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાજહંસનો સવાલ = ‘લીલાછમ વૃક્ષો છોડીને આ સૂકા ઠૂંઠા પર કેમ બેઠો છે?’</p></div>"
+      "question": "तोते के निस्वार्थ उत्तर से प्रसन्न होकर देवराज इन्द्र ने क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उन्होंने अपना वास्तविक रूप प्रकट किया और तोते से मनचाहा वरदान माँगने को कहा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોપટના જવાબથી પ્રસન્ન થઈ ઈન્દ્રએ ‘વરદાન’ માંગવા કહ્યું.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 16",
-      "question": "तोते ने सूखे वृक्ष को न छोड़ने का क्या कारण बताया?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तोते ने कहा कि इस वृक्ष ने सुख के दिनों में मुझे आश्रय और मीठे फल दिए हैं, अतः संकट के समय इसे छोड़ना कृतघ्नता होगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘સુખમાં જેણે સાથ આપ્યો, દુઃખમાં તેને છોડવું એ કૃતઘ્નતા (નગુણાપણું) છે’.</p></div>"
+      "question": "तोते ने देवराज इन्द्र से क्या वरदान माँगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तोते ने अपने लिए कुछ न माँगकर अपने प्रिय सूखे वृक्ष को पुनः हरा-भरा और फलदार बनाने का वरदान माँगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોતાના માટે કંઈ નહીં, પણ ‘સૂકા વૃક્ષને ફરી લીલુંછમ કરવાનું’ વરદાન માંગ્યું.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 17",
-      "question": "तोते के अनुसार सच्चे मित्र की क्या पहचान है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जो सुख के साथ-साथ दुख और विपत्ति के समय भी अपने मित्र का साथ न छोड़े।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘વિપત્તિમાં સાથ ન છોડે’ તે જ સાચો મિત્ર.</p></div>"
+      "question": "देवराज इन्द्र ने सूखे वृक्ष को पुनः हरा-भरा कैसे किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अमृत की वर्षा (दिव्य कृपा) करके, जिससे वृक्ष पुनः पत्तों और मीठे फलों से लद गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘અમૃતવર્ષા’ થી વૃક્ષ ફરી નવજીવન પામ્યું.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 18",
-      "question": "तोते के निस्वार्थ उत्तर से प्रसन्न होकर देवराज इन्द्र ने क्या कहा?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> देवराज इन्द्र ने अपना वास्तविक रूप प्रकट किया और तोते से कोई भी वरदान माँगने को कहा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરીક્ષામાં પાસ થતાં જ ઈન્દ્ર પ્રસન્ન થયા અને ‘વરદાન’ માંગવા કહ્યું.</p></div>"
+      "question": "किए गए उपकार को मानने वाले और न मानने वाले को क्रमशः क्या कहते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उपकार मानने वाले को ‘कृतज्ञ’ और न मानने वाले को ‘कृतघ्न’ कहते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉપકાર માને = ‘કૃતજ્ઞ’; ભૂલી જાય = ‘કૃતઘ્ન’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 19",
-      "question": "तोते ने देवराज इन्द्र से क्या वरदान माँगा?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तोते ने अपने लिए कुछ न माँगकर अपने प्रिय सूखे वृक्ष को पुनः हरा-भरा और फलदार बनाने का वरदान माँगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નિઃસ્વાર્થ પ્રેમ — પોતાના માટે કંઈ નહીં, પણ ‘સૂકા વૃક્ષને ફરી લીલુંછમ કરવાનું’ વરદાન માંગ્યું.</p></div>"
+      "question": "कवि नरेन्द्र मालवीय ने इस संवाद-काव्य में किस मानवीय मूल्य को सर्वोपरि बताया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कृतज्ञता, निस्वार्थ प्रेम और सच्ची मित्रता को।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘કૃતજ્ઞતા + નિઃસ્વાર્થ પ્રેમ + સાચી મિત્રતા’ — આ ત્રણ મુખ્ય મૂલ્યો છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 20",
-      "question": "तोते के वरदान माँगने पर देवराज इन्द्र ने क्या किया?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इन्द्र ने अमृत की वर्षा (दिव्य कृपा) की, जिससे वह सूखा वृक्ष पुनः हरा-भरा और मीठे फलों से लद गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘અમૃતવર્ષા’ થી સૂકું વૃક્ષ ફરી નવજીવન પામ્યું.</p></div>"
+      "question": "‘तोता और इन्द्र’ संवाद-काव्य का मुख्य संदेश क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपने आश्रयदाता और उपकारकर्ता के प्रति सदैव कृतज्ञ रहने तथा संकट के समय अपनों का साथ न छोड़ने का संदेश।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘ઉપકાર ન ભૂલવો અને સંકટમાં સાથ નિભાવવો’ — આ જ કાવ્યનો સંદેશ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 21",
-      "question": "किए गए उपकार को मानने वाले व्यक्ति को क्या कहते हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कृतज्ञ (और उपकार न मानने वाले को ‘कृतघ्न’ कहते हैं)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉપકાર માને = ‘કૃતજ્ઞ’; ઉપકાર ભૂલી જાય = ‘કૃતઘ્ન’.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: ‘तोता और इन्द्र’ संवाद-काव्य के कवि _______ हैं।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नरेन्द्र मालवीय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિનું નામ ‘નરેન્દ્ર માલવીય’ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 22",
-      "question": "‘तोता और इन्द्र’ कहानी का मुख्य संदेश क्या है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सच्ची मित्रता, कृतज्ञता और विपत्ति में अपनों का साथ न छोड़ने का संदेश।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘સાચી મિત્રતા + કૃતજ્ઞતા’ = વાર્તાનો મુખ્ય સંદેશ.</p></div>"
-    },
-    {
-      "questionNumber": "પ્રશ્ન 23",
-      "question": "ખાલી જગ્યા પૂરો: काशी के वन में तोता एक विशाल _______ के कोटर में रहता था।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वृक्ष (गूलर के वृक्ष)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોટર હંમેશા ‘વૃક્ષ’ ના થડમાં જ હોય.</p></div>"
-    },
-    {
-      "questionNumber": "પ્રશ્ન 24",
       "question": "ખાલી જગ્યા પૂરો: शिकारी के _______ बाण के लगने से हरा-भरा वृक्ष सूख गया।",
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विषबुझे</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝેરથી ભરેલું બાણ = ‘વિષબુઝે’.</p></div>"
     },
     {
-      "questionNumber": "પ્રશ્ન 25",
+      "questionNumber": "પ્રશ્ન 23",
       "question": "ખાલી જગ્યા પૂરો: देवराज इन्द्र ने तोते की परीक्षा लेने के लिए _______ का रूप धारण किया।",
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> राजहंस</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઈન્દ્રનું પક્ષી રૂપ = ‘રાજહંસ’.</p></div>"
     },
     {
-      "questionNumber": "પ્રશ્ન 26",
+      "questionNumber": "પ્રશ્ન 24",
       "question": "ખાલી જગ્યા પૂરો: सच्चा मित्र वही है जो _______ में भी अपने मित्र का साथ न छोड़े।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विपत्ति / संकट</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિત્રની સાચી કસોટી ‘વિપત્તિ / સંકટ’ માં જ થાય.</p></div>"
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विपत्ति / संकट</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિત્રની કસોટી ‘વિપત્તિ / સંકટ’ માં જ થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "શબ્દાર્થ લખો: ‘कोटर’ અને ‘ठूँठ’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कोटर = पेड़ के तने का खोखला भाग; ठूँठ = बिना पत्तों और डालियों वाला सूखा पेड़</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોટર = ઝાડની બખોલ; ઠૂંઠ = સૂકું ઝાડ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "શબ્દાર્થ લખો: ‘कृतज्ञ’ અને ‘आश्रयदाता’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कृतज्ञ = उपकार को मानने वाला; आश्रयदाता = शरण या सहारा देने वाला</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૃતજ્ઞ = ઉપકાર માનનાર; આશ્રયદાતા = આશરો આપનાર.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 27",
-      "question": "શબ્દાર્થ લખો: ‘कोटर’ અને ‘कृतज्ञ’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कोटर = पेड़ के तने का खोखला भाग; कृतज्ञ = किए गए उपकार को मानने वाला</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોટર = ઝાડની બખોલ; કૃતજ્ઞ = ઉપકાર માનનાર.</p></div>"
-    },
-    {
-      "questionNumber": "પ્રશ્ન 28",
-      "question": "શબ્દાર્થ લખો: ‘आश्रयदाता’ અને ‘विपत्ति’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आश्रयदाता = शरण या सहारा देने वाला; विपत्ति = संकट / मुसीबत</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આશ્રય આપનાર = આશ્રયદાતા; વિપત્તિ = સંકટ.</p></div>"
-    },
-    {
-      "questionNumber": "પ્રશ્ન 29",
       "question": "વિરોધી શબ્દ લખો: ‘कृतज्ञ’ અને ‘स्वार्थी’",
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कृतज्ञ × कृतघ्न; स्वार्थी × निस्वार्थी (परोपकारी)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૃતજ્ઞ × કૃતઘ્ન અને સ્વાર્થી × નિઃસ્વાર્થી.</p></div>"
     },
     {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "વિરોધી શબ્દ લખો: ‘वरदान’ અને ‘विपत्ति’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वरदान × अभिशाप; विपत्ति × संपत्ति (सुख)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વરદાન × અભિશાપ અને વિપત્તિ × સંપત્તિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "શબ્દસમૂહ માટે એક શબ્દ લખો: ‘दो पात्रों की बातचीत पर आधारित कविता’ અને ‘किए हुए उपकार को मानने वाला’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संवाद-काव्य; कृतज्ञ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંવાદવાળી કવિતા = સંવાદ-કાવ્ય; ઉપકાર માનનાર = કૃતજ્ઞ.</p></div>"
+    },
+    {
       "questionNumber": "પ્રશ્ન 30",
-      "question": "ખરું કે ખોટું જણાવો: ‘तोता और इन्द्र’ कहानी में तोते ने देवराज इन्द्र से अपने लिए सोने का महल वरदान में माँगा।",
+      "question": "ખરું કે ખોટું જણાવો: ‘तोता और इन्द्र’ संवाद-काव्य में तोते ने देवराज इन्द्र से अपने लिए सोने का महल वरदान में माँगा।",
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ખોટું (गलत) — तोते ने अपने लिए कुछ न माँगकर अपने सूखे वृक्ष को पुनः हरा-भरा करने का वरदान माँगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોપટે પોતાના માટે નહીં, પણ વૃક્ષ માટે વરદાન માંગ્યું હતું — તેથી વિધાન ખોટું.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 31",
-      "question": "(2 ગુણ) हरा-भरा वृक्ष किस प्रकार सूख गया और उसका पक्षियों पर क्या प्रभाव पड़ा?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एक दिन काशी के वन में एक शिकारी ने हिरण पर निशाना साधकर विषबुझा बाण चलाया। निशाना चूक जाने से वह जहरीला बाण गूलर के विशाल वृक्ष के तने में जा लगा। विष के प्रभाव से हरा-भरा वृक्ष धीरे-धीरे सूख गया और उसके सारे पत्ते व फल झड़ गए। वृक्ष के सूखते ही उस पर रहने वाले स्वार्थी पक्षी उसे छोड़कर हरे-भरे वृक्षों की तलाश में उड़ गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્રમ યાદ રાખો: શિકારીનું ઝેરી બાણ -> વૃક્ષ સુકાઈ ગયું -> સ્વાર્થી પક્ષીઓ ઊડી ગયા.</p></div>"
+      "question": "(2 ગુણ) ‘तोता और इन्द्र’ को ‘संवाद-काव्य’ क्यों कहा जाता है? इसकी काव्यगत विशेषता स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि नरेन्द्र मालवीय ने इस रचना में संपूर्ण कथा और नीतिपरक संदेश को तोते और देवराज इन्द्र के बीच होने वाले प्रश्नोत्तर एवं काव्यात्मक संवाद के माध्यम से प्रस्तुत किया है। संवादों में सजीवता, लयात्मकता और भावनात्मक गहराई होने के कारण पाठक सीधे पात्रों की संवेदना से जुड़ जाता है। इसलिए यह एक उत्कृष्ट ‘संवाद-काव्य’ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોપટ અને ઈન્દ્ર વચ્ચે કાવ્યમય પ્રશ્ન-ઉત્તર + લયાત્મકતા + સજીવતા = સંવાદ-કાવ્ય.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 32",
       "question": "(2 ગુણ) अन्य पक्षियों के चले जाने पर भी तोते ने उस सूखे वृक्ष को क्यों नहीं छोड़ा?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तोता अत्यंत कृतज्ञ, संवेदनशील और सच्चा मित्र था। उसका मानना था कि जब यह वृक्ष हरा-भरा और फलदार था, तब इसने मुझे आश्रय, सुरक्षा और मीठे फल प्रदान किए थे। आज जब इस पर संकट आया है और यह सूख गया है, तो स्वार्थी बनकर इसे छोड़ देना कृतघ्नता (अकृतज्ञता) होगी। इसलिए वह सूखी छाल खाकर भी उसी वृक्ष पर बना रहा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 મુદ્દા લખો — (1) સુખમાં આશ્રય-ફળ આપ્યા, (2) સંકટમાં છોડવું એ કૃતઘ્નતા છે, (3) સાચી મિત્રતા નિભાવી.</p></div>"
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तोता अत्यंत कृतज्ञ, संवेदनशील और सच्चा मित्र था। उसका मानना था कि जब यह वृक्ष हरा-भरा और फलदार था, तब इसने मुझे आश्रय, सुरक्षा और मीठे फल प्रदान किए थे। आज जब इस पर संकट आया है और यह सूख गया है, तो स्वार्थी बनकर इसे छोड़ देना कृतघ्नता होगी। इसलिए वह सूखी छाल खाकर भी उसी वृक्ष पर बना रहा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 મુદ્દા લખો — (1) સુખમાં આશ્રય-ફળ આપ્યા, (2) સંકટમાં છોડવું એ કૃતઘ્નતા છે, (3) સાચી મિત્રતા નિભાવી.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 33",
       "question": "(2 ગુણ) देवराज इन्द्र ने तोते की परीक्षा किस प्रकार ली और तोते ने उन्हें क्या उत्तर दिया?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तोते की निष्ठा की परीक्षा लेने के लिए देवराज इन्द्र एक सुंदर राजहंस का रूप धारण कर उस सूखे वृक्ष के पास आए। उन्होंने तोते से पूछा कि इस हरे-भरे वन में मीठे फलों से लदे अनेक वृक्ष होते हुए भी तुम इस सूखे ठूँठ पर क्यों बैठे हो? इस पर तोते ने विनम्रतापूर्वक उत्तर दिया कि यह वृक्ष मेरा पुराना आश्रयदाता और मित्र है; विपत्ति के समय मित्र का साथ छोड़ना अधर्म और कृतघ्नता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરીક્ષા = ‘રાજહંસ બનીને સવાલ પૂછ્યો’; જવાબ = ‘વિપત્તિમાં મિત્રનો સાથ છોડવો એ અધર્મ છે’.</p></div>"
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तोते की निष्ठा की परीक्षा लेने के लिए देवराज इन्द्र एक सुंदर राजहंस का रूप धारण कर उस सूखे वृक्ष के पास आए। उन्होंने तोते से पूछा कि इस हरे-भरे वन में मीठे फलों से लदे अनेक वृक्ष होते हुए भी तुम इस सूखे ठूँठ पर क्यों बैठे हो? इस पर तोते ने उत्तर दिया कि यह वृक्ष मेरा पुराना आश्रयदाता और मित्र है; विपत्ति के समय मित्र का साथ छोड़ना अधर्म और कृतघ्नता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરીક્ષા = ‘રાજહંસ બનીને સવાલ પૂછ્યો’; જવાબ = ‘વિપત્તિમાં મિત્રનો સાથ છોડવો એ અધર્મ છે’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 34",
@@ -3212,11 +3214,15 @@ var Std10_Hindi_SL_Short_QA = {
     },
     {
       "questionNumber": "પ્રશ્ન 35",
-      "question": "(2 ગુણ) ‘तोता और इन्द्र’ कहानी से हमें क्या शिक्षा (संदेश) मिलती है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘तोता और इन्द्र’ कहानी से हमें यह शिक्षा मिलती है कि हमें सदैव कृतज्ञ बनना चाहिए और अपने उपकारकर्ता के उपकार को कभी नहीं भूलना चाहिए। सच्ची मित्रता की पहचान सुख में नहीं, बल्कि विपत्ति के समय होती है। स्वार्थ त्यागकर निस्वार्थ प्रेम और निष्ठा रखने वालों पर ईश्वर की भी कृपा बरसती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘કૃતજ્ઞતા + વિપત્તિમાં સાથ + નિઃસ્વાર્થ પ્રેમ’ — આ ત્રણ ગુણો વાર્તાનો મુખ્ય સંદેશ છે.</p></div>"
+      "question": "(2 ગુણ) ‘तोता और इन्द्र’ संवाद-काव्य से हमें क्या शिक्षा (संदेश) मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि नरेन्द्र मालवीय के इस संवाद-काव्य से हमें यह शिक्षा मिलती है कि हमें सदैव कृतज्ञ बनना चाहिए और अपने उपकारकर्ता के उपकार को कभी नहीं भूलना चाहिए। सच्ची मित्रता की पहचान सुख में नहीं, बल्कि विपत्ति के समय होती है। स्वार्थ त्यागकर निस्वार्थ प्रेम और निष्ठा रखने वालों पर ईश्वर की भी कृपा बरसती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘કૃતજ્ઞતા + વિપત્તિમાં સાથ + નિઃસ્વાર્થ પ્રેમ’ — આ ત્રણ ગુણો કાવ્યનો મુખ્ય સંદેશ છે.</p></div>"
     }
   ]
 },
+
+
+  
+      
 "20": {
   "chapterNumber": 20,
   "chapterTitle": "अलबम",
