@@ -663,3 +663,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "मेरी बीमारी श્યામાં ને લી (आत्मकथांश)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'मेरी बीमारी श्यामा ने ली' पाठ के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस पाठ के लेखक हिन्दी साहित्य के सुप्रसिद्ध कवि <strong>हरिवंश राय बच्चन</strong> हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'बच्चन' परिवार की पहली पहचान 'आत्मकथा' से ही होती है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'मेरी बीमारी श्यामा ने ली' साहित्य का कौन-सा प्रकार है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह साहित्य की <strong>'आत्मकथांश'</strong> (Autobiography) विधा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अपनी कथा = आत्मकथा। यह उनकी प्रसिद्ध कृति 'क्या भूलूँ क्या याद करूँ' का अंश है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "बच्चन जी की बीमारी के समय उनकी पत्नी श्यामा ने क्या व्रत लिया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्यामा ने वचन दिया था कि जब तक बच्चन जी स्वस्थ नहीं हो जाते, वह स्वयं बीमार नहीं पड़ेंगी और उनका पूरा ध्यान रखेंगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: श्यामा = सेवा और संकल्प की मूरत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "बच्चन जी को कौन-सी जानलेवा बीमारी हुई थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बच्चन जी को <strong>क्षय (Tuberculosis - TB)</strong> की बीमारी हुई थी जिसे उस समय 'प्लूरिसी' भी कहा जाता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: क्षय = शरीर का क्षय (विनाश) करने वाली बीमारी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "डॉक्टर मुखर्जी ने बच्चन जी की बीमारी के बारे में क्या कहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> डॉक्टर मुखर्जी ने स्पष्ट और कड़े शब्दों में कहा था - <strong>\"इलाज करो या मर जाओ\"</strong>।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मुखर्जी के बोल = कड़वी दवा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "बच्चन जी ने अपनी बीमारी को छुपाने की कोशिश क्यों की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बच्चन जी नहीं चाहते थे कि उनकी बीमारी के कारण परिवार चिंतित हो और घर की आर्थिक स्थिति और बिगड़ जाए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: उत्तरदायित्व की भावना = चुप्पी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "मुहावरे का अर्थ दीजिए: 'दाँतों तले उँगली दबाना' (Danto tale ungli dabana).",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आश्चर्यचकित हो जाना (Surprised).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अचरज = दाँतों तले उँगली।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "लेखक ने 'ब्रह्मास्त्र' किसे कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने अपनी पत्नी श्यामा के उन वचनों और अडिग निश्चय को 'ब्रह्मास्त्र' कहा है, जिसने लेखक को जीने की नई राह दिखाई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अचूक इलाज = ब्रह्मास्त्र।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "गाँधी जी की बीमारी के बारे में लेखक का क्या विचार था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक मानते थे कि बीमार होना एक अपराध है और गांधी जी की तरह इसे आत्म-निग्रह से ठीक किया जा सकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: बीमारी = अनुशासनहीनता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "मुहावरे का अर्थ दीजिए: 'नाकों चने चबाना' (Naako chane chabana).",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बहुत परेशान करना या बहुत कठिनाई का सामना करना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: चने चबाना = संघर्ष करना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "बच्चन जी के सिर पर कौन-सा सबसे बड़ा कर्ज था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बच्चन जी के सिर पर उनके नए मकान का कर्ज सबसे बड़ा भार था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: घर का सपना = आर्थिक बोझ।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "लेखक ने अपनी बीमारी के दौरान स्कूल से छुट्टी क्यों नहीं ली थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि स्कूल की नौकरी ही उनकी आय का मुख्य साधन थी और छुट्टी लेने पर वेतन कटने का डर था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पेट की चिंता = बीमारी की उपेक्षा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "श्यामा ने अपनी बीमारी को क्यों छुपाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्यामा नहीं चाहती थी कि उसके बीमार होने से पति के उपचार और मानसिक स्थिति पर बुरा असर पड़े।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पति का स्वास्थ्य > अपना स्वास्थ्य।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "डॉक्टर मुखर्जी का नुस्खा क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> डॉक्टर मुखर्जी ने उन्हें पूर्ण विश्राम, पौष्टिक आहार और चिंताओं से मुक्त होने की सलाह दी थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: दवा + विश्राम = स्वास्थ्य।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "मुहावरे का अर्थ: 'मौत के मुँह से निकलना' (Maut ke muh se nikalna).",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भीषण संकट से बच जाना या गंभीर बीमारी से ठीक होना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: यमराज को चकमा देना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "लेखक ने अपनी बीमारी के लिए किसे दोषी माना?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने अपनी लापरवाही और काम के प्रति अत्यधिक मोह को अपनी बीमारी का दोषी माना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: काम ही काम = बीमारी को आमंत्रण।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "पाठ के शीर्षक 'मेरी बीमारी श्यामा ने ली' का क्या तात्पर्य है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इसका तात्पर्य है कि श्यामा ने पति की सेवा करते-करते उनकी सारी चिंताएं और शारीरिक कष्ट स्वयं पर ले लिए और अंततः स्वयं शहीद हो गई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: श्यामा का बलिदान = लेखक का जीवनदान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "श्यामा की सबसे बड़ी विशेषता क्या थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्यामा की सबसे बड़ी विशेषता उनका धैर्य, सहनशीलता और पति के प्रति अनन्य भक्ति थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: धैर्य और भक्ति = श्यामा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "लेखक को किस बात का सबसे अधिक दुख था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक को इस बात का दुख था कि श्यामा ने उनके लिए बहुत कष्ट उठाए लेकिन वह श्यामा के लिए कुछ नहीं कर सके।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पश्चाताप का भाव।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "बच्चन जी के पिता ने उन्हें क्या आश्वासन दिया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पिता जी ने कहा था कि कर्ज की चिंता मत करो, यदि जरूरत पड़ी तो हम अपना घर बेचकर भी कर्ज चुका देंगे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पिता का साया = सबसे बड़ा सहारा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "कहावत का अर्थ लिखिए: 'मरता क्या न करता' (Marta kya na karta).",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुसीबत में फँसा व्यक्ति हर संभव प्रयास करता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मजबूरी में उठाया गया कदम।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "लेखक ने अपनी बीमारी को विदा करने के लिए क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने श्यामा की सहायता से लुई कुने (Louis Kuhne) की जल-चिकित्सा अपनाई और अपनी मानसिक शक्ति को मजबूत किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: प्राकृतिक चिकित्सा + आत्मबल।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "श्यामा की मृत्यु किस बीमारी से हुई थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्यामा की मृत्यु भी उसी क्षय रोग (टी.बी.) से हुई थी जिससे लेखक ग्रसित थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पति का रोग = पत्नी का अंत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "डॉक्टर मुखर्जी का व्यक्तित्व कैसा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वे बहुत ही स्पष्टवादी, निडर और अनुभवी डॉक्टर थे जो सच बोलने से नहीं कतराते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: स्पष्ट वक्ता = मुखर्जी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "श्यामा के 'ब्रह्मास्त्र' ने लेखक पर क्या प्रभाव डाला? (2 Marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्यामा ने जब यह निश्चय किया कि वह लेखक की बीमारी को दूर करने के लिए अपनी सेवा अर्पित कर देगी, तो लेखक को लगा कि अब उनके पास हार मानने का विकल्प नहीं है। उनके इस संकल्प ने लेखक में जीने की इच्छा और संघर्ष करने की शक्ति भर दी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पत्नी का विश्वास = पति की विजय।</p></div>"
+    }
+  ]
+}
