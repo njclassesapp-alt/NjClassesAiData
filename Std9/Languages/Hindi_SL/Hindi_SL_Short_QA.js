@@ -796,3 +796,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "सूरदास के पद (काव्य)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘सूरदास के पद’ काव्य के कवि कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘सूरदास के पद’ काव्य के कवि महाकवि <strong>सूरदास</strong> हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂરદાસ = શ્રીકૃષ્ણના પરમ ભક્ત અને અંધ કવિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "सूरदास का मन कहाँ सुख पाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास का मन केवल <strong>श्रीकृष्ण के चरणों में</strong> ही सुख पाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૃષ્ણ ભક્તિ = મનની શાંતિ (જેમ પક્ષીને જહાજ પર મળે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "जहाज का पक्षी फिर से कहाँ आता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जहाज का पक्षी चारों ओर उड़ने के बाद फिर से <strong>जहाज पर ही</strong> लौट आता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જહાજ = શ્રીકૃષ્ણ; પક્ષી = ભક્તનો આત્મા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "सूरदास ने श्रीकृष्ण के अतिरिक्त अन्य देव की भक्ति को कैसा माना है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास ने अन्य देव की भक्ति को प्यास लगने पर गंगाजल त्यागकर <strong>कुआँ खुदवाने</strong> जैसा व्यर्थ माना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગંગાજળ (કૃષ્ણ) vs કૂવો (અન્ય દેવ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "भँवरा किस रस का पान करने के बाद करील के फल को नहीं चखता?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भँवरा <strong>कमल-रस (अंबुज-रस)</strong> का पान करने के बाद करील के कड़वे फल को नहीं चखता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કમળ (કૃષ્ણ) > કરીલ (સંસારના વિષયો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "सूरदास ने किस गाय का त्याग करके बकरी दुहने की बात कही है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास ने <strong>कामधेनु</strong> को छोड़कर बकरी दुहने को मूर्खता कहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કામધેનુ = શ્રીકૃષ્ણ; બકરી = અન્ય સામાન્ય દેવી-દેવતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "बालकृष्ण के हाथ में क्या सुशोभित है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालकृष्ण के हाथ में <strong>ताजा मक्खन (नवनीत)</strong> सुशोभित है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નવનીત = માખણ (કૃષ્ણનો પ્રિય ખોરાક).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "श्रीकृष्ण के मुख पर किसका लेप लगा हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्रीकृष्ण के मुख पर <strong>दही और मक्खन (दधि-लेप)</strong> लगा हुआ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દધિ-લેપ = દહીંનું લેપન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "बालकृष्ण के गले में किसकी माला है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालकृष्ण के गले में <strong>कंठुला (बाघ के नख वाली माला)</strong> सुशोભિત है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કંઠુલા = ગળાનું આભૂષણ (વાઘના નખવાળું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "सूरदास को श्रीकृष्ण के किस रूप के दर्शन से धन्यता अनुभव होती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास को श्रीकृष्ण की <strong>मनमोहक बाल-छवि</strong> के दर्शन से धन्यता अनुभव होती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શ્રીકૃષ્ણનું બાળરૂપ = સર્વોચ્ચ આનંદ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "‘अंबुज’ शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘अंबुज’ शब्द का अर्थ है - <strong>कमल</strong>।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંબુ (પાણી) + જ (જન્મનાર) = કમળ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "श्रीकृष्ण के माथे पर क्या लगा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्रीकृष्ण के माथे पर <strong>गोरोचन का तिलक</strong> लगा हुआ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગોરોચન = ગાયમાંથી મળતું એક પવિત્ર દ્રવ્ય (તિલક માટે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "सूरदास की भक्ति किस प्रकार की है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास की भक्ति <strong>सख्य-भाव और अनन्य निष्ठा</strong> वाली है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અનન્ય ભક્તિ = બીજા કોઈમાં વિશ્વાસ નહીં, માત્ર કૃષ્ણમાં જ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "सूरदास के हृदय में कौन बसता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास के हृदय में <strong>घुटनों के बल चलने वाले नन्हे बालकृष्ण</strong> बसते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘૂટરુનિ ચલત = ઘૂંટણિયે ચાલતા કૃષ્ણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "‘करील’ फल का स्वाद कैसा होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘करील’ फल का स्वाद <strong>कड़वा</strong> होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કરીલ = કડવું (દુનિયાદારી), કમળ = મીઠું (ભક્તિ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "सूरदास अन्य देवी-देवताओं का ध्यान क्यों नहीं करना चाहते? (2 गुण)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास श्रीकृष्ण के अनन्य भक्त हैं। उनका मन रूपी पक्षी श्रीकृष्ण रूपी जहाज को छोड़कर कहीं और नहीं जा सकता। उन्हें लगता है कि जिसके पास गंगाजल जैसा पवित्र जल हो, वह प्यास बुझाने के लिए कुआँ क्यों खोदे? अतः वे परम सुख देने वाले कमल-नयन श्रीकृष्ण को छोड़कर अन्य देवताओं का ध्यान करना व्यर्थ समझते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સર્વોત્તમ ત્યાગીને નિમ્ન પાછળ દોડવું એ મૂર્ખતા છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "जहाज के पक्षी के उदाहरण द्वारा सूरदास क्या कहना चाहते हैं? (2 गुण)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जिस प्रकार समुद्र के बीच जहाज पर रहने वाला पक्षी जहाज से उड़कर अन्यत्र जाता है, किंतु उसे कहीं किनारा नहीं मिलता और वह वापस जहाज पर ही लौट आता है। ठीक उसी प्रकार, सूरदास का मन रूपी पक्षी भी अन्य देवी-देवताओं की शरण में गया, पर उसे कहीं शांति नहीं मिली और वह फिर से श्रीकृष्ण की शरण में आ गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષી = આત્મા, જહાજ = કૃષ્ણ ભક્તિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "बालकृष्ण के स्वरूप का वर्णन कीजिए। (2 गुण)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालकृष्ण अपने हाथ में ताजा मक्खन लिए घुटनों के बल चल रहे हैं। उनके मुख पर दही और मक्खन का लेप लगा है, उनके गाल सुंदर और नेत्र चंचल हैं। माथे पर गोरोचन का तिलक सुशोभित है। गले में बाघ के नख की माला (कंठुला) और पैरों में मधुर पैंजनी बज रही है। यह रूप अत्यंत मनमोहक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથમાં માખણ + ઘૂંટણિયે ચાલતા + કિલ્લોલ કરતા કૃષ્ણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "‘सूरदास प्रभु कामधेनु तजि छेरी कौन दुहावै’ - पंक्ति का भाव स्पष्ट कीजिए। (2 गुण)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस पंक्ति के माध्यम से सूरदास जी कहते हैं कि श्रीकृष्ण कामधेनु (इच्छा पूरी करने वाली दिव्य गाय) के समान हैं। जो भक्त उनकी शरण में है, उसे सब कुछ प्राप्त हो जाता है। ऐसे समर्थ देव को छोड़कर किसी अन्य देवी-देवता की उपासना करना वैसा ही है जैसे कोई कामधेनु को छोड़कर बकरी दुहने जाए। यहाँ बकरी तुच्छता का प्रतीक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કામધેનુ = સર્વશક્તિમાન કૃષ્ણ; બકરી = મર્યાદિત શક્તિવાળા દેવ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "सूरदास को कौन-सा सुख सौ जन्मों के सुख से बड़ा लगता है? (2 गुण)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास को श्रीकृष्ण की बाल-लीला की एक पल की छवि (दर्शन) का सुख सौ कल्पों या सौ जन्मों के जीने के सुख से भी बड़ा लगता है। उनका मानना है कि यदि बालक कृष्ण का एक बार दर्शन हो जाए, तो उसके बाद जीवन की सार्थकता पूर्ण हो जाती है और फिर किसी लंबी आयु की कामना नहीं रहती।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક પળનું દર્શન > સૌ જન્મોનું આયુષ્ય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "‘लकुट’ और ‘कमिरी’ शब्दों के अर्थ लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> <strong>लकुट</strong> का अर्थ है ‘लाठी’ और <strong>कमिरी</strong> का अर्थ है ‘कमली’ या छोटा कंबल।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગોવાળિયાનો સામાન = લાકડી અને ધાબળો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "सूरदास ने अपने मन को क्या उपमा दी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास ने अपने मन को <strong>जहाज के पक्षी</strong> की उपमा दी है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મન = ચંચળ પક્ષી, ઠેકાણું = ભક્તિનું જહાજ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "सूरदास के काव्य की मुख्य भाषा कौन सी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास के काव्य की मुख्य भाषा <strong>ब्रजभाषा</strong> है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૃષ્ણ ભક્તિ કાવ્ય = મોટાભાગે વ્રજભાષા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "‘नवनीत’ शब्द का पर्यायवाची शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नवनीत का पर्यायवाची शब्द <strong>मक्खन</strong> है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નવું અને નરમ (માખણ) = નવનીત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "सूरदास के पदों में किस रस की प्रधानता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास के पदों में मुख्य रूप से <strong>वात्सल्य रस</strong> और <strong>भक्ति रस</strong> की प्रधानતા है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળલીલા = વાત્સલ્ય, ઈશ્વર પ્રેમ = ભક્તિ.</p></div>"
+    }
+  ]
+}
