@@ -1575,188 +1575,192 @@ var Std10_Hindi_SL_Short_QA = {
     }
   ]
 },
-  "11": {
+
+    "11": {
   "chapterNumber": 11,
-  "chapterTitle": "भारतवर्ष की उन्नति कैसे हो सकती है?",
+  "chapterTitle": "भारतवर्ष हमारा है",
   "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
   "qa_list": [
     {
       "questionNumber": "પ્રશ્ન 1",
-      "question": "‘भारतवर्ष की उन्नति कैसे हो सकती है?’ निबंध के लेखक कौन हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारतेन्दु हरिश्चंद्र</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘ભારતવર્ષ’ ની ઉન્નતિની વાત ‘ભારતેન્દુ હરિશ્ચંદ્ર’ જ કરે — બંને ‘ભારત’ થી શરૂ થાય છે!</p></div>"
+      "question": "‘भारतवर्ष हमारा है’ कविता के कवि कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालकृष्ण शर्मा 'नवीन'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘નવીન’ (નવા) ભારતનું ગૌરવગાન કરનાર કવિ = ‘બાલકૃષ્ણ શર્મા નવીન’!</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 2",
-      "question": "‘भारतवर्ष की उन्नति कैसे हो सकती है?’ पाठ का साहित्य प्रकार क्या है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निबंध (भाषण)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પાઠ મૂળરૂપે એક ઐતિહાસિક ‘ભાષણ’ છે જે ‘નિબંધ’ સ્વરૂપે લેવાયો છે.</p></div>"
+      "question": "‘भारतवर्ष हमारा है’ पाठ का साहित्य प्रकार क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कविता (देशभक्ति गीत / पद्य)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કરોડો કંઠમાંથી એકસાથે ગવાતું દેશભક્તિ ગીત એટલે ‘કવિતા (પદ્ય)’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 3",
-      "question": "भारतेन्दु हरिश्चंद्र को हिंदी साहित्य में किस रूप में जाना जाता है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आधुनिक हिंदी साहित्य के जनक (प्रवर्तक) के रूप में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આધુનિક હિન્દી યુગનું નામ જ તેમના નામ પરથી ‘ભારતેન્દુ યુગ’ પડ્યું છે.</p></div>"
+      "question": "आज कोटि-कोटि कंठों से कौन-सी स्वर-धारा निकल रही है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कि ‘भारतवर्ष हमारा है, यह हिंदुस्तान हमारा है।’</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિતાનું શીર્ષક જ કરોડો ભારતીયોનો મુખ્ય સ્વર છે — ‘ભારતવર્ષ હમારા હૈ’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 4",
-      "question": "भारतेन्दु हरिश्चंद्र ने यह ऐतिहासिक भाषण किस शहर के मेले में दिया था?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बलिया के ददरी मेले में (सन् 1884 में)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘બલિયા’ નો ‘દદરી મેળો’ અને સાલ ‘1884’ યાદ રાખો.</p></div>"
+      "question": "सृष्टि के आरंभ में सबसे पहले किसके स्वप्न जागे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नव-सिरजन (नवनिर्माण) के घने स्वप्न।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જગતની શરૂઆત = ‘નવ-સિર્જન’ (નવા સર્જન) ના સપનાં.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 5",
-      "question": "लेखक ने हिंदुस्तानी लोगों की तुलना किससे की है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रेलगाड़ी के डिब्बों से।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેમ ‘રેલગાડીના ડબ્બા’ એન્જિન વગર ન ચાલે, તેમ ભારતીયોને ચલાવનાર કોઈ જોઈએ.</p></div>"
+      "question": "सृष्टि की शुरुआत में किसके दो विस्तृत और विमल वितान तने थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> देश और काल के।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે વિસ્તૃત મંડપ (વિતાન) = ‘દેશ અને કાળ’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 6",
-      "question": "रेलगाड़ी के डिब्बे कितने भी सुंदर और कीमती क्यों न हों, वे किसके बिना नहीं चल सकते?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इंजन के बिना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગાડી ચલાવવાની શક્તિ ‘એન્જિન’ માં જ હોય.</p></div>"
+      "question": "नभ (आकाश) में गर्व से सिर उठाकर कौन खड़ा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हिमवान (हिमालय पर्वत)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બરફથી ઢંકાયેલો પર્વત = ‘હિમવાન’ (હિમાલય), જે ભારતનું ગૌરવ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 7",
-      "question": "भारतेन्दु जी ने भारतीयों को जगाने के लिए किस पौराणिक पात्र का उदाहरण दिया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हनुमान जी का (जिन्हें लंका जाने से पूर्व बल याद दिलाना पड़ा था)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમુદ્ર પાર કરતી વખતે જામવંતે ‘હનુમાનજી’ ને તેમની શક્તિ યાદ અપાવી હતી.</p></div>"
+      "question": "कवि ने हिमालय पर्वत के लिए किस विशेष शब्द का प्रयोग किया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हिमवान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘હિમ’ (બરફ) + ‘વાન’ = હિમવાન.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 8",
-      "question": "हनुमान जी को उनका बल याद दिलाने के लिए कौन-सी चौपाई कही गई थी?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘का चुप साधि रहा बलवाना’</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘બલવાના’ (બળવાન) શબ્દ હનુમાનજી માટે જ વપરાયો છે.</p></div>"
+      "question": "भारत की धरती को कौन-सी पवित्र नदियाँ अपने जल से सींचती हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गंगा, यमुना, सतलुज, व्यास, गोदावरी और कृष्णा-कावेरी जैसी पवित्र नदियाँ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉત્તરની ‘ગંગા-યમુના’ થી દક્ષિણની ‘કૃષ્ણા-કાવેરી’ સુધીની નદીઓ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 9",
-      "question": "लेखक के अनुसार अंग्रेज (विलायती) लोग दिन-रात किस बात की चिंता में लगे रहते हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपने देश की उन्नति और तरक्की करने की चिंता में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંગ્રેજોની પ્રગતિનું રહસ્ય = ‘દેશની ઉન્નતિની સતત ચિંતા’.</p></div>"
+      "question": "भारत के चरणों को कौन धोता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सागर (हिंद महासागर / समुद्र की लहरें)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતના નકશામાં નીચે (ચરણોમાં) ‘સાગર’ છે, જે પગ પખાળે છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 10",
-      "question": "अंग्रेजों के साथ-साथ किस एशियाई देश ने तेज गति से उन्नति की है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जापान ने।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટેકનોલોજી અને મહેનતમાં આગળ વધનાર એશિયાઈ દેશ = ‘જાપાન’.</p></div>"
+      "question": "भारत ने सबसे पहले संसार को जीवन का कौन-सा महान मंत्र सिखाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विश्व-प्रेम, करुणा, अहिंसा और सत्य का मंत्र।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતની દુનિયાને ભેટ = ‘સત્ય, અહિંસા અને વિશ્વ-પ્રેમ’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 11",
-      "question": "आलसी और संकीर्ण विचार वाले लोगों के लिए पाठ में किस मुहावरेदार शब्द का प्रयोग हुआ है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कूपमंडूक (कुएँ का मेंढक)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘કૂપ’ = કૂવો અને ‘મંડૂક’ = દેડકો. સીમિત જ્ઞાન ધરાવનાર વ્યક્તિ.</p></div>"
+      "question": "भारत की भूमि पर किन-किन महापुरुषों ने ज्ञान और धर्म का प्रकाश फैलाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ऋषि-मुनियों, गौतम बुद्ध, महावीर, राम और कृष्ण ने।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘ઋષિ-મુનિ, બુદ્ધ, મહાવીર, રામ અને કૃષ્ણ’ — ભારતની આધ્યાત્મિક વિરાસત.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 12",
-      "question": "लेखक के अनुसार भारत में किसकी संख्या तेजी से बढ़ रही है, परंतु रोजगार के साधन नहीं बढ़ रहे?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जनसंख्या (आबादी) और बेरोजगारों की संख्या।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘જનસંખ્યા’ વધે છે, પણ કામ-ધંધા વધતા નથી — આ મુખ્ય સમસ્યા છે.</p></div>"
+      "question": "विविध धर्म, भाषा और संस्कृतियों के बावजूद भारतवासियों में क्या एक है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हमारा प्राण (आत्मा और राष्ट्रीय एकता की भावना) एक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘અનેકતામાં એકતા’ — ભલે બોલી અલગ હોય, પણ ‘પ્રાણ’ એક છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 13",
-      "question": "भारतेन्दु हरिश्चंद्र ने सभी उन्नतियों का मूल किसे बताया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धर्म को (‘सब उन्नतियों का मूल धर्म है’)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બધી જ ઉન્નતિનું મૂળ (જડ) = ‘ધર્મ’.</p></div>"
+      "question": "भारतवर्ष की प्राचीन संस्कृति कैसी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अत्यंत गौरवशाली, उदार और विश्व-कल्याण की भावना से परिपूर्ण।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતીય સંસ્કૃતિ = ‘ગૌરવશાળી અને ઉદાર’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 14",
-      "question": "लेखक ने धर्म के किन दो रूपों का उल्लेख किया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वास्तविक धर्म (ईश्वर की भक्ति/पूजा) और समाज-धर्म (देश और समाज की भलाई के नियम)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 ધર્મ: (1) વાસ્તવિક ધર્મ (ઈશ્વર) અને (2) સમાજ-ધર્મ (દેશહિત).</p></div>"
+      "question": "कवि के अनुसार भारत के कण-कण में क्या बसा हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> त्याग, तपस्या, बलिदान और पावनता के संस्कार।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતની માટીના કણ-કણમાં ‘ત્યાગ અને બલિદાન’ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 15",
-      "question": "सच्चे समाज-धर्म के अंतर्गत कौन-से कार्य आते हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> परस्पर प्रेम और एकता रखना, शिक्षा का प्रसार करना, उद्योग-धंधे बढ़ाना और कुरीतियों को त्यागना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘પ્રેમ + શિક્ષણ + ઉદ્યોગ’ = સાચો સમાજ-ધર્મ.</p></div>"
+      "question": "देश की रक्षा के लिए भारतवासी क्या न्योछावर करने को तैयार हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपना तन, मन और धन (सर्वस्व)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દેશરક્ષા માટે સર્વસ્વ = ‘તન, મન અને ધન’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 16",
-      "question": "लेखक ने किन दो चीजों का भरोसा न रखने की सलाह दी है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> परदेसी वस्तु (विदेशी माल) और परदेसी भाषा का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 ‘પરદેશી’ છોડો — ‘પરદેશી વસ્તુ’ અને ‘પરદેશી ભાષા’.</p></div>"
+      "question": "‘कोटि-कोटि’ शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> करोड़ों (Crores)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંસ્કૃતમાં ‘કોટિ’ એટલે કરોડ — કોટિ-કોટિ = કરોડો ભારતીયો.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 17",
-      "question": "भारतेन्दु जी के अनुसार हमें किस भाषा और किस देश में उन्नति करनी चाहिए?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपने देश में और अपनी ही भाषा (मातृभाषा/निज भाषा) में।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘પોતાનો દેશ + પોતાની ભાષા’ = સાચી ઉન્નતિ.</p></div>"
+      "question": "‘भारतवर्ष हमारा है’ कविता किस रस से ओत-प्रोत है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वीर रस और राष्ट्रीय प्रेम (देशभक्ति) के भाव से।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જોશ અને દેશપ્રેમ જગાવતી કવિતામાં ‘વીર રસ’ હોય.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 18",
-      "question": "विदेशी कपड़े पर निर्भरता दिखाने के लिए लेखक ने किस कपड़े का उल्लेख किया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मार्कीन (विदेशी सूती कपड़ा) का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંગ્રેજોના જમાનાના વિદેશી કાપડનું નામ = ‘માર્કીન’.</p></div>"
+      "question": "बालकृष्ण शर्मा 'नवीन' की कविताओं का प्रमुख स्वर क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> राष्ट्रीय चेतना, स्वतंत्रता-प्रेम और ओजस्वी देशभक्ति।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નવીનજી સ્વતંત્રતા સેનાની હતા, એટલે તેમની કવિતામાં ‘ઓજસ્વી દેશભક્તિ’ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 19",
-      "question": "भारत की उन्नति के मार्ग में कौन-सी बुरी आदतें बाधक हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आलस्य, निकम्मापन, संकोच (लज्जा), आपसी फूट और पुरानी रूढ़ियाँ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રગતિના 3 દુશ્મન — ‘આળસ, સંકોચ અને અંદરોઅંદરની ફૂટ’.</p></div>"
+      "question": "संधि-विच्छेद कीजिए: ‘भारतवर्ष’ और ‘हिमवान’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारतवर्ष = भारत + वर्ष; हिमवान = हिम + वान्</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારત + વર્ષ = ભારતવર્ષ; હિમ + વાન્ = હિમવાન.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 20",
-      "question": "लेखक के अनुसार किन लोगों की कभी उन्नति नहीं हो सकती?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जो लोग काम करने में लाज (शर्म) करते हैं और सोचते हैं कि ‘लोग क्या कहेंगे’।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘લોકો શું કહેશે?’ એવી શરમ રાખનાર ક્યારેય આગળ નથી વધતા.</p></div>"
+      "question": "‘भारतवर्ष हमारा है’ कविता पाठकों को क्या मुख्य संदेश देती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपनी मातृभूमि पर गर्व करने, राष्ट्रीय एकता बनाए रखने और देश की रक्षा के लिए समर्पित रहने का संदेश।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘રાષ્ટ્રગૌરવ + એકતા + સમર્પણ’ — આ જ કવિતાનો મુખ્ય સંદેશ છે.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 21",
-      "question": "देश की उन्नति के लिए स्त्रियों के प्रति हमारा दृष्टिकोण कैसा होना चाहिए?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्त्रियों को शिक्षित करना चाहिए और उन्हें समाज में सम्मान व आगे बढ़ने के अवसर देने चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘સ્ત્રી-શિક્ષણ’ વિના દેશની અડધી વસ્તી પાછળ રહી જાય.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: कोटि-कोटि _______ से निकली आज यही स्वर-धारा है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कंठों</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્વર ક્યાંથી નીકળે? ‘કંઠ’ (ગળા) માંથી!</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 22",
-      "question": "भारतेन्दु जी ने देशवासियों को किस भाव से मिलकर काम करने का आह्वान किया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जाति, धर्म और मतभेद भुलाकर एकजुट होकर देशहित में काम करने का।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘એકતા અને ભાઈચારો’ એ જ રાષ્ટ્રનિર્માણની ચાવી છે.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: भारतवर्ष हमारा है, यह _______ हमारा है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हिंदुस्तान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતવર્ષનું બીજું ગૌરવશાળી નામ = ‘હિંદુસ્તાન’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 23",
-      "question": "ખાલી જગ્યા પૂરો: हमारे हिंदुस्तानी लोग तो _______ की गाड़ी हैं।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रेल</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગાડીની આગળ ‘રેલ’ શબ્દ આવશે (રેલ કી ગાડી).</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: नभ में गर्वित उठनेवाला यह _______ हमारा है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हिमवान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આકાશને આંબતો પર્વત = ‘હિમવાન’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 24",
-      "question": "ખાલી જગ્યા પૂરો: सब उन्नतियों का मूल _______ है।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धर्म</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉન્નતિનું મૂળ = ‘ધર્મ’.</p></div>"
+      "question": "ખાલી જગ્યા પૂરો: जिस दिन सबसे पहले जागे _______ के स्वप्न घने।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नव-सिरजन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નવા સર્જનના સપનાં = ‘નવ-સિર્જન’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 25",
-      "question": "ખાલી જગ્યા પૂરો: परदेसी वस्तु और परदेसी _______ का भरोसा मत रखो।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भाषा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘વસ્તુ’ ની સાથે હંમેશા ‘ભાષા’ ની જોડી આવે.</p></div>"
+      "question": "શબ્દાર્થ લખો: ‘वितान’ અને ‘विमल’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वितान = तंबू / मंडप / विस्तार; विमल = निर्मल / स्वच्छ / पवित्र</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિતાન = મંડપ/વિસ્તાર; વિમલ = પવિત્ર/નિર્મળ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 26",
-      "question": "ખાલી જગ્યા પૂરો: अपने देश में अपनी _______ में उन्नति करो।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भाषा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘નિજ ભાષા ઉન્નતિ અહૈ’ — પોતાની ‘ભાષા’.</p></div>"
+      "question": "શબ્દાર્થ લખો: ‘गर्वित’ અને ‘नभ’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गर्वित = गर्व से भरा हुआ / स्वाभिमानी; नभ = आकाश / गगन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગર્વિત = ગૌરવશાળી; નભ = આકાશ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 27",
-      "question": "શબ્દાર્થ લખો: ‘कूपमंडूक’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कुएँ का मेंढक / संकुचित विचार वाला व्यक्ति</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૂવામાં રહેતો દેડકો કૂવાને જ આખી દુનિયા માને — એટલે સંકુચિત બુદ્ધિ.</p></div>"
+      "question": "વિરોધી શબ્દ લખો: ‘विमल’ અને ‘प्राचीन’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विमल × मलिन; प्राचीन × नवीन (अर्वाचीन)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિમલ × મલિન અને પ્રાચીન × નવીન.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 28",
-      "question": "શબ્દાર્થ લખો: ‘निज’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपना / स्वयं का (Own)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુજરાતીમાં આપણે ‘નિજમંદિર’ કે ‘નિજી’ બોલીએ છીએ એટલે પોતાનું.</p></div>"
+      "question": "વિરોધી શબ્દ લખો: ‘एकता’ અને ‘रक्षा’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> एकता × अनेकता (फूट); रक्षा × विनाश (भक्षण)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકતા × અનેકતા અને રક્ષા × વિનાશ.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 29",
-      "question": "શબ્દાર્થ લખો: ‘अवनति’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गिरावट / पतन / अधोगति</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘ઉન્નતિ’ (પ્રગતિ) નો બરાબર વિરોધી શબ્દ ‘અવનતિ’ (પતન) થાય.</p></div>"
+      "question": "શબ્દસમૂહ માટે એક શબ્દ લખો: ‘जो हिम (बर्फ) से ढका हो’ અને ‘नया निर्माण करना’",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हिमवान (हिमाच्छादित); नव-सिरजन (नवनिर्माण)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બરફવાળું = હિમવાન; નવું સર્જન = નવ-સિર્જન.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 30",
-      "question": "વિરોધી શબ્દ લખો: ‘उन्नति’ અને ‘स्वदेशी’",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उन्नति × अवनति; स्वदेशी × परदेसी (विदेशी)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉન્નતિ × અવનતિ અને સ્વદેશી × પરદેશી.</p></div>"
+      "question": "ખરું કે ખોટું જણાવો: ‘भारतवर्ष हमारा है’ कविता के अनुसार भारत की संस्कृति अत्यंत संकीर्ण और स्वार्थी है।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ખોટું (गलत) — भारत की संस्कृति अत्यंत प्राचीन, उदार और विश्व-कल्याणकारी है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતની સંસ્કૃતિ ઉદાર અને વિશ્વબંધુત્વવાળી છે — તેથી વિધાન ખોટું.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 31",
-      "question": "ખરું કે ખોટું જણાવો: भारतेन्दु हरिश्चंद्र ने भारतीयों की तुलना उस तेज इंजन से की है जो दूसरों को खींचकर ले जाता है।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ખોટું (गलत) — लेखक ने भारतीयों की तुलना बिना इंजन वाले रेल के डिब्बों से की है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતીયો એન્જિન નહીં પણ ‘ડબ્બા’ છે — એટલે વિધાન ખોટું.</p></div>"
+      "question": "(2 ગુણ) कवि बालकृष्ण शर्मा 'नवीन' ने भारत की प्राचीनता और गौरव का वर्णन किस प्रकार किया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि 'नवीन' के अनुसार भारतवर्ष की सभ्यता सृष्टि के आरंभ जितनी प्राचीन और गौरवशाली है। जब संसार में सबसे पहले नवनिर्माण के स्वप्न जागे और देश-काल का विस्तार हुआ, तभी से भारत का अस्तित्व विद्यमान है। भारत के करोड़ों निवासी एक स्वर से अपनी इस पावन मातृभूमि की महिमा का गुणगान करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 મુદ્દા લખો — (1) સૃષ્ટિના આરંભ જેટલી પ્રાચીનતા, (2) નવ-સિર્જનના સપનાં, (3) કરોડો કંઠોનો એક જ સ્વર.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 32",
-      "question": "(2 ગુણ) लेखक ने हिंदुस्तानियों की तुलना रेलगाड़ी के डिब्बों से क्यों की है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक का मानना है कि जिस प्रकार रेलगाड़ी के डिब्बे बहुत सुंदर, मजबूत और कीमती होने पर भी बिना इंजन के एक इंच आगे नहीं बढ़ सकते, उसी प्रकार भारतीय लोगों में भी बुद्धि, योग्यता और शक्ति की कोई कमी नहीं है, परंतु आलस्य और नेतृत्व के अभाव के कारण वे स्वयं आगे नहीं बढ़ते। उन्हें प्रेरणा रूपी इंजन की आवश्यकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડબ્બા સુંદર છે (ભારતીયોમાં યોગ્યતા છે) + એન્જિન નથી (પ્રેરણા/નેતૃત્વનો અભાવ).</p></div>"
+      "question": "(2 ગુણ) कविता में भारत के प्राकृतिक वैभव का चित्रण कैसे किया गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारत का प्राकृतिक वैभव अत्यंत अनुपम और मनोहारी है। उत्तर दिशा में आकाश को चूमता हुआ हिमवान (हिमालय पर्वत) गर्व से मस्तक ऊँचा किए खड़ा है, तो दक्षिण में विशाल सागर भारतमाता के चरण धोता है। देश की धरती को गंगा, यमुना जैसी अनेक पवित्र नदियाँ अपने निर्मल जल से सींचकर हरा-भरा और समृद्ध बनाती हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉત્તરમાં ‘હિમવાન’ + દક્ષિણમાં ‘સાગર’ + મધ્યમાં ‘પવિત્ર નદીઓ’ — આ 3 ભાગ લખી દો.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 33",
-      "question": "(2 ગુણ) भारतेन्दु हरिश्चंद्र ने हनुमान जी का उदाहरण किस संदर्भ में दिया है?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> समुद्र पार कर लंका जाने के समय महाबली हनुमान जी अपनी शक्ति को भूलकर चुपचाप बैठे थे, तब जामवंत जी ने उन्हें उनका बल याद दिलाया था। उसी प्रकार भारतीय लोग भी अपनी अपार शक्ति और गौरवशाली क्षमता को भूलकर आलसी बने बैठे हैं। उन्हें भी जगाने और उनकी शक्ति याद दिलाने की आवश्यकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હનુમાનજી પોતાની શક્તિ ભૂલ્યા હતા -> જામવંતે યાદ અપાવી -> ભારતીયોને પણ જગાડવાની જરૂર છે.</p></div>"
+      "question": "(2 ગુણ) भारत ने विश्व को कौन-से जीवन-मूल्य सिखाए हैं? स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारत सदैव विश्व-गुरु रहा है। जब संसार अज्ञान के अंधकार में भटक रहा था, तब भारत के ऋषि-मुनियों और महापुरुषों ने ही सबसे पहले मानवता को सत्य, अहिंसा, दया, करुणा और विश्व-प्रेम का महान मंत्र सिखाया। भारत ने सदैव युद्ध के स्थान पर शांति और सबके कल्याण की कामना की है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારતની ભેટ = ‘સત્ય, અહિંસા, કરુણા અને વિશ્વ-પ્રેમ’.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 34",
-      "question": "(2 ગુણ) ‘सब उन्नतियों का मूल धर्म है’ — इस कथन का आशय स्पष्ट कीजिए।",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यहाँ ‘धर्म’ का अर्थ केवल पूजा-पाठ या कर्मकांड नहीं, बल्कि ‘समाज-धर्म’ और ‘कर्तव्य-धर्म’ है। लेखक के अनुसार जब समाज में परस्पर प्रेम, शिक्षा, स्वच्छता, परिश्रम, नारी सम्मान और उद्योग-धंधों का विकास होता है, तभी देश की वास्तविक उन्नति संभव है। इसलिए सच्चे समाज-धर्म की उन्नति को ही सभी उन्नतियों का मूल कहा गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધર્મ = માત્ર પૂજાપાઠ નહીં, પણ ‘સમાજ-ધર્મ’ (શિક્ષણ, એકતા, ઉદ્યોગ, કર્તવ્ય).</p></div>"
+      "question": "(2 ગુણ) ‘अनेकता में एकता’ भारत की सबसे बड़ी शक्ति है — कविता के आधार पर समझाइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारत एक विशाल देश है जहाँ अलग-अलग धर्म, भाषा, वेशभूषा और संस्कृतियों के लोग निवास करते हैं। बाहरी विविधता होने के बावजूद सभी भारतवासियों के हृदय में राष्ट्रप्रेम की एक ही धारा बहती है और सबका प्राण एक है। संकट या देशरक्षा के समय सभी भेदभाव भुलाकर एकजुट हो जाते हैं। यही एकता भारत की सबसे बड़ी शक्ति है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધર્મ-ભાષા અલગ + ‘રાષ્ટ્રપ્રેમ અને પ્રાણ એક’ = અનેકતામાં એકતા.</p></div>"
     },
     {
       "questionNumber": "પ્રશ્ન 35",
-      "question": "(2 ગુણ) भारतेन्दु हरिश्चंद्र ने भारतवर्ष की उन्नति के लिए कौन-कौन से प्रमुख उपाय बताए हैं?",
-      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारतेन्दु जी ने भारत की उन्नति के लिए निम्नलिखित प्रमुख उपाय बताए हैं — (1) आलस्य और निकम्मापन त्यागकर परिश्रम करना, (2) संकोच और ‘लोग क्या कहेंगे’ की भावना छोड़ना, (3) परदेसी वस्तुओं और विदेशी भाषा के स्थान पर स्वदेशी वस्तुओं और अपनी भाषा को अपनाना, (4) स्त्री-शिक्षा को बढ़ावा देना, तथा (5) आपसी भेदभाव भुलाकर एकजुट होकर देशहित में कार्य करना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 5 મુદ્દા યાદ રાખો — (1) આળસ ત્યાગ, (2) શરમ/સંકોચ ત્યાગ, (3) સ્વદેશી-સ્વભાષા, (4) સ્ત્રી-શિક્ષણ, (5) એકતા.</p></div>"
+      "question": "(2 ગુણ) ‘भारतवर्ष हमारा है’ कविता का केंद्रीय भाव (संदेश) लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस कविता में कवि बालकृष्ण शर्मा 'नवीन' ने भारत की प्राचीन सभ्यता, प्राकृतिक सुंदरता और आध्यात्मिक गौरव का ओजस्वी चित्रण किया है। कविता हमें यह संदेश देती है कि हमें अपने भारतीय होने पर गर्व होना चाहिए, आपसी एकता बनाए रखनी चाहिए तथा मातृभूमि के सम्मान और रक्षा के लिए अपना सर्वस्व समर्पित करने को सदैव तत्पर रहना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ‘માતૃભૂમિ પર ગર્વ + રાષ્ટ્રીય એકતા + દેશરક્ષા માટે સમર્પણ’ — આ જ કવિતાનો સાર છે.</p></div>"
     }
   ]
 },
+
+
+  
 "12": {
   "chapterNumber": 12,
   "chapterTitle": "एक नई शुरुआत",
