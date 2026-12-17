@@ -1328,3 +1328,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"11": {
+  "chapterName": "પ્રકરણ 11",
+  "chapterTitle": "एक यात्रा यह भी (कहानी)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘एक यात्रा यह भी’ कहानी के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘एक यात्रा यह भी’ कहानी के लेखक रामदरश मिश्र हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'राम' की 'यात्रा' हमेशा मंगलमय होती है – याद रखें रामदरश मिश्र।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "‘एक यात्रा यह भी’ किस साहित्यिक विधा की रचना है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह रचना ‘कहानी’ विधा की है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: यात्रा के दौरान हम 'कहानी' सुनते या सुनाते हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "लेखक को किससे डर लगता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक को यात्रा करने और विशेष रूप से रिक्शेवालों (ऑटोवालों) से डर लगता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: यात्रा का डर = ऑटोवालों का व्यवहार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "लेखक किस शहर की यात्रा पर गए थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ग्वालियर शहर की यात्रा पर गए थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ग से ग्वालियर, ग से गाड़ी (ऑटो) की यात्रा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "लेखक को स्टेशन पर कौन मिला?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक को स्टेशन पर एक शालीन और ईमानदार युवा ऑटोवाला मिला जिसका नाम मोहन था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: स्टेशन पर मिला 'मोहन', जो ले गया सबका मन (मोहना)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "मोहन के ऑटो का नंबर लेखक ने क्यों नहीं नोट किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने मोहन के ऑटो का नंबर इसलिए नोट नहीं किया क्योंकि मोहन के व्यवहार ने लेखक का विश्वास जीत लिया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जहाँ विश्वास (Trust) होता है, वहाँ नंबर की जरूरत नहीं होती।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "मोहन ने लेखक से होटल के कमरे के बारे में क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन ने कहा कि आप जिस होटल में रुकना चाहते हैं, वह बहुत महँगा है; मैं आपको सस्ते और अच्छे होटल ले चलता हूँ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मोहन = कम खर्च, अच्छी सलाह।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "मोहन की शिक्षा कितनी थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन बी.ए. (B.A.) पास था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: शिक्षित ऑटोवाला = B.A. पास मोहन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "लड़की के माता-पिता उसे किसके साथ बेचना चाहते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लड़की के माता-पिता उसे एक उम्रदराज (बूढ़े) आदमी के हाथ बेचना चाहते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: लालच = बेटी का सौदा बूढ़े से।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "मोहन ने लड़की की मदद कैसे की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन ने लड़की को थाने ले जाकर उसकी शिकायत लिखवाई और फिर उससे विवाह करके उसे सहारा दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पुलिस स्टेशन + शादी = पूर्ण सुरक्षा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "मोहन ने ऑटो चलाना क्यों शुरू किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन ने बेरोजगारी के कारण और स्वाभिमान से जीने के लिए ऑटो चलाना शुरू किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: स्वाभिमान (Self-respect) के लिए कोई भी काम छोटा नहीं होता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "लेखक मोहन को अपना क्या मानने लगे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक मोहन को अपने पुत्र के समान और एक सच्चा इंसान मानने लगे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: आत्मीय व्यवहार = परिवार जैसा रिश्ता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "मुहावरे का अर्थ लिखें: 'पल्ले पड़ना'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'पल्ले पड़ना' का अर्थ है - 'वश में आना' या 'किसी के साथ जुड़ जाना' (अक्सर अनचाहे रूप में)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पल्ले पड़ना = साथ चिपक जाना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "मुहावरे का अर्थ लिखें: 'हिम्मत हारना'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'हिम्मत हारना' का अर्थ है - 'निराश होना' या 'साहस छोड़ देना'।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: हिम्मत हारना = मैदान छोड़ देना (Don't give up)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "लेखक ने मोहन को अतिरिक्त पैसे क्यों देने चाहे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन की ईमानदारी और उसके सेवा भाव को देखकर लेखक ने उसे खुश होकर अतिरिक्त पैसे देने चाहे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ईमानदारी का इनाम = अतिरिक्त रुपये।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "मोहन ने लेखक की पत्नी को क्या कहकर संबोधित किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन ने लेखक की पत्नी को 'माँ' कहकर संबोधित किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: भारतीय संस्कृति = पराई स्त्री को माता का सम्मान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "लड़की ने घर से भागने का फैसला क्यों किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लड़की के माता-पिता उसे उसकी इच्छा के विरुद्ध एक बूढ़े व्यक्ति को बेचना चाहते थे, इसलिए उसने भागने का फैसला किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: विवशता + शोषण = घर से पलायन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "मोहन को आगरा क्यों छोड़ना पड़ा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन को उस लड़की की सुरक्षा और समाज के तानों से बचने के लिए आगरा छोड़ना पड़ा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सुरक्षा और नई शुरुआत के लिए स्थान परिवर्तन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "मोहन ने लेखक से विदा लेते समय क्या माँगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन ने लेखक से पैसे नहीं, बल्कि यह माँगा कि वे जब भी ग्वालियर आएँ, उसे ही याद करें।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पैसे से बड़ा 'प्रेम' और 'संबंध' होता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "कहानी के अंत में लेखक के मन में क्या भाव थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक के मन में मोहन के प्रति गहरा सम्मान, स्नेह और संतुष्टि का भाव था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सुखद अंत = श्रद्धा और सन्तोष।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "मुहावरे का अर्थ लिखें: 'आँखें भर आना'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'आँखें भर आना' का अर्थ है - 'भावुक होना' या 'आँसू आ जाना'।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: भावुकता = गीली आँखें।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "मोहन ने लड़की से शादी क्यों की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन ने लड़की को समाज के अपमान से बचाने और उसे जीवन भर का सहारा देने के लिए उससे शादी की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मानवता + जिम्मेदारी = विवाह।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "इस कहानी से हमें क्या शिक्षा मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह कहानी हमें ईमानदारी, मानवता और नारी सम्मान की शिक्षा देती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: इंसानियत ही सबसे बड़ा धर्म है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "लेखक ने 'एक यात्रा यह भी' शीर्षक क्यों दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि यह केवल ग्वालियर की भौतिक यात्रा नहीं थी, बल्कि एक इंसान के हृदय और उसकी अच्छाई की आंतरिक यात्रा भी थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: शरीर की यात्रा = ग्वालियर; मन की यात्रा = मोहन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "ग्वालियर में मोहन ने लेखक को कहाँ-કૂહાં घुमाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मोहन ने लेखक को ग्वालियर के किले और अन्य दर्शनीय स्थलों की सैर कराई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ग्वालियर = प्रसिद्ध किला और मोहन का साथ।</p></div>"
+    }
+  ]
+}
