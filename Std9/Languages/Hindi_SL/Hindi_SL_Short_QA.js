@@ -1461,3 +1461,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"12": {
+  "chapterName": "પ્રકરણ 12",
+  "chapterTitle": "रानी (रेखाचित्र)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'रानी' रेखाचित्र की लेखिका का नाम बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'रानी' रेखाचित्र की लेखिका 'महादेवी वर्मा' हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાણી હંમેશા 'મહાદેવી' સમાન પૂજનીય હોય છે - એટલે રાણી પાઠના લેખિકા મહાદેવી વર્મા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "रानी का असली नाम क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी का असली नाम 'ताजमहल' था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'રાણી' મહલમાં રહે અને કયો મહલ દુનિયામાં ફેમસ છે? 'તાજમહલ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "रानी किस रंग की घोड़ी थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी चमकदार भूरे रंग की घोड़ी थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભૂરા (Brown) રંગના ઘોડા શક્તિશાળી હોય - રાણી પણ ભૂરા રંગની હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "लेखिका के पास कौन-कौन से अन्य पालतू पशु थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखिका के पास निक्की (नेवला) और रोजी (कुतिया) अन्य पालतू पशु थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): NR યાદ રાખો: N = Nikki, R = Rosy.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "रानी के रहने के लिए कहाँ प्रबंध किया गया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी के रहने के लिए बाहर के बरामदे को अस्तबल के रूप में परिवर्तित किया गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘોડાના ઘરને 'અસ્તબલ' (Stable) કહેવાય, જે વરંડામાં બનાવાયું હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "निक्की और रोजी रानी के साथ कहाँ बैठते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निक्की और रोजी रानी के पैरों के पास या पेट के नीचे बैठते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રેમ હોય ત્યાં અંતર ન હોય, એટલે તેઓ રાણીના પેટની નીચે સુરક્ષિત અનુભવતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "लेखिका को घुड़सवारी के समय किस बात पर आपत्ति थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखिका को निर्दोष पशु पर 'चाबुक' चलाने पर सख्त आपत्ति थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મહાદેવીજી દયાળુ હતા, એટલે તેમને 'ચાબુક' (Whip) થી નફરત હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "बच्चों ने रानी को क्या-क्या खिलाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बच्चे रानी को अपनी गोद भरकर चना, गुड़, बिस्कुट और फल खिलाते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘોડાને મનગમતું ભોજન: ગોળ અને ચણા (G-C).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "रानी की आँखों में कैसा भाव रहता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी की बड़ी और काली आँखों में करुणा और स्नेह का भाव रहता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રાણી છે, એટલે તેની આંખોમાં રુઆબ નહિ પણ 'કરુણા' (Mercy) હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "रानी के प्रति बच्चों के व्यवहार में क्या परिवर्तन आया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शुरू में बच्चे रानी से डरे थे, लेकिन धीरे-धीरे वे उसके मित्र बन गए और उसके साथ खेलने लगे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ડરથી દોસ્તી સુધીની સફર - આજ આ પાઠનો સાર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "लेखिका ने रानी के साथ कौन-सी शरारत की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखिका और उसके भाई-बहनों ने रानी की अयाल (गर्दन के बाल) में फूल खोंसे और उसे सजाया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અયાલ (Ayal) = ઘોડાની કેશવાળી. વાળમાં ફૂલ નાખવા એ બાળકોની પ્રિય રમત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "रानी को 'ताजमहल' कहना क्यों उचित था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उसकी सुंदरता और गौरवपूर्ण चाल के कारण उसे 'ताजमहल' कहना सार्थक था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સુંદરતા + ઠાઠ = તાજમહલ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "मुहावरा: 'आँखों में चमक आना' का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बहुत खुश होना या प्रसन्नता का अनुभव करना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આંખ ચમકે ત્યારે જ્યારે દિલ હરખાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "मुहावरा: 'जी छोटा करना' का वाक्य प्रयोग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: निराश होना। प्रयोग: रानी के बीमार होने पर बच्चों ने अपना जी छोटा कर लिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જી (હૃદય) નાનું થવું એટલે કે નિરાશા અનુભવવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "शब्दार्थ लिखिए: 'अस्तबल' और 'अयाल' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अस्तबल = घोड़ों के रहने का स्थान; अयाल = घोड़े की गर्दन के बाल।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અસ્તબલ = તબેલું, અયાલ = કેશવાળી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "रानी के स्वभाव की कोई दो विशेषताएँ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 1. रानी बहुत ही सहनशील और धैर्यवान थी। 2. वह बच्चों से बहुत स्नेह करती थी और उन्हें कभी नुकसान नहीं पहुँचाती थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સહનશીલતા અને સ્નેહ - રાણીના બે અનમોલ રત્ન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "रानी की मृत्यु पर बच्चों की क्या प्रतिक्रिया थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी की मृत्यु पर बच्चे अत्यंत दुखी हुए और उनकी आँखों में आँसू आ गए। उन्हें ऐसा लगा जैसे उनका कोई अपना बिछड़ गया हो।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સાચો પ્રેમ હોય ત્યાં વિદાય વખતે આંસુ જરૂર આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "लेखिका ने गधे को 'अपराधी' क्यों कहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बचपन की नादानी में लेखिका को लगता था कि गधा अपनी सुस्ती और बेवकूफी के कारण अपराधी है, जबकि घोड़ा स्वाभिमानी होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આ બાળકોની માસૂમ સરખામણી હતી (ગધેડો vs ઘોડો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "घोड़ी के आने पर घर में किसका विरोध हुआ था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> घोड़ी के आने पर घर के बुजुर्गों और कुछ नौकरों ने विरोध किया था क्योंकि उन्हें लगा कि इसकी देखरेख मुश्किल होगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નવું મહેમાન આવે ત્યારે ખર્ચ અને મહેનતનો ડર વિરોધ કરાવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "रानी पाठ के आधार पर महादेवी वर्मा के पशु-प्रेम पर प्रकाश डालिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> महादेवी वर्मा को बचपन से ही पशुओं से गहरा लगाव था। वे उन्हें केवल जानवर नहीं बल्कि परिवार का सदस्य मानती थीं। रानी के प्रति उनका लगाव और चाबुक के प्रति उनकी नफरत उनके संवेदनशील हृदय को दर्शाती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પશુ = પરિવાર; આ જ મહાદેવીજીનો જીવનમંત્ર હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "रानी को खिलाने के लिए बच्चे अपना कौन-सा हिस्सा देते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बच्चे अपने नाश्ते का हिस्सा और मिठाइयाँ रानी को खिला देते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ત્યાગ વગર પ્રેમ શક્ય નથી - બાળકોએ પોતાના નાસ્તાનો ત્યાગ કર્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "रानी की पीठ पर बैठने के बाद बच्चों को कैसा अनुभव होता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी की पीठ पर बैठने के बाद बच्चों को किसी राजसी ठाठ-बाट या ऊँचे सिंहासन पर बैठने जैसा अनुभव होता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘોડાની સવારી = રાજા જેવી ફીલિંગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "कहावत: 'दूध का दूध और पानी का पानी' का अर्थ स्पष्ट करें।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उचित और सच्चा न्याय करना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સાચું જૂઠું અલગ કરવું એટલે સાચો ન્યાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "रानी की काठी (Saddle) कैसी थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रानी की काठी बहुत ही सुंदर और मखमली थी, जो उसे एक राजसी रूप प्रदान करती थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): તાજમહલ (રાણી) માટે ગાદી પણ મખમલની જ હોય ને!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "रानी रेखाचित्र से हमें क्या प्रेरणा मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस पाठ से हमें मूक प्राणियों के प्रति दया, करुणा और संवेदनशीलता रखने की प्रेरणा मिलती है। हमें समझना चाहिए कि पशु भी प्रेम की भाषा समझते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રેમ + દયા = માનવતા.</p></div>"
+    }
+  ]
+}
