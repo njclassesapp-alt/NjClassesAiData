@@ -1062,3 +1062,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "निर्भय बनो (उपन्यास अंश)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'निर्भय बनो' पाठ के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'निर्भय बनो' पाठ के लेखक फणीश्वरनाथ 'रेणु' हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ફણી'ધર સાપ સામે પણ 'નિર્ભય' રહેવું. (ફણીશ્વરનાથ = નિર્ભય બનવો)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "यह पाठ किस उपन्यास का अंश है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह पाठ 'कितने चौराहे' उपन्यास का अंश है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નિર્ભય માણસ ગમે 'કેટલા ચૌરાહા' (કેટલાય રસ્તાઓ) પાર કરી શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "प्रियोदा का पूरा नाम क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रियोदा का पूरा नाम प्रियव्रत राय था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રિય + વ્રત = પ્રિયવ્રત (સૌનો પ્રિય પ્રિયોદા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "प्रियोदा के क्लब का नाम क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रियोदा के क्लब का नाम 'सेवा दल' था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રિયોદાનું મુખ્ય કામ 'સેવા' કરવાનું હતું, એટલે 'સેવા દલ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "मनमोहन को तैरना सिखाने की जिम्मेदारी किसे दी गई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मनमोहन को तैरना सिखाने की जिम्मेदारी सूर्य नारायण को दी गई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સૂર્ય' પશ્ચિમમાં ડૂબે છે, પણ સૂર્ય નારાયણ ડૂબતા બચાવે (તરતા શીખવે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "इब्राहिम ने किस अपशब्द का प्रयोग किया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इब्राहिम ने 'साला' शब्द का प्रयोग किया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઈબ્રાહિમે નિયમ તોડ્યો - ગાળ બોલી (સાલા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "क्लब का नियम क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्लब का नियम था कि कोई भी सदस्य किसी भी प्रकार का अपशब्द या गाली मुँह से नहीं निकालेगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નો એબ્યુઝિવ લેન્ગવેજ (No Bad Words Policy).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "मनमोहन को किस बात से डर लगता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मनमोहन को भूत-प्रेत से डर लगता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મન-મોહન (મન માં ભૂતનો મોહ/ડર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "मुहावरे का अर्थ: 'मुँह लटकाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुँह लटकाना - उदास होना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે ભૂલ પકડાય ત્યારે મોઢું લટકી જાય (ઉદાસ થઈ જવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "मुहावरे का अर्थ: 'हवा से बातें करना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हवा से बातें करना - बहुत तेज दौड़ना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હવા જેવી ગતિ - ખૂબ ઝડપી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "प्रियोदा की टोली शनिवार को कहाँ जाती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रियोदा की टोली शनिवार को परमान नदी के बालूचर पर जाती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શનિવાર = નદી કિનારો (પરમાન નદી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "सूर्य नारायण को लोग क्या कहकर बुलाते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूर्य नारायण को लोग 'सूरज पहलवान' कहकर बुलाते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂર્ય = શક્તિનો સ્ત્રોત = પહેલવાન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "लेखक ने प्रियोदा के चरित्र की कौन-सी विशेषताएँ बताई हैं? (2 गुण)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रियोदा (प्रियव्रत राय) सेवाभावी, अनुशासित और नेतृत्व के गुणों से भरपूर हैं। वे हर शनिवार टोली बनाकर गरीबों और बीमारों की सेवा करते हैं। वे अपने दल के सभी सदस्यों के साथ प्रेमपूर्ण व्यवहार करते हैं और उन्हें निर्भय बनने की प्रेरणा देते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રિયોદા = લીડર + સેવાભાવી + નિડર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "प्रियोदा ने मनमोहन का भय दूर करने के लिए क्या किया? (2 गुण)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मनमोहन को भूत-प्रेत से बहुत डर लगता था। उसका डर भगाने के लिए प्रियोदा उसे सुनसान रास्ते पर ले गए और उस उजाड़ घर के पास ले गए जहाँ पहले मुर्दों की चीर-फाड़ होती थी। उन्होंने मनमोहन को समझाया कि जो सेवा का काम करता है, उसका भूत कुछ नहीं बिगाड़ सकता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડર ત્યારે જ જાય જ્યારે ડરનો સામનો થાય (સ્મશાન યાત્રા દ્વારા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "इब्राहिम ने 'साला' शब्द का प्रयोग किसके लिए किया था और क्यों? (2 गुण)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इब्राहिम ने 'साला' शब्द का प्रयोग ड्यूटी पर तैनात डिप्टी साहब के लिए किया था। क्योंकि डिप्टी साहब ने उन्हें रास्ते से हटने को कहा था और इब्राहिम को उनका व्यवहार अच्छा नहीं लगा। हालांकि क्लब के नियम के अनुसार गाली देना मना था, इसलिए उसे माफी मांगनी पड़ी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઇબ્રાહિમનો ગુસ્સો + ડેપ્યુટી સાહેબ = નિયમ ભંગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "प्रियोदा की टोली के सदस्य बीमार की सेवा किस प्रकार करते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> टोली के सदस्य बीमार व्यक्ति के सिरहाने तब तक बैठे रहते थे जब तक वह पूरी तरह से ठीक न हो जाए। वे बारी-बारी से ड्यूटी लगाते थे ताकि बीमार की सेवा में कोई कमी न रहे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 24/7 સેવા રોટેશન ડ્યુટી (Shift System).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "मनमोहन का व्यक्तित्व कैसा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मनमोहन पढ़ने में तेज था, उसका गला बहुत मीठा था और वह बहुत अच्छा गाना गाता था। वह स्वभाव से थोड़ा डरपोक था लेकिन प्रियोदा के मार्गदर्शन में वह निर्भय बनने की राह पर चला।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સિંગર + સ્માર્ટ + ડરપોક (શરૂઆતમાં).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "कहावत का अर्थ: 'दस-पाँच होना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दस-पाँच होना - तितर-बितर होना या इकट्ठा होकर फिर बिखर जाना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10 માંથી 5 થઈ જવા (સંખ્યા ઓછી થઈ વિખેરાઈ જવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "मुहावरे का अर्थ: 'सिर ऊँचा होना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सिर ऊँचा होना - गर्व महसूस करना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગર્વથી છાતી ગજગજ ફૂલવી અને માથું ઊંચું થવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "दल का हर सदस्य शनिवार को क्या लाता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दल का हर सदस्य शनिवार को मुट्ठी भर अनाज (मुठिया) माँगकर लाता था ताकि गरीबों की मदद की जा सके।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુઠ્ઠીભર અનાજ = મુઠિયા વસૂલી (સેવા માટે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "प्रियोदा ने इब्राहिम को उसकी गलती पर किस तरह चेतावनी दी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रियोदा ने इब्राहिम को 'हाल्ट' (Halt) कहकर रुकने का आदेश दिया और उसे याद दिलाया कि उसने क्लब के अनुशासन का उल्लंघन किया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Halt = Full Stop to Bad words.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "मनमोहन ने प्रियोदा को कौन-सा गाना सुनाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मनमोहन ने 'राम रहीम ना जुदा करो भाई, दिल को सच्चा रखना जी' गाना सुनाया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામ-રહીમની એકતાનું ગીત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "सूर्यनारायण की शारीरिक बनावट कैसी थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूर्यनारायण का शरीर काफी गठीला और मजबूत था। वह नियमित रूप से व्यायाम (पहलवानी) करता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂર્ય જેવો મજબૂત બાંધો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "लेखक ने किस क्षेत्र के ग्रामीण जीवन का वर्णन किया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने बिहार के पूर्णिया जिले के ग्रामीण अंचल का सजीव वर्णन किया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રેણુજી = બિહારના આંચલિક લેખક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "निर्भयता के बारे में प्रियोदा का क्या विचार था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रियोदा का मानना था कि डर को भगाने का एकमात्र तरीका उसका सामना करना है। जब तक मन में पाप या गंदगी नहीं है, तब तक किसी भी बाहरी शक्ति या भूत से डरने की जरूरत नहीं है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શુદ્ધ મન + સેવાનું કામ = કાયમી નિર્ભયતા.</p></div>"
+    }
+  ]
+}
