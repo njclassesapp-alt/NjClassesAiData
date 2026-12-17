@@ -1195,3 +1195,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "भारत गौरव (काव्य)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘भारत गौरव’ कविता के कवि कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘भारत गौरव’ कविता के कवि मैथिलीशरण गुप्त हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ભારત' નું 'ગૌરવ' વધારવા 'મેથિલી' (સીતાજી) ના રામ એટલે કે મૈથિલીશરણ ગુપ્ત આવ્યા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "मैथिलीशरण गुप्त को किस उपाधि से सम्मानित किया गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मैथिलीशरण गुप्त को ‘राष्ट्रकवि’ की उपाधि से सम्मानित किया गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાષ્ટ્રકવિ = મૈથિલીશરણ (રાષ્ટ્રનું શરણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "‘भारत गौरव’ कविता गुप्तजी की किस प्रसिद्ध रचना से ली गई है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह कविता उनकी प्रसिद्ध रचना ‘भारत-भारती’ से ली गई है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ભારત ગૌરવ' એ 'ભારત ભારતી' નો અંશ છે (B-B).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "कवि ने 'भूलोक का रत्न' किसे कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि ने भारतवर्ष को 'भूलोक का रत्न' कहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પૃથ્વીનું ઘરેણું (રત્ન) = ભારત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "प्रकृति का पुण्य लीला-स्थल कहाँ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जहाँ हिमालय और गंगा का पावन संगम है, वही भारतवर्ष प्रकृति का पुण्य लीला-स्थल है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પુણ્ય લીલા = ગંગા + હિમાલય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "विश्व के देशों में सबसे पुराना देश कौन-सा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विश्व के देशों में भारतवर्ष सबसे पुराना (वृद्ध) देश है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વૃદ્ધ ભારત = સૌથી પ્રાચીન સંસ્કૃતિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "भारत को 'ऋषिभूमि' क्यों कहा गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारत को ऋषिभूमि इसलिए कहा गया है क्योंकि यहाँ महान ऋषियों ने जन्म लिया और ज्ञान का प्रकाश फैलाया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઋષિઓની ભૂમિ એટલે જ્ઞાનની ભૂમિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "आर्यों की क्या विशेषता थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आर्य विद्या और कला-कौशल के ज्ञाता थे और वे परोपकार के लिए ही जीते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આર્ય = વિદ્યા + પરોપકાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "कवि के अनुसार भारत किसका मुकुट है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि के अनुसार भारत संपूर्ण संसार का मुकुट (सिरमौर) है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુકુટ = ભારત (સંસારના માથા પર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "विधता ने मानव-सृष्टि का विस्तार कहाँ से किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विधाता ने मानव-सृष्टि का विस्तार इसी पवित्र भारत भूमि से किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૃષ્ટિનું કેન્દ્ર = ભારત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "आर्य अपनी संतान के लिए क्या छोड़ गए हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आर्य अपनी संतान के लिए उच्च आदर्श और गौरवशाली परंपराएँ छोड़ गए हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વારસો = ઉચ્ચ આદર્શ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "भारत को 'पुण्यभूमि' क्यों माना गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारत को पुण्यभूमि माना गया है क्योंकि यहाँ पवित्र गंगा बहती है और यह देवताओं की प्रिय भूमि है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પુણ્ય = પવિત્ર ગંગા કિનારો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "आर्यों का मुख्य उद्देश्य क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आर्यों का मुख्य उद्देश्य केवल स्वार्थ साधना नहीं, बल्कि संसार का कल्याण करना था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આર્યનો હેતુ = જગતનું કલ્યાણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "‘अधोगति’ शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘अधोगति’ का अर्थ है पतन या नीचे गिरना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અધો (નીચે) + ગતિ (જવું) = પતન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "संसार को सबसे पहले ज्ञान किसने दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संसार को सबसे पहले ज्ञान भारत के महान आर्यों ने दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિશ્વ ગુરુ = ભારત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "भारत की भौगोलिक विशेषताएँ क्या हैं? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारत के उत्तर में हिमालय पर्वत मुकुट के समान खड़ा है और दक्षिण में समुद्र इसके चरण धोता है। यहाँ पवित्र गंगा नदी बहती है। यह देश हरियाली से भरा और प्रकृति का क्रीड़ा-स्थल है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિમાલય (માથું) + ગંગા (શરીર) + સમુદ્ર (પગ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "आर्यों की महानता किन बातों में निहित है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आर्य महान थे क्योंकि वे स्वार्थ से ऊपर उठकर परोपकार के लिए जीते थे। वे ज्ञान, विज्ञान और कला के ज्ञाता थे। उन्होंने संसार को सभ्यता और संस्कृति का पाठ पढ़ाया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નિ:સ્વાર્થ સેવા + અખૂટ જ્ઞાન = આર્ય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "कविता के आधार पर भारत को 'विश्व का गुरु' क्यों कहा गया है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भारत दुनिया का सबसे प्राचीन देश है। जब दुनिया अंधकार में थी, तब आर्यों ने ही वेदों और शास्त्रों के माध्यम से ज्ञान फैलाया। यहाँ की सभ्यता सबसे पुरानी है, इसलिए इसे विश्व गुरु कहा गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રથમ શિક્ષક = ભારત (આર્ય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "कवि ने भारतवासियों की वर्तमान स्थिति के बारे में क्या कहा है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि के अनुसार, यद्यपि आज आर्यों की संतानें (भारतवासी) अधोगति (पतन) में हैं, फिर भी उनके महान पूर्वजों के गौरव के चिह्न आज भी मौजूद हैं, जो उनकी उच्चता को दर्शाते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાલત ખરાબ, પણ વારસો લાજવાબ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "मुहावरा: 'डंका बजाना' का अर्थ लिखकर वाक्य में प्रयोग करें।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: प्रभाव जमाना / कीर्ति फैलाना। <br>वाक्य: पूरी दुनिया में भारतीय ज्ञान का डंका बजता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડંકો = પ્રસિદ્ધિ (ફેમસ થવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "शब्द समूह के लिए एक शब्द: 'जो संसार में सबसे श्रेष्ठ हो'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सिरमौर (सर्वश्रेष्ठ)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માથાનો મોર (મુકુટ) = સિરમૌર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "पर्यायवाची शब्द लिखिए: 'मदिर' और 'भूलोक'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मदिर = आनंददायक / सुहावना; भूलोक = पृथ्वी / संसार।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભૂ (જમીન) + લોક = પૃથ્વી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "विरोधी (विलोम) शब्द लिखिए: 'उत्कर्ष' और 'पुण्य'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उत्कर्ष × अपकर्ष; पुण्य × पाप।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉ (ઉપર) vs અ (નીચે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "कवि भारत को किसका क्रीड़ा-स्थल मानते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि भारत को प्रकृति का क्रीड़ा-स्थल मानते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રકૃતિનું મેદાન = ભારત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "कवि ने भारत की वृद्धता (प्राचीनता) के बारे में क्या कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि कहते हैं कि भारत संसार का सबसे वृद्ध (पुराना) देश है, लेकिन इसकी ऊर्जा और ज्ञान चिर युवा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘરડો દેશ, પણ નવો સંદેશ.</p></div>"
+    }
+  ]
+}
