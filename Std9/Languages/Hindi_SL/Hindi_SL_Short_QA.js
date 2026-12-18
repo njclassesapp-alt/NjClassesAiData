@@ -1993,3 +1993,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"16": {
+  "chapterName": "પ્રકરણ 16",
+  "chapterTitle": "अपरिचित से (काव्य)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'अपरिचित से' कविता के कवि का नाम क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'अपरिचित से' कविता के कवि का नाम डॉ. रामदरश मिश्र है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રામ' ના 'દર્શન' થી કોઈ 'અપરિચિત' રહેતું નથી - એટલે કે રામદરશ મિશ્ર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "कवि ने 'अपरिचित' किसे कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि ने उस राहगीर को अपरिचित कहा है जिससे वह पहली बार मिला है और जिसके बारे में वह कुछ नहीं जानता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નવો માણસ = અપરિચિત (જેનું નામ કે કામ ખબર ન હોય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "कवि के अनुसार कौन-सी बात समान है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि के अनुसार कवि और अपरिचित व्यक्ति दोनों का गंतव्य (मंज़िल) और राह पर चलने की थकान समान है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાસ્તા + થકાવટ = સમાનતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "मुसाफिर के पैरों में क्या बिछा हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुसाफिर के पैरों में धूल और काँटों भरी लंबी राह बिछी हुई है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પેરોં મેં - ધૂલ ઔર કાંટે (મુશ્કેલીના પ્રતીક).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "कवि अपरिचित से क्या माँगता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि अपरिचित से थोड़ा-सा साथ और आत्मीयता माँगता है ताकि राह आसान हो जाए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિલકર ચલેંગે, તો ડર મટેગા - થોડું સાથ માગ્યું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "'सिर्फ जुबाँ ही तो अलग है' - इस पंक्ति का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इसका अर्थ है कि हमारी भाषाएँ अलग हो सकती हैं, लेकिन हमारी भावनाएँ और मनुष्यता एक ही है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાષા ભિન્ન પણ ભાવ એક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "कवि के अनुसार जीवन कैसा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि के अनुसार जीवन क्षणभंगुर है और सफर बहुत लंबा है, इसलिए प्रेम से रहना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જીવન = છોટા, સફર = બડા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "अपरिचित को अपना बनाने के लिए कवि क्या सुझाव देता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि सुझाव देता है कि मुस्कुराहट और मीठे बोल से किसी भी अपरिचित को अपना बनाया जा सकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મીઠી વાણી + સ્મિત = દુશ્મન પણ દોસ્ત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "कविता में 'डगर' शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कविता में 'डगर' शब्द का अर्थ रास्ता या मार्ग है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડગર-ડગર પર હમ ચલેંગે - એટલે કે રસ્તો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "कवि राह में किसका साथ चाहते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि राह में उस अपरिचित राही का साथ चाहते हैं जो उनके जैसा ही थका हुआ और अकेला है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકલા કરતા બે ભલા - સાથીની જરૂર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "कवि ने मुस्कुराहट को क्या माना है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि ने मुस्कुराहट को दिलों के बीच की दूरी कम करने वाला सेतु (पुल) माना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્મિત = હૃદય જોડતો પુલ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "इस कविता का मुख्य संदेश क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस कविता का मुख्य संदेश विश्वबंधुत्व, मानवता और आपसी प्रेम की भावना को बढ़ाना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પૂરી દુનિયા એક પરિવાર (વસુધૈવ કુટુંબકમ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "कवि के अनुसार हम सब एक ही 'माटी' के क्यों हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि हम सभी का जन्म इसी धरती पर हुआ है और अंत में इसी मिट्टी में मिल जाना है, इसलिए हम सब एक ही मिट्टी के बने हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માટીમાંથી જન્મ + માટીમાં અંત = એક સમાનતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "निम्नलिखित मुहावरे का अर्थ लिखकर वाक्य प्रयोग करें: 'दिल जीत लेना'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> <strong>अर्थ:</strong> प्रभाव जमाना या बहुत खुश कर देना। <br><strong>वाक्य:</strong> कवि ने अपनी मीठी बातों से अपरिचित का दिल जीत लिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દિલ જીતવું = ખુશ કરી દેવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "'अपरिचित से' कविता में कवि की दृष्टि कैसी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि की दृष्टि मानवतावादी और उदार है। वे संकीर्ण भेदभाव से ऊपर उठकर सबको गले लगाना चाहते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બ્રોડ માઈન્ડેડ - સંકુચિત વિચાર છોડી માનવતા જોવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "दो अंकों हेतु: कवि अपरिचित के प्रति अपनापन क्यों व्यक्त करते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि को लगता है कि जीवन के इस कठिन मार्ग पर वे अकेले नहीं हैं। सामने वाला व्यक्ति भी उन्हीं की तरह थका हुआ और संघर्षशील है। दोनों के लक्ष्य और व्यथा एक जैसी है, इसलिए कवि उसे अपना मानकर साथ चलने का आग्रह करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમાન દુઃખ + સમાન લક્ષ્ય = આપણું પણું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "दो अंकों हेतु: 'सिर्फ भाषा अलग होने से आदमी पराया नहीं हो जाता' - स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि का मानना है कि भाषा केवल विचारों के आदान-प्रदान का माध्यम है। मनुष्य के हृदय की धड़कन, प्रेम की भाषा और पीड़ा का अनुभव सार्वभौमिक होता है। बाहरी दिखावे या बोली के अंतर से इंसानियत नहीं बदलती।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મનની ભાષા એક જ છે, ભલે જીભની ભાષા અલગ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'सफर' और 'राही' शब्दों के दो-दो पर्यायवाची शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> <strong>सफर:</strong> यात्रा, मार्ग। <br><strong>राही:</strong> मुसाफिर, पथिक।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સફર = ટ્રાવેલ, રાહી = ટ્રાવેલર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "कवि के अनुसार राह की कठिनाइयाँ कम कैसे हो सकती हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यदि दो अजनबी मिलकर एक-दूसरे का हाथ थाम लें और सहानुभूति के साथ चलें, तो राह की बड़ी-से-बड़ी कठिनाइयाँ भी कम हो सकती हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકતામાં બળ - સાથે ચાલવાથી રસ્તો ટૂંકો લાગે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "रिक्त स्थान भरिए: 'तुम भी _____ हो, मैं भी _____ हूँ।'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुम भी <strong>अकेले</strong> हो, मैं भी <strong>अकेला</strong> हूँ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અકેલા + અકેલા = સાથે મળીને દુનિયા જીતવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "'परिचित' शब्द का विलोम शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपरिचित।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અ' લગાડવાથી વિરોધી બને (Prefix 'A').</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "कवि ने 'पंख' की तुलना किससे की है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि ने कल्पनाओं और उमंगों की तुलना पंखों से की है जो मनुष्य को आगे बढ़ने की शक्ति देते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પંખ = ઉડાન અને ઉત્સાહ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "कवि के अनुसार कौन-सा पुल दो व्यक्तियों को जोड़ता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रेम और सहानुभूति का पुल दो अपरिचित व्यक्तियों को आपस में जोड़ता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પુલ = પ્રેમનો સેતુ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "दो अंकों हेतु: इस कविता का शीर्षक 'अपरिचित से' क्यों रखा गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि पूरी कविता एक अजनबी राही को संबोधित है। कवि उसे यह एहसास दिलाना चाहते हैं कि मानवता के नाते कोई भी पराया नहीं है। वे एक अपरिचित से आत्मीय संबंध जोड़ना चाहते हैं, इसलिए यह शीर्षक सार्थक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અજાણ્યા સાથેની વાતચીત = અપરિચિત સે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "कवि ने 'राह की धूल' को क्या माना है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि ने राह की धूल को जीवन के संघर्षों और बाधाओं का प्रतीक माना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધૂળ અને કાંટા = જીવનની તકલીફો.</p></div>"
+    }
+  ]
+}
