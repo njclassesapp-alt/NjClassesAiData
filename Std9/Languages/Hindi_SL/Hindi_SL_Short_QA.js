@@ -1860,3 +1860,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"15": {
+  "chapterName": "પ્રકરણ 15",
+  "chapterTitle": "दाज्यू (कहानी)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'दाज्यू' कहानी के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> 'दाज्यू' कहानी के लेखक <strong>शेखर जोशी</strong> हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'जोश' में आकर 'शेखर' ने 'दाज्यू' लिखी। (शेखर जोशी = दाज्यू)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'दाज्यू' शब्द का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> 'दाज्यू' शब्द का कुमाऊँनी भाषा में अर्थ <strong>'बड़ा भाई'</strong> होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: दाज्यू = दादा = बड़ा भाई।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "मदन का गाँव किस जिले में था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन का गाँव <strong>अल्मोड़ा</strong> जिले में था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मदन और लेखक दोनों 'अल्मोड़ा' से जुड़े हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "जगदीश बाबू के चेहरे पर कैसी पुतली पुती हुई थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> जगदीश बाबू के चेहरे पर <strong>एकाकीपन (अकेलेपन)</strong> की पुतली पुती हुई थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जगदीश बाबू नए शहर में 'अकेले' (एकाकीपन) थे।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "मदन की उम्र लगभग कितनी थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन की उम्र लगभग <strong>नौ-दस वर्ष</strong> थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 9-10 साल का छोटा बच्चा = मदन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "जगदीश बाबू ने मदन को पहली बार कहाँ देखा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> जगदीश बाबू ने मदन को पहली बार शहर के एक <strong>कैफे</strong> में देखा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: कहानी की शुरुआत और अंत 'कैफे' में ही होता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "मदन को जगदीश बाबू में किसकी छवि दिखाई दी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन को जगदीश बाबू में अपने <strong>बड़े भाई (दाज्यू)</strong> की छवि दिखाई दी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मदन दूर देश में अपनापन ढूँढ रहा था।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "मदन के गाँव का नाम क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन के गाँव का नाम <strong>डोटियालगों</strong> था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मदन का गाँव = 'डोटियालगों' (अल्मोड़ा जिला)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "जगदीश बाबू को मदन द्वारा 'दाज्यू' कहना क्यों बुरा लगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> जगदीश बाबू को लगा कि एक साधारण कैफे का लड़का उन्हें सबके सामने 'दाज्यू' कहे, इससे उनकी <strong>प्रतिष्ठा (Status)</strong> को धक्का पहुँचता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मध्यमवर्गीय अहंकार + प्रतिष्ठा = नाराजगी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "अंत में मदन ने जगदीश बाबू को क्या कहकर संबोधित किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> अंत में मदन ने जगदीश बाबू को <strong>'साहब'</strong> कहकर संबोधित किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अपनापन खत्म, अब सिर्फ 'साहब' और नौकर का रिश्ता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "मदन के लिए 'दाज्यू' शब्द कैसा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन के लिए 'दाज्यू' शब्द एक <strong>सुरक्षा कवच और स्नेह</strong> का प्रतीक था, जिससे उसे गाँव की याद आती थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: दाज्यू = स्नेह + गाँव की याद।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "जगदीश बाबू मूलतः कहाँ के रहने वाले थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> जगदीश बाबू मूलतः <strong>पहाड़ी क्षेत्र (अल्मोड़ा के पास)</strong> के रहने वाले थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: दोनों का इलाका एक ही था, इसलिए मदन खुश था।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "मदन कैफे में क्या काम करता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन कैफे में <strong>बॉय (छोटू)</strong> का काम करता था, जो मेज साफ करता और चाय परोसता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: कैफे का छोटा कामगार = मदन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "शेखर जोशी को कौन-सा सम्मान प्राप्त हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> शेखर जोशी को <strong>पहल सम्मान</strong> प्राप्त हुआ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अच्छी कहानी लिखने की 'पहल' की।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "पहाड़ी बालकों को 'छोटू' कहना मदन को कैसा लगता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन को 'छोटू' शब्द <strong>अपमानजनक</strong> लगता था क्योंकि वह संबोधन उसके व्यक्तित्व को सीमित कर देता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: छोटू = गाली जैसा चुभना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "मदन के चेहरे पर कैसी मुस्कान थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन के चेहरे पर <strong>बाल-सुलभ और निश्चल</strong> मुस्कान थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: निश्चल मुस्कान = मदन की पहचान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "जगदीश बाबू को शहर का वातावरण कैसा लग रहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> जगदीश बाबू को शहर का वातावरण <strong>अजनबी और नीरस</strong> लग रहा था, जहाँ उन्हें अपना कहने वाला कोई नहीं था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: नया शहर = अजनबीपन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "मदन के घर में कौन-कौन थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन के घर में उसकी <strong>इजा (माँ), बाबा (पिता) और भाई</strong> थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: इजा-बाबा (कुमाऊँनी शब्द)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "जगदीश बाबू ने मदन को डाँटते हुए क्या कहा? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> जगदीश बाबू ने मदन को डाँटते हुए कहा कि - \"क्या दाज्यू-दाज्यू चिल्लाते रहते हो? क्या तुम्हें किसी की प्रतिष्ठा का ख्याल नहीं है? यह सब यहाँ नहीं चलेगा!\"</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: डाँट का कारण = सामाजिक प्रतिष्ठा (Status Symbol)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "मदन पर जगदीश बाबू की डाँट का क्या प्रभाव पड़ा? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन बहुत आहत हुआ। उसका विश्वास टूट गया और वह छिपकर रोने लगा। उसने जगदीश बाबू को 'दाज्यू' कहना छोड़ दिया और फिर से एक पेशेवर 'बॉय' बन गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अपनापन खत्म = भारी मन + पेशेवर व्यवहार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "जगदीश बाबू और मदन के बीच के संबंधों में शुरुआत में कैसी मधुरता थी? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> शुरुआत में दोनों के बीच एक ही क्षेत्र (अल्मोड़ा) के होने के कारण अपनत्व था। मदन उन्हें बड़े भाई (दाज्यू) की तरह मानता था और जगदीश बाबू को भी उसका भोलापन पसंद था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: क्षेत्रीय लगाव = अपनत्व की शुरुआत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "मदन ने 'दाज्यू' शब्द के स्थान पर 'साहब' क्यों चुना? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन के आत्मसम्मान को चोट लगी थी। जगदीश बाबू की झिड़की के बाद मदन समझ गया कि यहाँ रिश्ते नहीं, ओहदे काम करते हैं। इसलिए उसने दूरी बनाए रखने के लिए 'साहब' कहना शुरू किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: आत्मसम्मान = 'साहब' वाला संबोधन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "कैफे के वातावरण का वर्णन कीजिए। (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> कैफे शोर-शराबे वाला था, जहाँ रेडियो बज रहा होता था। वहाँ अलग-अलग शहरों के लोग आते थे, पर किसी में भी अपनत्व नहीं था। वह यांत्रिक और ठंडा वातावरण था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: शोर + रेडियो + अजनबीपन = कैफे।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "मदन के चरित्र की प्रमुख विशेषताएँ बताइए। (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> मदन एक संवेदनशील, मेहनती और स्वाभिमानी बालक था। वह पहाड़ के प्रेम और अपनत्व का भूखा था, पर साथ ही वह अपने आत्मसम्मान के प्रति जागरूक भी था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मदन = भोलापन + मेहनत + स्वाभिमान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "कहानी का संदेश क्या है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>उत्तर:</strong> यह कहानी बाल-मन की संवेदनाओं और समाज में बढ़ते वर्ग-भेद को दर्शाती है। यह संदेश देती है कि मनुष्य को प्रतिष्ठा के घमंड में किसी के निर्मल प्रेम का अपमान नहीं करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ऊंच-नीच का भेदभाव = मानवता की हार।</p></div>"
+    }
+  ]
+}
