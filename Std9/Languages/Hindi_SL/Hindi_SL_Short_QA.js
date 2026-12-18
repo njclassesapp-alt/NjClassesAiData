@@ -1727,3 +1727,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"14": {
+  "chapterName": "પ્રકરણ 14",
+  "chapterTitle": "युग और मैं (काव्य)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'युग और मैं' कविता के रचनाकार (कवि) कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'युग और मैं' कविता के रचनाकार प्रसिद्ध कवि नरेन्द्र शर्मा हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'युग' की बातें 'नर' (नरेन्द्र) ही करेंगे।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "कवि नरेन्द्र शर्मा का जन्म कब और कहाँ हुआ था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि नरेन्द्र शर्मा का जन्म सन् 1913 में उत्तर प्रदेश के बुलंदशहर जिले के जहाँगीरपुर गाँव में हुआ था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जहाँगीरपुर के नरेन्द्र - 1913।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "आज के युग में क्या जल रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आज के युग में सारा संसार (जग) जल रहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'जग जल रहा' - कविता की पहली पंक्ति याद रखें।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "कवि को अपनी व्यथा कैसी लगती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जब सारा संसार जल रहा हो, तब कवि को अपनी व्यथा (दुःख) बहुत छोटी और तुच्छ लगती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जग का दुःख > अपना दुःख।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "दुनिया के बड़े-बड़े राजमहलों और हवेलियों की क्या स्थिति है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दुनिया के बड़े-बड़े राजमहल और हवेलियाँ आज विध्वंस की आग में जलकर ढह रहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): महल-अटारी = धूल में मिल रही (विध्वंस)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "कवि ने 'कुटिया' शब्द का प्रयोग किसके लिए किया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि ने 'कुटिया' शब्द का प्रयोग अपने स्वयं के छोटे से अस्तित्व या घर के लिए किया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): महल (दुनिया) vs कुटिया (कवि)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "आज मनुष्य किस पर भरोसा कर रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आज मनुष्य ज्ञान और विज्ञान के विनाशकारी साधनों (अस्त्र-शस्त्र) पर भरोसा कर रहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ज्ञान = अज्ञान का साधन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "धरती पर किसकी नदियाँ बह रही हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धरती पर आज रक्त (खून) की नदियाँ बह रही हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): युद्ध = रक्त की नदी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "कवि के अनुसार कौन-सी बात अनुचित है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जब पूरी मानवता संकट में हो, तब केवल अपने व्यक्तिगत सुख-दुःख का रोना रोना अनुचित है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): परोपकार > स्वार्थ।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "'अणु' (परमाणु) का उपयोग आज किस लिए हो रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'अणु' का उपयोग आज मानव जाति के विनाश और संहार के लिए हो रहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): अणु = विनाश का अस्त्र।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "कवि ने 'मरुस्थल' किसे कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि ने इस अशांत और जलते हुए संसार को 'मरुस्थल' (रेगिस्तान) कहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जलती दुनिया = तपता मरुस्थल।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "आकाश से आज क्या बरस रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आकाश से आज आग (विनाश के गोले) बरस रही है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): नभ से अंगारे (युद्ध के बम)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "'युग और मैं' कविता का मुख्य संदेश क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस कविता का संदेश है कि मनुष्य को स्वार्थ छोड़कर विश्व कल्याण की भावना रखनी चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'मैं' से ऊपर 'युग' को रखना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "जब सारा संसार आग में जल रहा हो, तब कवि क्या नहीं कर सकता?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जब सारा संसार आग में जल रहा हो, तब कवि अपनी छोटी-सी झोपड़ी (कुटिया) के जलने का शोक नहीं मना सकता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): सर्वनाश में निजी नुकसान गौण है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "नरेन्द्र शर्मा की किन्हीं दो काव्य कृतियों के नाम लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 1. पलाश वन, 2. अग्नि शस्य (अथवा प्रवासी के गीत)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'पलाश' और 'प्रवासी' नरेन्द्र के संग।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "कवि के अनुसार आज की सभ्यता कैसी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आज की सभ्यता विनाश की ओर बढ़ रही है, जहाँ ज्ञान का उपयोग संहार के लिए हो रहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ज्ञान बना अज्ञान का प्रतीक।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "विनाशकारी वातावरण में क्या लुप्त हो गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विनाशकारी वातावरण में मनुष्यता, प्रेम और दया की भावना लुप्त हो गई है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): युद्ध = प्रेम का अंत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "कविता में 'अंगार' शब्द किसका प्रतीक है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'अंगार' शब्द युद्ध की विनाशलीला और बम-गोलों का प्रतीक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): अंगार = बर्बादी/आग।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "'शीतल' होने के लिए क्या आवश्यक है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संसार की शांति (शीतलता) के लिए हिंसा और युद्ध का समाप्त होना आवश्यक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): शांति = शीतलता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "कवि अपने 'सुख' को क्यों भूलना चाहता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि अपने सुख को इसलिए भूलना चाहता है क्योंकि जब दुनिया दुःखी हो, तो व्यक्तिगत सुख का कोई मूल्य नहीं रह जाता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जगत का कल्याण ही सच्चा सुख है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "'युग और मैं' कविता के संदर्भ में आज के वैज्ञानिक युग का वर्णन कीजिए। (2 Mark)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आज के वैज्ञानिक युग में मनुष्य ने अद्भुत प्रगति की है, लेकिन उसने 'अणु' जैसे संहारक अस्त्र भी बना लिए हैं। ज्ञान का उपयोग रचनात्मक कार्यों के बजाय विनाश के लिए हो रहा है। मानवता लहूलुहान है और सर्वत्र भय का वातावरण है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): विज्ञान + विनाश = आज का युग।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "कवि ने स्वयं की तुलना युग से किस प्रकार की है? (2 Mark)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि कहते हैं कि यदि संसार मरुस्थल की तरह तप रहा है, तो उनकी अपनी व्यथा भी कम नहीं है। लेकिन वे तुलना करते हुए कहते हैं कि जब सारा संसार (युग) जल रहा हो, तो उनका व्यक्तिगत दुःख गौण है। वे स्वयं को युग का एक छोटा-सा हिस्सा मानते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): मैं (अंश) vs युग (पूर्ण)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "'जब दुनिया ही न बच पाएगी, तो मैं कैसे बच पाऊँगा' - इस पंक्ति का भाव स्पष्ट कीजिए। (2 Mark)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इसका भाव यह है कि व्यक्ति समाज का अटूट अंग है। यदि पूरे समाज या दुनिया का विनाश हो जाएगा, तो व्यक्ति का अस्तित्व सुरक्षित नहीं रह सकता। सामूहिक विनाश में व्यक्तिगत सुरक्षा की कल्पना करना व्यर्थ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): समाज बचेगा तो 'मैं' बचूँगा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "कवि नरेन्द्र शर्मा की काव्य भाषा की विशेषता बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नरेन्द्र शर्मा की काव्य भाषा सरल, सुबोध और भावपूर्ण है। उन्होंने तत्सम शब्दों के साथ-साथ प्रतीकात्मक भाषा का सुंदर प्रयोग किया है, जो पाठक के हृदय को छू जाती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): सरल + सटीक + प्रभावी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "'युग और मैं' कविता में कवि की संवेदनशीलता कैसे प्रकट होती है? (2 Mark)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि अपनी निजी पीड़ा को संसार की महापीड़ा में विलीन कर देते हैं। वे केवल अपने लिए नहीं रोते, बल्कि जलते हुए संसार और मरती हुई मानवता को देखकर दुखी होते हैं। यही उनकी उच्चकोटि की संवेदनशीलता को दर्शाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): स्व-पीड़ा से पर-पीड़ा तक का सफर।</p></div>"
+    }
+  ]
+}
