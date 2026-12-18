@@ -1594,3 +1594,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"13": {
+  "chapterName": "પ્રકરણ 13",
+  "chapterTitle": "नीति के दोहे (काव्य)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "कवि रहीम का पूरा नाम क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि रहीम का पूरा नाम 'अब्दुर्रहीम खानखाना' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અબ્દુર' + 'રહીમ' + 'ખાન' + 'ખાના' = પૂરેપૂરું નામ તૈયાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'नीति के दोहे' काव्य में किन दो कवियों के दोहे संकलित हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस काव्य में कवि 'रहीम' और कवि 'वृन्द' के दोहे संकलિત हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ર-વ ની જોડી (રહીમ અને વૃંદ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "प्रेम का धागा टूटने पर क्या होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रेम का धागा एक बार टूटने पर यदि उसे जोड़ा जाए, तो उसमें गाँठ पड़ जाती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તૂટેલો દોરો = મનમાં ગાંઠ (મનમોટાવ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "तरुवर और सरोवर अपनी संपत्ति का उपयोग किसके लिए करते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तरुवर (वृक्ष) और सरोवर (तालाब) अपनी संपत्ति का उपयोग दूसरों की भलाई (परमार्थ) के लिए करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રકૃતિ = પરોપકાર. વૃક્ષ ફળ નથી ખાતા, તળાવ પાણી નથી પીતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "बड़े लोगों को देखकर हमें किसका त्याग नहीं करना चाहिए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बड़े लोगों (अमीरों) को देखकर हमें छोटे लोगों (गरीबों) का त्याग नहीं करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તલવાર આવે તો સોય ન ફેંકાય! (લઘુ ન દીજિયે ડારિ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "जहाँ सुई काम आती है, वहाँ क्या काम नहीं आता?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जहाँ सुई काम आती है, वहाँ तलवार काम नहीं आती।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કદ નહીં, કામનું મહત્વ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "बिना कार्य सिद्धि के मनुष्य को क्या नहीं करना चाहिए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिना कार्य सिद्धि (काम पूरा होने) के मनुष्य को अपनी योजना का ढिंढोरा नहीं पीटना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કામ બોલે છે, વાતો નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "रहीम के अनुसार 'रहिमन नीच मनन' के साथ कैसा व्यवहार करना चाहिए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नीच या दुष्ट स्वभाव के मनुष्य से न तो मित्रता (प्रीति) रखनी चाहिए और न ही शत्रुता (बैर) रखनी चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૂતરો કરડે તો પણ નુકસાન અને ચાટે તો પણ નુકસાન (દૂરી ભલી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "निरंतर अभ्यास करने से क्या लाभ होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निरंतर अभ्यास करने से मूर्ख व्यक्ति (जड़मति) भी बुद्धिमान और चतुर बन जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રેક્ટિસ મેક્સ મેન પરફેક્ટ (જડમતિ હોત સુજાન).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "पत्थर पर निशान कैसे पड़ जाते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कुएँ की जगत पर रस्सी के बार-बार आने-जाने (घिसने) से पत्थर पर भी निशान पड़ जाते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોમળ દોરડું કઠણ પથ્થરને કાપે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "विद्वान लोग संपत्ति का संचय क्यों करते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विद्वान और सज्जन लोग दूसरों की भलाई (परमार्थ) और संकट में दूसरों की सहायता के लिए संपत्ति का संचय करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંપત્તિ = સેવા માટે (સુજાન કી સંપત્તિ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "कुत्ते के उदाहरण से रहीम क्या समझाना चाहते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रहीम समझाते हैं कि जिस प्रकार कुत्ते का काटना और चाटना दोनों ही बुरा है, उसी प्रकार दुष्ट व्यक्ति से दोस्ती और दुश्मनी दोनों ही हानिकारक होती हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુત્તા કાટે યા ચાટે, ખતરા તો હૈ હી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "कवि वृन्द के अनुसार किसी से कब तक झगड़ा नहीं करना चाहिए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जब तक हमारा काम सिद्ध न हो जाए और हम अपने लक्ष्य तक न पहुँच जाएँ, तब तक किसी से व्यर्थ का झगड़ा नहीं करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કામ કઢાવવા માટે શાંતિ જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "'जड़मति' शब्द का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'जड़मति' शब्द का अर्थ है - मूर्ख या मन्दबुद्धि व्यक्ति।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જડ (સ્થિર) + મતિ (બુદ્ધિ) = જેની બુદ્ધિ કામ ન કરે તે (મૂર્ખ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "'रसरी' और 'सिल' शब्दों के अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'रसरी' का अर्थ है - रस्सी (Rope) और 'सिल' का अर्थ है - पत्थर (Stone)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રસરી = રસ્સી, સિલ = શિલા (પથ્થર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "रहीम प्रेम के धागे को चटकाकर क्यों नहीं तोड़ने की सलाह देते हैं? (2 Mark)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रहीम कहते हैं कि प्रेम का रिश्ता बहुत नाजुक होता है। यदि इसे एक बार झटका देकर तोड़ दिया जाए, तो यह फिर कभी नहीं जुड़ता। यदि इसे जोड़ने की कोशिश की भी जाए, तो इसमें गाँठ पड़ जाती है, जिसका अर्थ है कि मन में पहले जैसी मिठास नहीं रहती और कड़वाहट (संदेह) बनी रहती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તૂટેલો વિશ્વાસ + સમજાવટ = કાયમી અવિશ્વાસની ગાંઠ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "वृक्ष और तालाब के उदाहरण से रहीम क्या संदेश देते हैं? (2 Mark)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रहीम कहते हैं कि जिस प्रकार वृक्ष अपने फल स्वयं नहीं खाता और तालाब अपना पानी स्वयं नहीं पीता, उसी प्रकार सज्जन लोग भी अपनी धन-संपत्ति का संचय स्वयं के भोग के लिए नहीं, बल्कि दूसरों के उपकार के लिए करते हैं। हमें भी परोपकारी बनना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરોપકાર જ સાચો માનવ ધર્મ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'जहाँ काम आवै सुई, कहा करै तरवारि' - इस पंक्ति का भाव स्पष्ट कीजिए। (2 Mark)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस पंक्ति का भाव यह है कि संसार में हर छोटी और बड़ी वस्तु का अपना महत्व होता है। जो काम एक छोटी सी सुई (कपड़ा सीना) कर सकती है, वह बड़ी तलवार नहीं कर सकती। इसलिए अमीरों या बड़े लोगों को पाकर हमें गरीबों या छोटों का अनादर नहीं करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સોયનું કામ સીવવાનું, તલવારનું કાપવાનું - દરેકની પોતાની જગ્યા છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "मूर्ख व्यक्ति कैसे बुद्धिमान बन सकता है? उदाहरण सहित समझाइए। (2 Mark)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कवि वृन्द के अनुसार, अभ्यास (Practice) में बहुत शक्ति होती है। जिस प्रकार कुएँ से पानी खींचते समय कोमल रस्सी के बार-बार घिसने से कठोर पत्थर पर भी निशान पड़ जाते हैं, उसी प्रकार निरंतर अभ्यास करने से एक मूर्ख व्यक्ति (जड़मति) भी बुद्धिमान बन सकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મૂર્ખ + અભ્યાસ = વિદ્વાન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "नीच व्यक्ति से मित्रता और शत्रुता दोनों क्यों बुरी है? (2 Mark)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नीच या दुष्ट व्यक्ति का स्वभाव कुत्ते की तरह होता है। यदि कुत्ता प्यार से चाटे तो वह हमें अपवित्र कर देता है और यदि वह गुस्से में काटे तो हमें ज़ख्मी कर देता है और ज़हर फैलाता है। इसी प्रकार नीच व्यक्ति की मित्रता और शत्रुता दोनों ही नुकसानदेह हैं, अतः उनसे दूर रहना ही श्रेष्ठ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખરાબ સંગત = બંને રીતે નુકસાન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "दोहों में 'सुजान' शब्द किसके लिए प्रयुक्त हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'सुजान' शब्द का प्रयोग चतुर, विद्वान और सज्जन व्यक्तियों के लिए किया गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સુ (સારા) + જાન (જાણકાર) = સજ્જન માણસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "वृन्द के दोहे के अनुसार, सफलता पाने के लिए क्या आवश्यक है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सफलता पाने के लिए निरंतर अभ्यास (परिश्रम) और कार्य पूरा होने तक धैर्य रखना आवश्यक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સફળતા = અભ્યાસ + ધીરજ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "'रहिमन देखि बड़ेन को' - दोहे में किस मानवीय मूल्य की शिक्षा दी गई है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस दोहे में 'समानता' और 'प्रत्येक वस्तु/व्यक्ति के महत्व' को समझने की शिक्षा दी गई है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈ નાનું નથી, કોઈ મોટું નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "'पर उपकार' का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'पर' यानी 'दूसरा' और 'उपकार' यानी 'भलाई'। अतः दूसरों की भलाई करना ही 'पर उपकार' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પર-ઉપકાર = પશે ઉપકાર (બીજા પર ઉપકાર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "कार्य सिद्ध होने से पहले उसे प्रकट करने से क्या हानि होती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कार्य सिद्ध होने से पहले उसे प्रकट करने से लोग उसमें बाधा डाल सकते हैं या हँसी उड़ा सकते हैं, जिससे कार्य बिगड़ सकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુપ્તતા = સફળતાની ચાવી.</p></div>"
+    }
+  ]
+}
