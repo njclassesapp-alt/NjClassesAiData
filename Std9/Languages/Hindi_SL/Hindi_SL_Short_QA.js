@@ -2525,3 +2525,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"20": {
+  "chapterName": "પ્રકરણ 20",
+  "chapterTitle": "क्रांतिकारी शेखर का बचपन (उपन्यास अंश)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'क्रांतिकारी शेखर का बचपन' पाठ के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'क्रांतिकारी शेखर का बचपन' पाठ के लेखक 'अज्ञेय' (सच्चिदानंद हीरानंद वात्स्यायन) हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'शेखर' के बारे में सब 'अज्ञेय' (अज्ञात) था - अज्ञेय।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "सच्चिदानंद हीरानंद वात्स्यायन का उपनाम क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उनका उपनाम 'अज्ञेय' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: लंबा नाम = छोटा उपनाम 'अज्ञेय'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "यह पाठ साहित्य की किस विधा के अंतर्गत आता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह पाठ 'उपन्यास अंश' (शेखर : एक जीवनी) विधा के अंतर्गत आता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: उपन्यास के 'अंश' में बचपन का 'वंश' है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "शेखर के मन में किसके प्रति घृणा हो गई थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर के मन में अंग्रेजी भाषा और अंग्रेजी वस्तुओं के प्रति घृणा हो गई थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अंग्रेजी = घृणा (Ant-English mentality).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "शेखर ने घर के सदस्यों से क्या मांग की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर ने घर के सदस्यों से विदेशी कपड़े न पहनने और स्वदेशी अपनाने की मांग की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: स्वदेशी मांग = क्रांतिकारी स्वभाव।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "शेखर ने विदेशी कपड़ों का क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर ने घर के सारे विदेशी कपड़ों को इकट्ठा करके आग लगा दी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: होली जलाई विदेशी कपड़ों की!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "स्टेशन पर बालक ने शेखर से अंग्रेजी में क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्टेशन पर बालक ने शेखर से अंग्रेजी में पूछा- \"Do you speak English?\"</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: English Question = Silent Answer.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "शेखर चुप क्यों रहा जब उस लड़के ने उससे सवाल पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि शेखर को अंग्रेजी भाषा से नफरत थी और वह अंग्रेजी बोलना नहीं चाहता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: चुप्पी = विरोध का तरीका।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "शेखर के पिता ने उसे क्या कहा जब उसने उत्तर नहीं दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर के पिता ने उसे झिड़कते हुए कहा - \"उत्तर क्यों नहीं देते? क्या तुम गूंगे हो?\"</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पिता की डांट = गूंगा सवाल।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "शेखर को बचपन में कैसा अनुभव होता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर को अनुभव होता था कि उसके चारों ओर एक विदेशी वातावरण है जिसे उसे तोड़ना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: वातावरण की बेड़ियाँ तोड़ना चाहता था शेखर।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "शेखर ने कौन-सा नाटक लिखना शुरू किया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर ने स्वाधीनता आंदोलन से प्रेरित होकर एक नाटक लिखना शुरू किया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: कलम से क्रांति = नाटक लेखन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "शेखर पर गांधीजी के किस आंदोलन का प्रभाव पड़ा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर पर गांधीजी के 'असहयोग आंदोलन' (Non-Cooperation Movement) का गहरा प्रभाव पड़ा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: गांधी + असहयोग = शेखर का विद्रोह।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "मुहावरा: 'मुंह छिपाना' का अर्थ लिखकर वाक्य प्रयोग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: लज्जित होना। <br> वाक्य: चोरी पकड़े जाने पर नौकर 'मुंह छिपाने' लगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: शर्म = मुंह ढकना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "मुहावरा: 'दिल दहलाना' का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: बहुत डरा देना या आतंकित करना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: दहला = डर (Shocked).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "मुहावरा: 'लोहा मानना' का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: श्रेष्ठता स्वीकार करना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: शक्ति को स्वीकार करना = लोहा मानना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "शेखर ने अपने घर की खिड़की से बाहर क्या देखा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर ने देखा कि विदेशी कपड़ों की होली जलाई जा रही है और लोग नारे लगा रहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: खिड़की = बाहरी दुनिया की क्रांति।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "शेखर के घर में हिंदी का क्या स्थान था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर के घर में हिंदी की उपेक्षा थी और अंग्रेजी को अधिक महत्व दिया जाता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अंग्रेजी राज = हिंदी की उपेक्षा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "शेखर ने अपने छोटे भाई से क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर ने अपने छोटे भाई से अंग्रेजी बोलने से मना किया और स्वदेशी का पाठ पढ़ाया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: भाई को भी स्वदेशी बनाया।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "शायद यह शेखर का पहला क्रांतिकारी कदम था। वह कदम क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> घर के विदेशी कपड़ों को चोरी-छिपे इकट्ठा करके आंगन में जला देना ही उसका पहला क्रांतिकारी कदम था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: आग = क्रांति का संकेत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "शेखर के पिता की क्या विशेषता थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वे अनुशासनप्रिय थे और अंग्रेजी भाषा एवं संस्कृति के प्रशंसक थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पिता = अनुशासन + अंग्रेजी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "शेखर ने विदेशी कपड़े जलाने के लिए क्या तर्क दिया? (2 अंक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर का मानना था कि विदेशी कपड़े विदेशी गुलामी के प्रतीक हैं। गांधीजी के आह्वान पर जब पूरा देश स्वदेशी अपना रहा था, तो उसने भी अपने आत्मसम्मान के लिए उन कपडों को जलाना उचित समझा। उसके लिए यह देशप्रेम की अभिव्यक्ति थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: विदेशी कपड़े = गुलामी; जलाना = मुक्ति।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "स्टेशन वाली घटना से शेखर के व्यक्तित्व के बारे में क्या पता चलता है? (2 अंक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्टेशन वाली घटना से पता चलता है कि शेखर स्वाभिमानी और दृढनिश्चयी था। वह पिता के डर से अंग्रेजी बोल सकता था, लेकिन उसने अपनी मातृभाषा के प्रति प्रेम और अंग्रेजी के प्रति विरोध जताने के लिए चुप रहना पसंद किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: चुप्पी = मौन विद्रोह (Silent Protest).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "शेखर को अपने ही घर में अजनबीपन क्यों महसूस होता था? (2 अंक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर के घर में अंग्रेजी भाषा, अंग्रेजी रहन-सहन और अंग्रेजी विचारों का बोलबाला था। शेखर के विचार इन सब के विपरीत 'स्वदेशी' थे। उसे लगता था कि उसके घर के लोग अपनी संस्कृति को भूल रहे हैं, इसलिए वह खुद को वहां अजनबी पाता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: विचार अलग = अजनबीपन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "शेखर ने गांधीजी के प्रति अपनी श्रद्धा किस प्रकार व्यक्त की? (2 अंक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर ने गांधीजी के असहयोग आंदोलन का समर्थन किया। उसने विदेशी वस्तुओं का त्याग किया, हिंदी बोलने पर जोर दिया और घर के विदेशी कपड़ों की होली जलाकर गांधीजी के प्रति अपनी अनन्य श्रद्धा प्रकट की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: गांधीजी = त्याग + स्वदेशी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "लेखक ने शेखर के बचपन को 'क्रांतिकारी' क्यों कहा है? (2 अंक)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शेखर का बचपन सामान्य बालकों जैसा नहीं था। उसने छोटी उम्र में ही स्थापित परंपराओं और अंग्रेजी शासन का विरोध करना शुरू कर दिया था। उसके कार्यों में निडरता और देश के प्रति कुछ कर गुजरने का जुनून था, इसलिए उसे 'क्रांतिकारी' कहा गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: विरोध + निडरता = क्रांतिकारी।</p></div>"
+    }
+  ]
+}
