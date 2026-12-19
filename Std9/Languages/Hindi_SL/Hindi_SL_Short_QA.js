@@ -2259,3 +2259,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"18": {
+  "chapterName": "પ્રકરણ 18",
+  "chapterTitle": "दुख (कहानी)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'दुख' कहानी के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'दुख' कहानी के लेखक <strong>यशपाल</strong> हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: यशपाल = यशस्वी लेखक जिन्होंने 'दुख' का सच बताया।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'दुख' किस प्रकार की साहित्यिक विधा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'दुख' एक <strong>कहानी</strong> (सामाजिक कहानी) है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: दुख = समाज की सच्ची 'कहानी' (Story).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "बुढ़िया बाज़ार में क्या बेचने बैठी थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बुढ़िया बाज़ार में डलिया में <strong>खरबूजे</strong> रखकर बेचने बैठी थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: खरबूजे = भूख मिटाने और दुख छिपाने का साधन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "बुढ़िया का पुत्र भगवाना कैसे मर गया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भगवाना खेत में खरबूजे तोड़ते समय <strong>साँप के डसने</strong> (सर्पदंश) के कारण मर गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: काला नाग = मौत का पैगाम।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "भगवाना की उम्र कितनी थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भगवाना की उम्र <strong>तेईस (23) वर्ष</strong> थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 23 साल की जवानी = माँ की लाठी टूटी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "मुहावरा: 'सिर मारना' का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'सिर मारना' का अर्थ है - <strong>बहुत कोशिश करना या माथापच्ची करना।</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मेहनत का 'सिर' = सफलता का द्वार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "लेखक को बुढ़िया के पास बैठने में क्या बाधा आ रही थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक की <strong>अच्छी पोशाक (कपड़े)</strong> ही उसे बुढ़િયા के पास बैठने में बाधा बन रही थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: बड़ी पोशाक = इंसानियत की रुकावट।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "बुढ़िया के घर में कौन-कौन भूखे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बुढ़િયા के <strong>पोते-पोती</strong> और उसकी <strong>बीमार बहू</strong> घर में भूखे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: भूख = बुढ़िया की मजबूरी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "पड़ोसियों की बुढ़िया के प्रति क्या प्रतिक्रिया थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पड़ोसी उस पर ताने कस रहे थे और कह रहे थे कि उसे सूतक के नियम भी नहीं पता, वह तो <strong>बेहया</strong> है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पत्थर दिल पड़ोसी = कड़वी जुबान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "साँप के काटने पर बुढ़िया ने किसे बुलाया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बुढ़िया ने झाड़-फूँक करने वाले <strong>ओझा</strong> को बुलाया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अंधविश्वास = ओझा का आगमन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "लेखक ने अमीर महिला का उदाहरण क्यों दिया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने यह दिखाने के लिए उदाहरण दिया कि <strong>अमीर को दुख मनाने की सहूलियत होती है</strong>, जबकि गरीब को पेट की खातिर काम करना पड़ता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अमीरी का दुख = ढाई महीने का आराम, गरीबी का दुख = एक दिन का भी नहीं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "अमीर महिला के बेटे की मृत्यु के बाद वह कितने समय तक शोक में रही?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वह <strong>ढाई महीने</strong> तक पलंग से नहीं उठी थी और दो-दो डॉक्टर हमेशा पास रहते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ढाई महीना = दुख का 'लग्जरी' वर्जन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "मुहावरा: 'दिल पसीजना' का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'दिल पसीजना' का अर्थ है - <strong>दया आ जाना या द्रवित होना।</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पिघला दिल = कोमल भावना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "लेखक ने बुढ़िया के दुख की तुलना किससे की है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने बुढ़िया के दुख की तुलना अपने पड़ोस की उस <strong>अमीर महिला</strong> के दुख से की है, जिसका बेटा मर गया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: तुलना = दुख एक सा, पर सहूलियतें अलग।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "'दुख का अधिकार' से लेखक का क्या तात्पर्य है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक का तात्पर्य है कि <strong>समाज में दुख प्रकट करने का अधिकार भी अमीरी-गरीबी पर निर्भर करता है।</strong> गरीबों को तो शोक मनाने का समय भी नहीं मिलता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अधिकार = जिसके पास पैसा, उसके पास दुख का समय।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "भगवाना अपनी जीविका के लिए क्या करता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भगवाना शहर के पास डेढ़ बीघा ज़मीन पर <strong>सब्जियाँ और खरबूजे</strong> उगाकर उन्हें बाज़ार में बेचता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: खेती-बाड़ी = घर का सहारा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "बुढ़िया के घर की आर्थिक स्थिति कैसी थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बुढ़िया की आर्थिक स्थिति बहुत <strong>दयनीय (खराब)</strong> थी। भगवाना की मौत के बाद घर में दान-दक्षिणा देने के कारण जो कुछ था वह भी खत्म हो गया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: गरीबी + मौत = दोहरी मार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "लेखक ने बाज़ार के लोगों की किस बात की निंदा की है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने लोगों की <strong>संवेदनहीनता</strong> की निंदा की है, जो बुढ़િયા की मजबूरी को समझे बिना उस पर व्यंग्य कर रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पत्थर दिल दुनिया = बिना सोचे ताने मारना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "भगवाना के मरने के अगले ही दिन बुढ़िया बाज़ार क्यों आई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> घर में पोते-पोती भूख से बिलख रहे थे और बहू को तेज़ बुखार था। <strong>पेट की भूख शांत करने के लिए</strong> वह खरबूजे बेचने आई थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मजबूरी का नाम = बुढ़िया की दुकान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "बुढ़िया फफक-फफक कर क्यों रो रही थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपने <strong>जवान बेटे की मृत्यु</strong> के गम और अपनी <strong>विवशता (मजबूरी)</strong> के कारण वह बाज़ार में घुटनों पर सिर रखकर रो रही थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जवान बेटे का जाना = माँ का टूट जाना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "शब्दार्थ: 'बदनसीब' शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'बदनसीब' का अर्थ है - <strong>अभागा या जिसका भाग्य खराब हो।</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: बद (बुरा) + नसीब (भाग्य) = अभागा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "इस कहानी से क्या संदेश मिलता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह कहानी संदेश देती है कि <strong>दुख की अनुभूति सभी को समान रूप से होती है</strong>, और हमें गरीबों के प्रति सहानुभूति रखनी चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मानवता = दूसरों का दुख समझना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "मुहावरा: 'आँखें भर आना' का अर्थ और प्रयोग।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: <strong>आँसू आ जाना।</strong> प्रयोग: बुढ़िया की हालत देखकर लेखक की आँखें भर आईं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: नम आँखें = झलकता दर्द।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "'पोशाक' के बारे में लेखक के क्या विचार हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक के अनुसार पोशाक समाज में मनुष्य का <strong>दर्जा और अधिकार</strong> निश्चित करती है, लेकिन कभी-कभी यह नीचे झुकने में बाधक भी बनती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पोशाક = रुतबा + दीवार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "बुढ़िया को खरबूजे बेचने देख लोग क्या कह रहे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लोग कह रहे थे कि <strong>'कैसा जमाना आ गया है, कल बेटा मरा और आज यह बाज़ार में बैठी है'</strong>। वे उसे पत्थर दिल कह रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: कलयुग के ताने = मजबूरी की अनदेखी।</p></div>"
+    }
+  ]
+}
