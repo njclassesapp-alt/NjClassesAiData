@@ -2126,3 +2126,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"17": {
+  "chapterName": "પ્રકરણ 17",
+  "chapterTitle": "जैसलमेर की सैर (यात्रा-डायरी)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'जैसलमेर की सैर' पाठ की साहित्यिक विधा क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'जैसलमेर की सैर' पाठ की साहित्यिक विधा 'यात्रा-डायरी' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: यात्रा का वर्णन जब तारीख के साथ हो, तो उसे 'डायरी' कहते हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "जैसलमेर को किस अन्य नाम से जाना जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर को 'स्वर्णनगरी' (Golden City) के नाम से जाना जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पीला पत्थर + सूरज की रोशनी = स्वर्णनगरी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "जैसलमेर के किले को क्या कहा जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर के किले को 'सोनार किला' (त्रिकुट गढ़) कहा जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सोने जैसा चमकने वाला किला = सोनार किला।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "जैसलमेर के मुख्य दर्शनीय स्थल कौन-कौन से हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर के मुख्य दर्शनीय स्थल सोनार किला, पटवों की हवेली, नथमल की हवेली, गड़ीसर झील और सम के रेतीले टीले हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'किला-हवेली-झील-टीले' - यह चार शब्द याद रखें।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "जैसलमेर शहर किस राज्य में स्थित है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर शहर भारत के राजस्थान राज्य में स्थित है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मरुभूमि = राजस्थान = जैसलमेर।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "पटवों की हवेली क्यों प्रसिद्ध है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पटवों की हवेली अपनी बारीक नक्काशी, पत्थर की जालीदार खिड़कियों और अद्भुत वास्तुकला के लिए प्रसिद्ध है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पटवों की हवेली = पत्थर पर बेहतरीन कलाकारी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "गड़ीसर क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गड़ीसर जैसलमेर की एक ऐतिहासिक झील है, जिसके चारों ओर कलात्मक घाट और मंदिर बने हुए हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: गड़ीसर = जैसलमेर का जल स्रोत (झील)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "'सम' (Sam) स्थान किसके लिए जाना जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'सम' रेतीले टीलों (Sand Dunes) और सूर्यास्त के सुंदर दृश्य के लिए जाना जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सम = मरुस्थल का असली मज़ा (टीले और ऊँट)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "रेगिस्तान का जहाज किसे कहा जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ऊँट को रेगिस्तान का जहाज कहा जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: रेत पर दौड़ता ऊँट = रेगिस्तान का जहाज।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "जैसलमेर की इमारतों में किस रंग के पत्थरों का प्रयोग हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर की इमारतों में पीले रंग के पत्थरों का प्रयोग हुआ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पीला पत्थर = गोल्डन लुक।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "जैसलमेर में कौन-सा महोत्सव मनाया जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर में प्रतिवर्ष 'मरु महोत्सव' (Desert Festival) मनाया जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मरुभूमि का उत्सव = मरु महोत्सव।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "नथमल की हवेली का निर्माण किसने करवाया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नथमल की हवेली का निर्माण हाथी और लालू नामक दो भाइयों ने किया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: नथमल के कारीगर = हाथी + लालू।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "सोनार किले की क्या विशेषता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सोनार किले की विशेषता यह है कि इसमें चूने या सीमेंट का प्रयोग नहीं किया गया है, पत्थरों को खांचों में फंसाकर बनाया गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: नो सीमेंट, सिर्फ पत्थर की जुगलबंदी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "जैसलमेर की यात्रा के लिए सबसे उपयुक्त समय कौन-सा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर की यात्रा के लिए अक्टूबर से मार्च (सर्दियों का समय) सबसे उपयुक्त है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: रेगिस्तान की गर्मी से बचना है, तो सर्दी में जाना है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "जैसलमेर के किले में कौन-सा जैन मंदिर प्रसिद्ध है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर के किले में स्थित पार्श्वनाथ और ऋषभदेव के प्राचीन जैन मंदिर बहुत प्रसिद्ध हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: किला + भक्ति = प्राचीन जैन मंदिर।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "जैसलमेर को 'स्वर्णनगरी' क्यों कहा जाता है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर की अधिकांश इमारतें और किला पीले पत्थरों से बने हैं। जब सुबह और शाम की सूर्य की किरणें इन पत्थरों पर पड़ती हैं, तो पूरा शहर सोने की तरह चमकने लगता है। इसी अद्भुत सुंदरता के कारण इसे 'स्वर्णनगरी' कहा जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पीला पत्थर + धूप = चमकता सोना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "पटवों की हवेली की नक्काशी के बारे में लिखिए। (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पटवों की हवेली जैसलमेर की सबसे भव्य हवेली है। इसकी खिड़कियों और झरोखों पर पत्थर की इतनी महीन और जालीदार नक्काशी की गई है कि वह पत्थर की न होकर लकड़ी या कागज़ की कलाकारी जैसी प्रतीत होती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जालीदार नक्काशी = पटवों की हवेली की पहचान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "गड़ीसर झील का ऐतिहासिक महत्त्व क्या है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गड़ीसर झील का निर्माण राजा गड़सी सिंह ने करवाया था। पुराने समय में यह जैसलमेर के लोगों के लिए जल का मुख्य स्रोत था। इसके प्रवेश द्वार पर बना 'टीलों की पोल' और आसपास के घाट इसकी सुंदरता बढ़ाते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: राजा गड़सी + टीलों की पोल = गड़ीसर झील।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "सम के रेतीले टीलों पर पर्यटकों को क्या अनुभव होता है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सम के टीलों पर पर्यटक ऊँट की सवारी का आनंद लेते हैं। वहाँ मखमली रेत पर बैठकर सूर्यास्त (Sunset) देखना एक जादुई अनुभव होता है। शाम के समय लोक संगीत और नृत्य का आनंद भी लिया जा सकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सम = ऊँट सवारी + सुनहरी रेत + सूर्यास्त।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "जैसलमेर का किला अन्य किलों से किस प्रकार भिन्न है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर का किला त्रिकुट पहाड़ी पर बना है और यह दुनिया के उन गिने-चुने किलों में से एक है जहाँ आज भी शहर की एक बड़ी आबादी निवास करती है। इसकी बनावट में पत्थरों को जोड़ने के लिए चूने का नहीं बल्कि इंटरलॉकिंग विधि का प्रयोग हुआ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'लिविंग फोर्ट' + इंटरलॉकिंग पत्थर = सोनार किला।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "जैसलमेर के स्थानीय लोगों का पहनावा कैसा है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यहाँ के पुरुष रंग-बिरंगी पगड़ी (साफ़ा), धोती और कुर्ता पहनते हैं, जबकि महिलाएँ चटक रंगों के घाघरा-चोली और ओढ़नी पहनती हैं। उनका पहनावा राजस्थानी संस्कृति की जीवंतता को दर्शाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: रंगीन साफ़ा + घाघरा चोली = राजस्थानी लुक।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "मरुस्थल में 'मृगतृष्णा' से क्या तात्पर्य है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मरुस्थल में चिलचिलाती धूप के कारण दूर रेत पर पानी होने का भ्रम होता है, जिसे वैज्ञानिक भाषा में 'मिराज' और हिंदी में 'मृगतृष्णा' कहते हैं। प्यासा हिरण पानी समझकर उसकी ओर दौड़ता है पर वहाँ पानी नहीं होता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मृगतृष्णा = रेत पर पानी का भ्रम (Illusion)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "जैसलमेर की यात्रा से हमें क्या सीख मिलती है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर की यात्रा से हमें भारत की समृद्ध वास्तुकला, गौरवशाली इतिहास और कठिन परिस्थितियों में भी जीने की कला सीखने को मिलती है। यह हमें जल संरक्षण और अपनी विरासत को बचाने का संदेश देती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: यात्रा = ज्ञान + मनोरंजन + संस्कृति की समझ।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "जैसलमेर के किलों और हवेलियों में जालीदार खिड़कियों का क्या महत्त्व है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जालीदार खिड़कियाँ दो उद्देश्यों की पूर्ति करती थीं: पहला, रेगिस्तान की गर्म हवाओं को छानकर ठंडा करना (Ventilation) और दूसरा, घर की महिलाओं को बिना बाहर दिखे बाहर के दृश्य देखने की सुविधा देना (Purdah System)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जालीदार खिड़की = प्राकृतिक एयर कंडीशनर।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "जैसलमेर को 'थार मरुस्थल का प्रवेश द्वार' क्यों कहते हैं? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जैसलमेर महान थार रेगिस्तान के बीचों-बीच स्थित है। यहाँ से दूर-दूर तक रेत के समुद्र जैसा नज़ारा शुरू हो जाता है, इसलिए इसे रेगिस्तान का केंद्र या प्रवेश द्वार माना जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जैसलमेर = थार का दिल।</p></div>"
+    }
+  ]
+}
