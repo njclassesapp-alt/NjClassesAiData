@@ -2392,3 +2392,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"19": {
+  "chapterName": "પ્રકરણ 19",
+  "chapterTitle": "तोता और मैना (निबंध)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘तोता और मैना’ निबंध के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘तोता और मैना’ निबंध के लेखक आचार्य हजारीप्रसाद द्विवेदी हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ‘हज़ारों’ (हजारीप्रसाद) पक्षी होते हैं, इसलिए तोता-मैना के लेखक हजारीप्रसाद हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "‘तोता और मैना’ पाठ का साहित्य प्रकार क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> इस पाठ का साहित्य प्रकार ‘निबंध’ (ललित निबंध) है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): पक्षियों पर लिखी गई बातों का ‘बंधन’ यानी ‘निबंध’।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "लेखक ने शांतिनिकेतन छोड़कर कहाँ रहने का निश्चय किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने शांतिनिकेतन छोड़कर तीन मील दूर एक पुराने तिमंजिले मकान में रहने का निश्चय किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): शांति के लिए ‘तीन मील’ दूर ‘तिमंजिले’ (3-3 का तालमेल) पर गए।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "लेखक के अनुसार, मैना कैसा पक्षी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक के अनुसार, मैना एक करुण भाव वाला और अनुकम्पा दिखाने वाला पक्षी है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): मैना = ममता (करुणा)। वह केवल मनोरंजन का साधन नहीं है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "गुरुदेव रवींद्रनाथ ठाकुर ने किस पशु के प्रति मानवीय संवेदना प्रकट की थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गुरुदेव ने अपने पालतू कुत्ते के प्रति गहरी मानवीय संवेदना प्रकट की थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): वफादार कुत्ता और विश्वकवि गुरुदेव का गहरा रिश्ता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "मैना के दम्पति कहाँ घोंसला बनाना चाहते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मैना के दम्पति लेखक के मकान के छेद में (तख्ती के पीछे) घोंसला बनाना चाहते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): मकान का ‘छेद’ बना मैना का ‘घर’।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "कौआ किस प्रकार का पक्षी माना जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कौआ एक चतुर और सर्वभक्षी पक्षी माना जाता है, जिसे समाज में कभी सम्मान तो कभी अपमान मिलता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कौआ = ओवरस्मार्ट (चालाक) पक्षी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "लेखक ने लँगड़ी मैना को कहाँ देखा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने लँगड़ी मैना को शांतिनिकेतन के बरामदे में फुदकते हुए देखा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): लँगड़ी मैना + बरामदा = लेखक की करुणा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "पक्षी प्रेमियों के लिए यह पाठ क्या संदेश देता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह पाठ संदेश देता है कि मूक प्राणियों में भी मनुष्य जैसी ही भावनाएँ और संवेदनाएँ होती हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जीव मात्र के प्रति प्रेम = ईश्वर प्रेम।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "कौओं को लेखक ने ‘प्रलाप’ करने वाला क्यों कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि कौआ हमेशा शोर मचाता रहता है और दूसरों के काम में दखल देता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कांव-कांव = बेकार का प्रलाप।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "शांतिनिकेतन के जीव-जन्तुओं के साथ किसका गहरा जुड़ाव था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शांतिनिकेतन के जीव-जन्तुओं के साथ रवींद्रनाथ ठाकुर (गुरुदेव) का गहरा जुड़ाव था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): गुरुदेव + प्रकृति = अटूट रिश्ता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "मैना का जोड़ा घोंसला बनाने के लिए क्या-क्या चीजें लाता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मैना का जोड़ा घोंसला बनाने के लिए घास के तिनके, कपड़े के चिथड़े आदि लाता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): तिनका-तिनका जोड़कर घर बनाना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "गुरुदेव ने कुत्ते के बारे में क्या कहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गुरुदेव ने कहा था कि कुत्ता अपनी मूक भाषा में अपनी वफादारी और प्रेम प्रकट करता है, जिसे मनुष्य अक्सर नहीं समझ पाता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कुत्ता मूक है, पर उसका प्रेम मुखर है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "लेखक ने अपनी पत्नी के साथ मैना के व्यवहार का वर्णन कैसे किया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक की पत्नी जब मैना को दाना डालती थीं, तो मैना बड़े चाव से खाती थी और निर्भय होकर घूमती थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): दाना = दोस्ती।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "‘मुँह में तिनका लिए मैना’ का चित्र लेखक को कैसा लगता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक को वह चित्र अत्यंत सुंदर और सृजनशीलता का प्रतीक लगता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): तिनका = निर्माण की शक्ति।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "लँगड़ी मैना की चाल कैसी थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लँगड़ी मैना की चाल में एक प्रकार का गर्व और करुणा का मिश्रण था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): लँगड़ापन उसकी कमजोरी नहीं, उसकी पहचान थी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "लेखक ने कवियों द्वारा मैना के वर्णन पर क्या टिप्पणी की है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक कहते हैं कि पुराने कवियों ने मैना को केवल विलासी और चपल माना है, उसकी करुणा को नहीं पहचाना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कवि की नज़र चपलता पर, लेखक की नज़र करुणा पर।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "पाठ में प्रयुक्त मुहावरा ‘आँखें बिछाना’ का अर्थ और वाक्य प्रयोग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> बहुत प्रेम से स्वागत करना। <br><strong>वाक्य:</strong> गुरुदेव के दर्शन के लिए लोग आँखें बिछाए बैठे रहते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): आँखें बिछाना = पलक पाँवड़े बिछाना (Grand Welcome).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "‘करुण’ शब्द का विलोम शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘करुण’ का विलोम शब्द ‘निष्ठुर’ या ‘कठोर’ होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): करुणा = कोमलता, निष्ठुर = निर्दयता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "हजारीप्रसाद द्विवेदी जी की भाषा शैली कैसी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उनकी भाषा सरल, स्वाभाविक, तत्सम प्रधान और पांडित्यपूर्ण होने के साथ-साथ रोचक है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): सरल भाषा + गंभीर विचार = द्विवेदी शैली।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "लेखक ने मैना को ‘युग-युग से अभिशप्त’ क्यों कहा है? (2 Marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक ने मैना को युग-युग से अभिशप्त इसलिए कहा है क्योंकि वह हमेशा एकाकी और उदास दिखाई देती है। समाज में उसे वह स्थान नहीं मिला जो कोयल या अन्य पक्षियों को मिला है, फिर भी वह अपनी करुणा बनाए रखती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): अभिशप्त = जिसे समाज ने अकेला छोड़ दिया हो।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "शांतिनिकेतन के वातावरण का वर्णन कीजिए। (2 Marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शांतिनिकेतन का वातावरण शांत, प्राकृतिक और पक्षियों के कलरव से भरा हुआ था। यहाँ मनुष्य और पशु-पक्षी एक-दूसरे के करीब थे। गुरुदेव की उपस्थिति ने इसे एक तपोवन जैसा पवित्र बना दिया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): शांति + निकेतन = शांति का घर (Nature's Home).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "मैना के माध्यम से लेखक क्या संदेश देना चाहते हैं? (2 Marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लेखक यह संदेश देना चाहते हैं कि हर छोटे-से-छोटे जीव में ईश्वर का अंश होता है। हमें पक्षियों को केवल मनोरंजन की वस्तु नहीं समझना चाहिए, बल्कि उनकी भावनाओं का भी सम्मान करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): मूक प्राणी = संवेदना का केंद्र।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "कौवे और मैना के स्वभाव में क्या अंतर बताया गया है? (2 Marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कौवा चतुर, चालाक और शोर मचाने वाला पक्षी है, जबकि मैना शांत, करुण और आत्म-सम्मान के साथ रहने वाली पक्षी है। कौवा सर्वभक्षी है, जबकि मैना अपनी मर्यादा में रहती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कौवा = शोर, मैना = संतोष।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "गुरुदेव रवींद्रनाथ ठाकुर का पशु-प्रेम कैसा था? (2 Marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गुरुदेव का पशु-प्रेम अत्यंत गहरा था। वे पशुओं की मूक भाषा को भी समझ लेते थे। उनके स्पर्श मात्र से उनके पालतू कुत्ते को अपार तृप्ति मिलती थी। वे मानते थे कि पशुओं की निष्कपट भक्ति मनुष्य से भी श्रेष्ठ हो सकती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): प्रेम की कोई भाषा नहीं होती, केवल स्पर्श ही काफी है।</p></div>"
+    }
+  ]
+}
