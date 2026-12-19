@@ -2658,3 +2658,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"21": {
+  "chapterName": "પ્રકરણ 21",
+  "chapterTitle": "क्रांतिकारी का पत्र (पत्र)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'क्रांतिकारी का पत्र' पाठांश के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'क्रांतिकारी का पत्र' पाठांश के लेखक अमर शहीद 'रामप्रसाद बिस्मिल' हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: क्रांतिकारी = रामप्रसाद बिस्मिल (देशभक्ति का 'प्रसाद' बिस्मिल ने दिया)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'क्रांतिकारी का पत्र' किस विधा की रचना है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यह रचना 'पत्र' विधा की है, जो रामप्रसाद बिस्मिल ने जेल से अपनी माता को लिखा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पत्र = संदेश (जेल से माँ के नाम)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "रामप्रसाद बिस्मिल ने यह पत्र कहाँ से लिखा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रामप्रसाद बिસ્मिल ने यह पत्र 'गोरखपुर जेल' से लिखा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: क्रांतिकारी जेल में 'गोरख' धंधा नहीं, बल्कि देश सेवा करते थे (गोरखपुर)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "बिस्मिल के जीवन की आधारशिला क्या थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल के जीवन की आधारशिला उनकी 'माताजी' के ऊँचे विचार और उनकी शिक्षाएँ थीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: माँ = आधार (Base) / नींव।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "बिस्मिल को शिक्षा प्राप्त करने में किसने सर्वाधिक सहायता की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल को शिक्षा प्राप्त करने और उनके वैचारिक विकास में उनकी 'माताजी' ने सर्वाधिक सहायता की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: प्रथम गुरु = माता।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "रामप्रसाद बिस्मिल की माता का विवाह किस आयु में हुआ था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उनकी माताजी का विवाह मात्र '11 वर्ष' की अल्पायु में हुआ था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: बिस्मिल की माँ का विवाह = ११ (दो एक साथ)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "बिस्मिल की माताजी को घर के कामकाज किसने सिखाए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल की 'दादीजी' और उनकी 'बहनों' ने उनकी माताजी को घर के कामकाज सिखाए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सास-ननद ने बहू को सिखाया।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "माताजी ने अक्षर-ज्ञान कैसे प्राप्त किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> माताजी ने गृहकार्य से समय निकालकर परिश्रम के साथ 'अक्षर-ज्ञान' प्राप्त किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: काम + समय = ज्ञान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "बिस्मिल ने अपनी माँ की तुलना किससे की है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल ने अपनी माँ की तुलना महापुरुषों की माताओं (जैसे मेजिनी की माता) से की है जो सन्तान को उच्च संस्कार देती हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: बिस्मिल की माँ = मेजिनी की माँ (आदर्श माता)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "बिस्मिल के धार्मिक जीवन में किसका प्रभाव सबसे अधिक था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल के धार्मिक और नैतिक जीवन के निर्माण में उनकी 'माताजी' का प्रभाव सबसे अधिक था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: धर्म और नीति = माँ की रीत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "बिस्मिल की अंतिम इच्छा क्या थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल की अंतिम इच्छा थी कि वे अपनी माता के चरणों की सेवा करके अपना जीवन सफल बना सकें, जो फाँसी के कारण पूरी न हो सकी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: अंतिम इच्छा = मातृ-चरण सेवा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "बिस्मिल ने अपनी मृत्यु के समय माँ से क्या प्रार्थना की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उन्होंने प्रार्थना की कि उनकी माँ उन्हें ऐसा आशीर्वाद दें कि वे मृत्यु के समय विचलित न हों और वीरतापूर्वक अपने प्राण त्याग सकें।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: मृत्यु पर विजय = माँ का आशीर्वाद।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "बिस्मिल अपनी माँ को 'देश की देवी' क्यों मानते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि उनकी माँ ने ही उनमें देशप्रेम और बलिदान की भावना जागृत की और उन्हें भारत माता की सेवा के लिए प्रेरित किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: माता = देशप्रेम की जननी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "फाँसी पर चढ़ते समय बिस्मिल के मन में क्या भाव थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> फाँसी पर चढ़ते समय बिस्मिल के मन में देश के प्रति समर्पण और माँ के प्रति अगाध श्रद्धा के भाव थे। वे तनिक भी डरे हुए नहीं थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: निर्भयता = सच्चा क्रांतिकारी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "बिस्मिल ने जन्म-जन्मान्तर में किस बात की कामना की है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल ने कामना की है कि उन्हें हर जन्म में ऐसी ही महान और पवित्र आत्मा वाली माता प्राप्त हो।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जन्म-जन्मान्तर = वही माँ।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "मुहावरा अर्थ और वाक्य: 'प्राणों की बाजी लगाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> <strong>अर्थ:</strong> बहुत बड़ा जोखिम उठाना या मृत्यु की परवाह न करना। <br><strong>वाक्य:</strong> क्रांतिकारियों ने देश की आजादी के लिए अपने प्राणों की बाजी लगा दी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: बाजी लगाना = जोखिम उठाना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "मुहावरा अर्थ और वाक्य: 'पैर जमना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> <strong>अर्थ:</strong> स्थिर होना या अपनी स्थिति मजबूत करना। <br><strong>वाक्य:</strong> व्यापार में धीरे-धीरे बिस्मिल के पिता के पैर जमने लगे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पैर जमना = Set हो जाना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "बिस्मिल की माँ ने अपनी शिक्षा के लिए क्या किया? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल की माँ ने विवाह के बाद अक्षर-ज्ञान प्राप्त करने का निश्चय किया। उन्होंने घर के कार्यों से समय निकालकर अपनी सहेलियों की सहायता से पढ़ाई की और परिश्रम के बल पर कुछ ही समय में वे 'सुखसागर' जैसी पुस्तकें पढ़ने योग्य हो गईं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: संकल्प + परिश्रम = शिक्षा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "बिस्मिल अपनी माँ का कर्ज क्यों नहीं उतार सकते थे? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल के अनुसार उनकी माता ने उन्हें केवल जन्म ही नहीं दिया, बल्कि उनके आत्मिक, धार्मिक और सामाजिक जीवन का निर्माण भी किया। माँ के उपकार इतने महान हैं कि कई जन्मों तक परिश्रम करने के बाद भी उनसे उऋण होना असंभव है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: माँ का उपकार = अनमोल और अनंत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "गुरु गोविंद सिंह की पत्नी का उदाहरण बिस्मिल ने क्यों दिया? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उन्होंने यह उदाहरण अपनी माँ को ढांढस बंधाने के लिए दिया। जिस प्रकार गुरु गोविंद सिंह की पत्नी ने अपने पुत्रों के बलिदान पर हर्ष व्यक्त किया था, बिસ્मिल चाहते थे कि उनकी माँ भी उनके देश-हित में प्राण त्यागने पर गर्व महसूस करें न कि शोक।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: बलिदान = गौरव (शोक नहीं)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "बिस्मिल के लेखन कार्य में माँ का क्या योगदान था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जब बिस्मिल अपनी आत्मकथा या अन्य क्रांतिकारी लेख लिखते थे, तब उनकी माताजी उन्हें प्रोत्साहित करती थीं और उनके विचारों को स्पष्ट करने में मदद करती थीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: लेखन में प्रेरणा = माता का संबल।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "बिस्मिल ने परमात्मा से क्या प्रार्थना की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल ने परमात्मा से प्रार्थना की कि उनकी माँ को धैर्य और शक्ति प्रदान करें ताकि वे अपने पुत्र के बलिदान को सहन कर सकें।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: प्रार्थना = माँ की शक्ति के लिए।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "शब्द समूह के लिए एक शब्द: 'जो देश के लिए अपने प्राणों का त्याग करे'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्रांतिकारी या शहीद।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: देश का प्रेम = क्रांतिकारी का नेम।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "विरोधी (विलोम) शब्द लिखिए: 'कृतज्ञ' और 'कोमल'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कृतज्ञ × कृतघ्न, <br>कोमल × कठोर।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: कृतज्ञ (उपकार मानने वाला) - कृतघ्न (न मानने वाला)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "बिस्मिल ने माँ को पत्र लिखकर क्या संदेश दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बिस्मिल ने इस पत्र के माध्यम से संदेश दिया कि राष्ट्र की सेवा ही सर्वोपरि धर्म है और इस मार्ग पर चलते हुए यदि प्राण भी देने पड़ें, तो उसे माँ का आशीर्वाद मानकर हँसते-हँसते स्वीकार करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: राष्ट्र सेवा = परमो धर्म:।</p></div>"
+    }
+  ]
+}
