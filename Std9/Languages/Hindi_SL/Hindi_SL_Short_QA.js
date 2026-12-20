@@ -2791,3 +2791,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"22": {
+  "chapterName": "પ્રકરણ 22",
+  "chapterTitle": "वीर बालक (एकांकी)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "‘वीर बालक’ एकांकी के लेखक कौन हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘वीर बालक’ एकांकी के लेखक श्री विठ्ठलभाई पटेल हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'वीर' हमेशा 'विट्ठल' (ईश्वर) के भक्त होते हैं - विट्ठलभाई पटेल।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "‘वीर बालक’ साहित्य का कौन-सा प्रकार है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ‘वीर बालक’ साहित्य का 'एकांकी' (One-act play) प्रकार है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): नाटक छोटा हो तो उसे 'एकांकी' कहते हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "बालक किसके बच्चे के साथ खेल रहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक सिंह (शेर) के बच्चे के साथ खेल रहा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): वीर बालक + वन = सिंह का बच्चा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "राजा दुष्यंत बालक को कहाँ से देख रहे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> राजा दुष्यंत पेड़ के पीछे छिपकर (ओट से) बालक को देख रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): राजा = छिपकर देखना (पेड़ की ओट)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "तपस्विनियों ने बालक का नाम क्या बताया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तपस्विनियों ने बालक का नाम 'सर्वदमन' बताया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जो सबका दमन करे = 'सर्वदमन'।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ऋषियों ने बालक का नाम 'सर्वदमन' क्यों रखा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक वन के पशुओं के बच्चों के साथ निडर होकर खेलता था और उन्हें वश में रखता था, इसलिए उसका नाम सर्वदमन रखा गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): निडर खेल + वश में करना = सर्वदमन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "बालक के हाथ में किसके लक्षण दिखाई देते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक की हथेली में चक्रवर्ती सम्राट होने के लक्षण दिखाई देते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): हथेली की चमक = चक्रवर्ती राजा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "बालक सर्वदमन किस वंश का था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक सर्वदमन 'पुरुवंश' का था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): राजा दुष्यंत = पुरुवंश।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "बालक को बहलाने के लिए तपस्विनी क्या लेकर आई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक को बहलाने के लिए तपस्विनी मिट्टी का मोर (खिलौना) लेकर आई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): शेर छोड़ो + मोर लो = मिट्टी का मोर।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "बालक की माँ का नाम क्या था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक की माँ का नाम 'शकुंतला' था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): शकुंतला + दुष्यंत = भरत (सर्वदमन)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "दुष्यंत ने बालक की हथेली देखकर क्या सोचा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दुष्यंत ने सोचा कि इस बालक के हाथ में चक्रवर्तियों के लक्षण हैं और इसकी उँगलियों पर जाल जैसा सुंदर दृश्य है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): सुंदर जाल + चक्रवर्ती लक्षण = महान भविष्य।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "मुहावरा: 'दाँत खट्टे करना' का अर्थ और वाक्य प्रयोग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> बुरी तरह हराना।<br><strong>वाक्य:</strong> भारतीय सैनिकों ने दुश्मनों के दाँत खट्टे कर दिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): खट्टा स्वाद = हार का स्वाद।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "मुहावरा: 'गदगद होना' का अर्थ और वाक्य प्रयोग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> भाव-विभोर होना या बहुत प्रसन्न होना।<br><strong>वाक्य:</strong> बालक की वीरता देखकर राजा दुष्यंत का मन गदगद हो गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): गदगद = सुपर हैप्पी।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "बालक ने सिंह के बच्चे से क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक ने सिंह के बच्चे से कहा, \"ओ रे सिंह! अपना मुख खोल, मैं तेरे दाँत गिनूँगा।\"</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): वीरता की पराकाष्ठा = शेर के दाँत गिनना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "दुष्यंत को क्यों लगा कि यह बालक उन्हीं का पुत्र है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक की शक्ल दुष्यंत से मिलती थी, वह पुरुवंशी था और उसकी माँ का नाम शकुंतला था। इन बातों से दुष्यंत को विश्वास हो गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): चेहरा + माँ का नाम + वंश = पिता की पहचान।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "तपस्विनी ने बालक को 'ऋषिपुत्र' कहने पर क्या स्पष्टीकरण दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तपस्विनी ने कहा कि यह बालक ऋषिपुत्र नहीं है, बल्कि एक क्षत्रिय कुमार है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): वेश ऋषि जैसा, पर तेज क्षत्रिय जैसा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "बालक सर्वदमन की भुजाओं को देखकर दुष्यंत ने क्या महसूस किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक की बलिष्ठ भुजाओं को छूकर दुष्यंत के शरीर में बिजली-सी दौड़ गई और उन्हें अपार सुख की अनुभूति हुई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): स्पर्श = सुख की अनुभूति।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "शकुंतला को किसने त्याग दिया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> राजा दुष्यंत ने शकुंतला को अपनी पत्नी के रूप में पहचानने से इनकार कर दिया था (त्याग दिया था)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): पश्चाताप = दुष्यंत का त्याग।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "कहावत: 'होनहार बिरवान के होत चीकने पात' का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> प्रतिभावान व्यक्ति के लक्षण बचपन से ही दिखाई देने लगते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): छोटा पौधा = भविष्य का महान वृक्ष।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "रक्षा-बंधन (रक्षासूत्र) का गिरना क्या संकेत देता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यदि बालक की भुजा से रक्षा-बंधन गिर जाए और उसे माता-पिता के अलावा कोई अन्य उठाए, तो वह साँप बनकर उसे डस लेता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): रक्षासूत्र + पराया आदमी = साँप।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "दुष्यंत के उठाने पर रक्षा-बंधन साँप क्यों नहीं बना?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि दुष्यंत बालक के वास्तविक पिता थे, इसलिए रक्षा-बंधन ने उन्हें कोई नुकसान नहीं पहुँचाया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): पिता का स्पर्श = सुरक्षा।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "एकांकी के अंत में दुष्यंत की क्या स्थिति है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दुष्यंत अपनी भूल सुधारकर और पुत्र को पाकर अत्यंत प्रसन्न और आनंदित हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): अंत भला तो सब भला।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "शब्द समूह के लिए एक शब्द: 'जो सबका दमन करे'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सर्वदमन।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): सर्व + दमन = सर्वदमन।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "बालक सर्वदमन आगे चलकर किस नाम से प्रसिद्ध हुए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालक सर्वदमन आगे चलकर सम्राट 'भरत' के नाम से प्रसिद्ध हुए, जिनके नाम पर हमारे देश का नाम 'भारत' पड़ा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): सर्वदमन = भरत = भारत।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "तपस्विनी ने बालक को मिट्टी का खिलौना दिखाते हुए क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तपस्विनी ने कहा, \"सर्वदमन, शकुंत-लावण्य देख।\" यहाँ शकुंत का अर्थ पक्षी (मोर) था, पर बालक ने अपनी माँ का नाम समझा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): शकुंत-लावण्य = पक्षी की सुंदरता (Double Meaning)।</p></div>"
+    }
+  ]
+}
