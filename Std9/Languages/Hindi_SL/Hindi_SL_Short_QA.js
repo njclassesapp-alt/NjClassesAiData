@@ -2924,3 +2924,136 @@ var Std9_Hindi_SL_Short_QA = {
     }
   ]
 }
+,
+"23": {
+  "chapterName": "પ્રકરણ 23",
+  "chapterTitle": "सूर-तुलसी के पद (काव्य)",
+  "contentType": "હેતુલક્ષી અને ટૂંક જવાબી પ્રશ્નો (1 અને 2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "सूरदास जी की मुख्य रचना का नाम बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास जी की मुख्य रचना 'सूरसागर' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સૂર' પરથી 'સૂરસાગર' - નામમાં જ જવાબ છુપાયેલો છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "तुलसीदास जी ने 'विनय पत्रिका' की रचना किस भाषा में की है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुलसीदास जी ने 'विनय पत्रिका' की रचना 'ब्रज भाषा' में की है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિનય પત્રિકા = બ્રજ ભાષા (રામચરિતમાનસમાં અવધી આવે, અહીં નહીં).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "बालकृष्ण को किस चीज का लोभ देकर यशोदा मैया दूध पिलाती हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> माता यशोदा बालकृष्ण को यह लोभ देती हैं कि दूध पीने से उनकी चोटी (शिखा) बलराम भैया जैसी लंबी और मोटी हो जाएगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દૂધ = લાંબી ચોટલીનું 'સીક્રેટ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "श्रीकृष्ण को खाने में क्या सबसे अधिक प्रिय है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्रीकृष्ण को खाने में माखन और रोटी सबसे अधिक प्रिय है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાનાનો ક્રેઝ = માખણ + રોટી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "तुलसीदास जी अपने आराध्य देव के चरणों को छोड़कर कहाँ नहीं जाना चाहते?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुलसीदास जी अपने आराध्य श्री राम के चरणों को छोड़कर कहीं और नहीं जाना चाहते।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામચરણ = પરમ શાંતિનું એકમાત્ર સરનામું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "श्रीकृष्ण अपनी चोटी के बारे में क्या शिकायत करते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्रीकृष्ण शिकायत करते हैं कि वे बहुत समय से दूध पी रहे हैं, फिर भी उनकी चोटी बढ़ नहीं रही है, वह अभी भी छोटी ही है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૃષ્ણની ફરિયાદ = દૂધ ઘણું પીધું પણ ચોટલી હજુ નાની છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "तुलसीदास जी ने किन पतितों (पापियों) के उद्धार का उल्लेख किया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुलसीदास जी ने अधम अजामिल, गज और गणिका जैसे महापापियों के उद्धार का उल्लेख किया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અજામિલ, ગજ અને ગણિકા - આ ત્રણ નામ યાદ રાખવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "सूरदास को किस रस का सम्राट कहा जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास को 'वात्सल्य रस' का सम्राट कहा जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળકૃષ્ણનું વર્ણન = વાત્સલ્યનો દરિયો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "तुलसीदास के अनुसार पक्षी (जटायु) और मृग का उद्धार किसने किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुलसीदास के अनुसार पक्षी और मृग का उद्धાર भगवान श्री राम ने किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામનું નામ પથ્થર અને પાપી બંનેને તારે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "श्रीकृष्ण को कच्चा दूध क्यों पीना पड़ता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्रीकृष्ण को चोटी लंबी होने के लालच में माता यशोदा द्वारा कच्चा दूध पिलाया जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાચું દૂધ = ચોટલી વધારવાની શરત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "तुलसीदास जी अन्य देवताओं की सेवा क्यों नहीं करना चाहते?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्योंकि तुलसीदास जी का मानना है कि श्री राम के अतिरिक्त अन्य देवता स्वयं माया के वशीभूत हैं, वे मुक्ति नहीं दे सकते।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બીજા દેવો પોતે 'માયા'માં છે, રામ જ 'માયા'થી મુક્ત કરે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "सूरदास के पद में 'हलधर' शब्द किसके लिए प्रयुक्त हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'हलधर' शब्द श्रीकृष्ण के बड़े भाई 'बलराम' के लिए प्रयुक्त हुआ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હળને ધારણ કરનાર = હલધર = બલરામ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "तुलसीदास ने किन राजाओं को त्यागने की बात कही है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुलसीदास ने उन सांसारिक राजाओं को त्यागने की बात कही है जो केवल अपने स्वार्थ के लिए सेवा करवाते हैं और उद्धार नहीं कर सकते।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્વાર્થી રાજાઓ 'બાય-બાય', રામની ભક્તિ 'હાય-હાય'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "सूरदास के अनुसार यशोदा श्रीकृष्ण को क्या प्रलोभन देती हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यशोदा प्रलोभन देती हैं कि दूध पीने से बालकृष्ण की चोटी बलराम की तरह लंबी, मोटी और जमीन पर लोटने वाली हो जाएगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રલોભન એટલે 'ચોટલી પ્લસ દૂધ'ની સ્કીમ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "तुलसीदास के पद में 'खल' शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'खल' शब्द का अर्थ है - दुष्ट या पापी मनुष्य।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખલ = ખલનાયક = દુષ્ટ માણસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "सूरदास के अनुसार श्रीकृष्ण की चोटी कैसी हो जाएगी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्रीकृष्ण की चोटी बलराम भैया की तरह लंबी-मोटी हो जाएगी और कंघी करते या नहाते समय नागिन की तरह जमीन पर लोटेगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાગિન જેવી લાંબી ચોટલી - કૃષ્ણનું સપનું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "तुलसीदास जी ने कामधेनु और बबूल के वृक्ष का उदाहरण क्यों दिया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुलसीदास जी कहते हैं कि जब पास में कामधेनु (राम भक्ति) हो, तो बबूल (सांसारिक सुख) के पास जाने की आवश्यकता नहीं है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કામધેનુ = રામ, બબૂલ = સંસાર. બેસ્ટ હોય ત્યાં જ જવાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "हरि-हलधर की जोड़ी को सूरदास ने क्या कहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास ने हरि-हलधर (कृष्ण-बलराम) की जोड़ी को 'चिरजीवी' (लंबी आयु वाली) कहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હરિ + હલધર = અમર જોડી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "तुलसीदास जी के अनुसार भगवान राम का स्वभाव कैसा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भगवान राम का स्वभाव अत्यंत कृपालु और दयालु है, वे दीनबंधु हैं और बिना सेवा के भी द्रवित (प्रसन्न) हो जाते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામ = દયાના સાગર (કોઈ પણ સ્વાર્થ વગર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "सूरदास के पद में बाल-हठ का सुंदर वर्णन कैसे हुआ है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास ने बालक श्रीकृष्ण के मन के भोलेपन का चित्रण किया है। वे माता यशोदा से जिद करते हैं कि उनकी चोटी कब बढ़ेगी। वे उलाहना देते हैं कि आपने कहा था दूध पीने से चोटी लंबी होगी, पर वह तो वैसी ही है। यह बाल-हठ और मासूमियत का सजीव वर्णन है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળકોની જીદ = નિર્દોષતાનો અરીસો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "तुलસીદાસજી અન્ય દેવતાઓની સરખામણીમાં રામને શા માટે શ્રેષ્ઠ માને છે? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुलसीदास जी के अनुसार अन्य देवता स्वार्थी हैं और वे स्वयं माया के जाल में फँसे हुए हैं। इसके विपरीत, श्री राम बिना किसी स्वार्थ के दीनों पर दया करते हैं। उन्होंने पापी अजामिल और गीध (जटायु) जैसे प्राणियों का भी उद्धार किया है, जो अन्य देव नहीं कर सकते।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામની ભક્તિ = ડાયરેક્ટ મોક્ષ, અન્ય દેવ = માત્ર સંસાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "શ્રીકૃષ્ણની 'ચોટી' અંગેની મૂંઝવણ શું હતી? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्रीकृष्ण इस बात से चिंतित थे कि उनकी चोटी बलराम भैया की तरह लंबी और घनी क्यों नहीं हो रही है। यशोदा मैया उन्हें दूध पिलाने के लिए कहती थीं कि इससे चोटी बढ़ेगी, पर कृष्ण को लगता था कि माँ झूठ बोल रही हैं क्योंकि चोटी अभी भी छोटी ही थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દૂધ પીવું એ મજબૂરી હતી, ચોટલી વધારવી એ ટાર્ગેટ હતો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "નિમ્નલિખિત મુહાવરે કા અર્થ સ્પષ્ટ કીજીએ: 'લોટના' (કાવ્યના સંદર્ભમાં).",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'લોટના' એટલે જમીન પર આળોટવું અથવા ફેલાઈ જવું. કાવ્યમાં કૃષ્ણની ચોટલી એટલી લાંબી થાય કે તે જમીન પર નાગણની જેમ ફેલાઈ જાય તેવો અર્થ છે।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લોટના = જમીનને સ્પર્શતી લાંબી ચોટલી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "तुलसीदास ने स्वयं को कैसा बताया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तुलसीदास ने स्वयं को भगवान श्री राम का दास और अनन्य भक्त बताया है, जो पूरी तरह से राम के चरणों में समर्पित है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તુલસીદાસ = રામજીનો પરમ 'સેવક'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "सूरदास के अनुसार यशोदा के भाग्य की क्या विशेषता है? (2 marks)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूरदास कहते हैं कि माता यशोदा का भाग्य अत्यंत सराहनीय है क्योंकि उन्हें स्वयं पूर्ण ब्रह्म (श्रीकृष्ण) को पुत्र रूप में खिलाने, दूध पिलाने और उनकी बाल-लीलाओं का आनंद लेने का सौभाग्य प्राप्त हुआ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યશોદાનું ભાગ્ય = ભગવાનની મમ્મી બનવાનું વરદાન!</p></div>"
+    }
+  ]
+}
