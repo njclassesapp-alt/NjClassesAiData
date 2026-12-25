@@ -803,3 +803,4 @@ var Std5_Gujarati_MatchPairs = {
     }
   ]
 }
+};
