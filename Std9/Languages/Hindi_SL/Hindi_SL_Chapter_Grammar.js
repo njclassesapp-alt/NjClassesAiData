@@ -156,3 +156,161 @@ var Std9_Hindi_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "न्यायमंत्री (कहानी)",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "निम्नलिखित शब्द का समानार्थी (पर्यायवाची) शब्द दीजिए: 'अतिथि'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अतिथि = मेहमान (पाहुना)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'अ-तिथि' यानी जिसकी आने की कोई तिथि (तारीख) तय न हो, वही मेहमान है!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "निम्नलिखित शब्द का समानार्थी शब्द दीजिए: 'सौभाग्य'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सौभाग्य = खुशनसीबी (अच्छा भाग्य)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'सौ' यानी सुंदर/अच्छा और भाग्य, जिससे बने सौभाग्य!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "निम्नलिखित शब्द का समानार्थी शब्द दीजिए: 'सुप्रबंध'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुप्रबंध = सुव्यवस्था (अच्छी व्यवस्था)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'सु' उपसर्ग हमेशा 'अच्छाई' दर्शाता है, जैसे सुप्रबंध = अच्छी व्यवस्था.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "निम्नलिखित शब्द का समानार्थी शब्द दीजिए: 'न्याय'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> न्याय = इंसाफ (फैसला)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): न्यायमंत्री का मुख्य काम 'इंसाफ' करना होता है, इसे उर्दू में 'अदल' भी कहते हैं.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "निम्नलिखित शब्द का समानार्थी शब्द दीजिए: 'निस्तब्धता'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निस्तब्धता = शांति (सन्नाटा)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जब सब 'स्तब्ध' (हैरान/चुप) हो जाएं, तब 'निस्तબ્ધતા' छा जाती है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "निम्नलिखित शब्द का विरोधी (विलोम) शब्द दीजिए: 'अपराधी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपराधी × निरपराध</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'निर' उपसर्ग का अर्थ 'बिना' होता है, अतः बिना अपराध वाला = निरपराध.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "निम्नलिखित शब्द का विरोधी (विलोમ) शब्द दीजिए: 'पुरस्कार'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पुरस्कार × दंड</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): अच्छे काम के लिए इनाम (पुरस्कार) और बुरे काम के लिए सजा (दंड).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "निम्नलिखित शब्द का विरोधी शब्द दीजिए: 'संभव'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संभव × असंभव</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): हिंदी में कई विलोम शब्द 'अ' लगाने से बन जाते हैं.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "निम्नलिखित शब्द का विरोधी शब्द दीजिए: 'अनुचित'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अनुचित × उचित</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'अन्' उपसर्ग हटा देने से मूल शब्द 'उचित' प्राप्त होता है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "निम्नलिखित शब्द का विरोधी शब्द दीजिए: 'कठिन'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कठिन × सरल</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): कहानी में न्याय करना कठिन बताया गया था, जिसे शिशुपाल ने सरल कर दिया.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "मुहावरे का अर्थ देकर वाक्य में प्रयोग कीजिए: 'सहम जाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: डर जाना (भयभीत होना)<br>वाक्य: सम्राट अशोक की कड़क आवाज सुनकर दरबारी सहम गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'सहम' शब्द अचानक लगने वाले डर को दर्शाता है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "मुहावरे का अर्थ देकर वाक्य में प्रयोग कीजिए: 'कलेजा धड़कना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: बहुत अधिक घबरा जाना<br>वाक्य: जब सिपाहियों ने शिशुपाल के घर का दरवाजा खटखटाया, तो उसका कलेजा धड़कने लगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): धड़कन तेज होना यानी चिंता या डर का बढ़ना.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "मुहावરે का अर्थ देकर वाक्य में प्रयोग कीजिए: 'आँखें खुल जाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: वास्तविकता का ज्ञान होना (भ्रम दूर होना)<br>वाक्य: शिशुपाल का न्याय देखकर सम्राट अशोक की आँखें खुल गईं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): आँख खुलना = नींद से जागना नहीं, बल्कि 'सच्चाई' को पहचानना है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "मुहावरे का अर्थ देकर वाक्य में प्रयोग कीजिए: 'माथा टेकना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: हार मान लेना या श्रद्धा से झुकना<br>वाक्य: न्यायमंत्री की बुद्धिमानी के आगे सम्राट ने अपना माथा टेक दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): माथा शरीर का सबसे ऊँचा हिस्सा है, उसे झुकाना यानी समर्पण करना.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "मुहावरे का अर्थ देकर वाक्य में प्रयोग कीजिए: 'डंका बजाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: प्रभाव जमाना (प्रसिद्धि पाना)<br>वाक्य: शिशुपाल के न्याय का चारों ओर डंका बजने लगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): डंका (नगाड़ा) जब बजता है, तो आवाज दूर तक जाती है, वैसे ही यश भी दूर तक फैलता है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "शब्द समूह के लिए एक शब्द दीजिए: 'जो किसी का पक्ष न ले'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निष्पक्ष</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'निर्' (बिना) + 'पक्ष' = निष्पक्ष. सच्चा न्यायमंत्री निष्पक्ष होता है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "शब्द समूह के लिए एक शब्द दीजिए: 'रात में ठहरने का स्थान'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पड़ाव (या अतिथिगृह)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): पुराने समय में यात्री जहाँ रात बिताते थे, उसे 'पड़ाव' डालना कहते थे.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "शब्द समूह के लिए एक शब्द दीजिए: 'जिसमें कोई भय न हो'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निर्भय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'निर्' (बिना) + 'भय' (डर). कहानी में न्याय को निर्भय होना चाहिए, ऐसा कहा गया है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "शब्द समूह के लिए एक शब्द दीजिए: 'न्याय करने वाला मंत्री'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> न्यायमंत्री</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): यह इस पाठ का शीर्षक (Title) भी है!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "शब्द समूह के लिए एक शब्द दीजिए: 'राजा का आदेश'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> राजाज्ञा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): राजा + आज्ञा = राजाज्ञा (संधि नियम).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "सही शब्द की वर्तनी (Spelling) पहचानिए: 'उज्जवल' या 'उज्ज्वल'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शुद्ध शब्द: 'उज्ज्वल' (इसमें दो आधे 'ज' आते हैं)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): याद रखें, 'उज्ज्वल' में 'ज' हमेशा जुड़वां और आधे होते हैं!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "निम्नलिखित शब्द का अर्थ स्पष्ट कीजिए: 'उद्दंड'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उद्दंड = ढीठ (अक्खड़ / जो नियम न माने)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जिसे दंड का भय न हो, वही उद्दंड है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "कहानी के अनुसार 'अवस्था' शब्द का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अवस्था = दशा (स्थिति)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): अवस्था उम्र को भी कहते हैं, पर यहाँ इसका अर्थ राज्य की 'स्थिति' से है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "निम्नलिखित शब्द का अर्थ लिखिए: 'स्वयं'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वयं = खुद (अपने आप)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'स्व' का अर्थ ही 'अपना' होता है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "भाववाचक संज्ञा बनाइए: 'अतिथि'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आतिथ्य</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): मेहमान की सेवा करने का भाव 'आतिथ्य' कहलाता है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "भाववाचक संज्ञा बनाइए: 'अपराधी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपराध</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): व्यक्ति 'अपराधी' होता है, लेकिन उसका कर्म 'अपराध' (भाव) होता है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "विशेषण शब्द पहचानिए: 'शिशुपाल एक न्यायप्रिय व्यक्ति थे।'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> न्यायप्रिय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): संज्ञा (व्यक्ति) की विशेषता बताने वाला शब्द ही विशेषण है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "मुहावरे का अर्थ लिखिए: 'गदगद हो जाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: बहुत प्रसन्न होना (भावविभोर होना)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): जब खुशी दिल में न समाए, तब इंसान 'गदगद' हो जाता है.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "विलोम शब्द लिखिए: 'आदर'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आदर × अनादर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'अन्' उपसर्ग लगाने से विलोम शब्द बन गया: अन् + आदर = अनादर.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "शब्द समूह के लिए एक शब्द: 'जो कभी बूढ़ा न हो'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अजर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'अ' (नहीं) + 'जर' (बुढ़ापा). जिसका कभी बुढ़ापा न आए.</p></div>"
+    }
+  ]
+}
