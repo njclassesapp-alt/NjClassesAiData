@@ -314,3 +314,166 @@ var Std9_Hindi_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "क्या निराश हुआ जाए (निबंध)",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "समानार्थी शब्द दीजिए: 'मनीषी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विद्वान / विचारक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'मनीषी' માં 'मन' (બુદ્ધિ) છે, એટલે જે બુદ્ધિશાળી કે વિદ્વાન હોય તેને મનીષી કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "समानार्थी शब्द दीजिए: 'निरीह'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बेचारा / निरपराध</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠના સંદર્ભમાં 'નિરીહ' એટલે એવો લાચાર માણસ જેની કોઈ ભૂલ નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "समानार्थी शब्द दीजिए: 'फरेब'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धोखा / छल कपट</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'फ' સે ફરેબ અને 'ध' સે ધોખા - આ બંને નકારાત્મક શબ્દો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "समानार्थी शब्द दीजिए: 'कातर'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भयभीत / डरा हुआ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લેખકની સામે ટિકિટ બાબુ જ્યારે ગભરાઈને જોવે છે ત્યારે તેને 'કાતર' નજરે જોવું કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "समानार्थी शब्द दीजिए: 'निकृष्ट'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अधम / नीच</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઉત્કૃષ્ટ' એટલે શ્રેષ્ઠ અને તેનું વિરોધી 'નિકૃષ્ટ' એટલે સૌથી ખરાબ (નીચ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "विलोम शब्द दीजिए: 'ईमानदारी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बेईमानी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મૂળ શબ્દ આગળ 'बे' લગાડવાથી વિરોધી બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "विलोम शब्द दीजिए: 'भ्रष्टाचार'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सदाचार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ભ્રષ્ટ' (ખરાબ) આચરણ નું વિરોધી 'સત' (સારું) આચરણ એટલે સદાચાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "विलोम शब्द दीजिए: 'आंतरिक'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बाह्य</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આંતરિક' એટલે અંદરનું અને 'બાહ્ય' એટલે બહારનું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "विलोम शब्द दीजिए: 'उन्नति'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अवनति</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઉન્' (ઉપર જવું) અને 'અવ' (નીચે આવવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "विलोમ शब्द दीजिए: 'सचेत'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अचेत / बेसुध</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સ' એટલે સાથે (ભાન સાથે) અને 'અ' એટલે વગર (ભાન વગર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "मुहावरे का अर्थ और वाक्य प्रयोग: 'मन बैठ जाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: उदास होना / हताश होना। <br> वाक्य: चोरी और डकैती के समाचार पढ़कर मेरा मन बैठ जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે હિંમત 'બેસી' જાય ત્યારે મન ઉદાસ થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "मुहावरे का अर्थ और वाक्य प्रयोग: 'फलना-फूलना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: संपन्न होना / उन्नति करना। <br> वाक्य: समाज में भ्रष्ट लोग ही फल-फूल रहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફૂલ અને ફળ ત્યારે જ આવે જ્યારે ઝાડનો વિકાસ (ઉન્નતિ) થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "मुहावरे का अर्थ और वाक्य प्रयोग: 'परदाफाश करना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अर्थ: भेद खोलना / दोष प्रकट करना। <br> वाक्य: लेखक ने समाज की बुराइयों का परदाफाश किया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પડદો' એટલે રહસ્ય, તેને 'ફાશ' (ખોલવો) એટલે રહસ્ય ખોલવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "मुहावરે का अर्थ: 'कातर ढंग से देखना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भयभीत होकर देखना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગભરાયેલું હરણ જેમ જુએ તેમ ગભરાઈને જોવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "मुहावरे का अर्थ: 'हवाइयाँ उड़ना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> चेहरे का रंग फीका पड़ना / डर जाना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચહેરા પરના હોંશ ઊડી જવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "मुहावरे का अर्थ: 'ढाँढस बँधाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धीरज देना / तसल्ली देना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુશ્કેલીમાં કોઈને શાંત પાડવા એટલે ઢાંઢસ બંધાવવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "शब्द समूह के लिए एक शब्द: 'धर्म से डरने वाला'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धर्मभीरु</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'भीरु' એટલે ડરપોક. ધર્મથી ડરનાર એટલે ધર્મભીરુ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "शब्द समूह के लिए एक शब्द: 'वह स्थान जहाँ पहुँचना है'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गंतव्य</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યાં જવાનું ('गंत') નક્કી હોય તે સ્થાન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "शब्द समूह के लिए एक शब्द: 'हृदय को पिघला देने वाला'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हृदय-द्रावक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દ્રાવક' એટલે ઓગાળી દેનાર. દિલને સ્પર્શી જાય તેવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "शब्द समूह के लिए एक शब्द: 'जो श्रम करके जीता हो'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> श्रमजीवी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'શમ' + 'જીવી' = મહેનત પર જીવનાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "शब्द समूह के लिए एक शब्द: 'बुरा आचरण करने वाला'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भ्रष्टाचारी / दुराचारी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખરાબ આચરણ એટલે 'ભ્રષ્ટ' કે 'દુષ્ટ' આચરણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "सही शब्द चुनिए (शुद्ध वर्तनी): परीस्थिति / परिस्थिति",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> परिस्थिति</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'परि' અને 'स्थिति' બંનેમાં 'રસવાઈ' (િ) આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "सही शब्द चुनिए (शुद्ध वर्तनी): भ्रस्टाचार / भ्रष्टाचार",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भ्रष्टाचार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ષ્ટ' નહીં, પણ 'ષ્ટ્રા' માં શરણાઈનો 'શ' અડધો આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "सही शब्द चुनिए (शुद्ध वर्तनी): दरीद्रजन / दरिद्रजन",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दरिद्रजन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દરિદ્ર' માં 'રિ' હંમેશા રસવાઈ હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "सही शब्द चुनिए (शुद्ध वर्तनी): सहांनुभूति / सहानुभूति",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सहानुभूति</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નુ' રસવાવાળું અને 'તિ' રસવાઈ આવશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "कहावत का अर्थ बताइए: 'डूबते को तिनके का सहारा'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संकट में थोड़ी मदद भी बहुत होती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે પાયમાલ થઈ રહ્યો હોય તેને નાની અમથી મદદ પણ મોટી લાગે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "भाववाचक संज्ञा बनाइए: 'ईमानदार'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ईमानदारी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિશેષણની પાછળ 'ઈ' લગાડવાથી ભાવવાચક સંજ્ઞા બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "भाववाचक संज्ञा बनाइए: 'मनुष्य'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मनुष्यता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જાતિવાચક સંજ્ઞામાં 'તા' લગાડવાથી ભાવવાચક બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "शब्द समूह के लिए एक शब्द: 'दोषों को उघाड़ना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दोषोद्घाटन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દોષ + ઉદ્ઘાટન (ખોલવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "समानार्थी शब्द: 'आचरण'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> व्यवहार / चाल-चलन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માણસ જેવું વર્તન કરે તેને તેનું આચરણ કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "विशेषण बनाइए: 'धर्म'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धार्मिक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઇક' (इक्) પ્રત્યય લગાવવાથી વિશેષણ બને છે.</p></div>"
+    }
+  ]
+}
