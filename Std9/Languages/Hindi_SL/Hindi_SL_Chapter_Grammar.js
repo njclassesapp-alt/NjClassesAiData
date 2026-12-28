@@ -635,3 +635,161 @@ var Std9_Hindi_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "स्वराज्य की नींव (एकांकी)",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "निम्नलिखित शब्द का पर्यायवाची (समानार्थी) शब्द लिखिए: 'स्वराज्य'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपना राज्य / अपना शासन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'स्व' का अर्थ होता है 'अपना', इसलिए स्वराज्य यानी अपना राज्य।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "निम्नलिखित शब्द का पर्यायवाची (सમાનર્થી) शब्द लिखिए: 'रणभूमि'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> युद्ध का मैदान / समरभूमि</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'रण' यानी युद्ध और 'भूमि' यानी जमीन। जहाँ युद्ध हो वह रणभूमि।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "निम्नलिखित शब्द का पर्यायवाची (समानार्थी) शब्द लिखिए: 'मंज़िल'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लक्ष्य / पड़ाव</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: फिल्म 'मंजिल' से याद रखें कि हर किसी का एक 'लक्ष्य' होता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "निम्नलिखित शब्द का पर्यायवाची (सમાનર્થી) शब्द लिखिए: 'व्यग्र'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बेचैन / आतुर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जब मन स्थिर न हो (बिना चैन के), उसे व्यग्र या बेचैन कहते हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "निम्नलिखित शब्द का पर्यायवाची (सમાનર્થી) शब्द लिखिए: 'कलंकित'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बदनाम / लांछित</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'कलंक' यानी दाग, जिस पर दाग लगा हो वह 'बदनाम'।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "निम्नलिखित शब्द का पर्यायवाची (सમાનર્થી) शब्द लिखिए: 'उल्लास'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हर्ष / प्रसन्नता / खुशी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: त्योहारों पर हम 'उल्लास' मनाते हैं यानी खुशी मनाते हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "निम्नलिखित शब्द का विलोम (विरोधी) शब्द लिखिए: 'सौभाग्य'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दुर्भाग्य</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'सौ' (अच्छा) का विरोधी 'दुर' (बुरा) होता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "निम्नलिखित शब्द का विलोम (विरोધી) शब्द लिखिए: 'विजय'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पराजय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जीत का उल्टा हार होता है, संस्कृत में विजय का पराजय।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "निम्नलिखित शब्द का विलोम (विरोધી) शब्द लिखिए: 'विश्वास'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अविश्वास</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: विलोम बनाने के लिए शब्द के आगे 'अ' जोड़ दें।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "निम्नलिखित शब्द का विलोम (विरोધી) शब्द लिखिए: 'प्रकाश'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अंधकार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सूरज प्रकाश देता है, रात को अंधकार होता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "निम्नलिखित शब्द का विलोम (विरोધી) शब्द लिखिए: 'आदि'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अंत</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: शुरुआत (आदि) और खत्म (अंत)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "निम्नलिखित शब्द का विलोम (विरोધી) शब्द लिखिए: 'जागृत'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुप्त</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जागृत यानी जगा हुआ, सुप्त यानी सोया हुआ।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "निम्नलिखित मुहावरे का अर्थ देकर वाक्य में प्रयोग कीजिए: 'ठोकर मारना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> त्याग देना / ठुकरा देना।<br><strong>वाक्य:</strong> लक्ष्मीबाई ने विलासिता को ठोकर मार दी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: पैर से मारना यानी किसी चीज को न स्वीकारना (Reject)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "निम्नलिखित मुहावरे का अर्थ देकर वाक्य में प्रयोग कीजिए: 'प्राणों की बाजी लगाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> जान की परवाह न करना / मर मिटने को तैयार होना।<br><strong>वाक्य:</strong> तात्या टोपे स्वराज्य के लिए अपने प्राणों की बाजी लगा रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: बाजी यानी दांव, जान को दांव पर लगाना वीरता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "निम्नलिखित मुहावरे का अर्थ देकर वाक्य में प्रयोग कीजिए: 'नींद उड़ जाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> बहुत अधिक चिंतित होना / घबरा जाना।<br><strong>वाक्य:</strong> झांसी की रक्षा की चिंता में लक्ष्मीबाई की नींद उड़ गई थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: टेंशन में नींद नहीं आती, इसी को 'नींद उड़ना' कहते हैं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "निम्नलिखित मुहावરે का अर्थ देकर वाक्य में प्रयोग कीजिए: 'पीठ दिखाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> युद्ध से भाग जाना / कायरता दिखाना।<br><strong>वाक्य:</strong> भारतीय सैनिक रणभूमि में कभी पीठ नहीं दिखाते।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सामने लड़ने वाला वीर, पीछे मुड़कर भागने वाला पीठ दिखाने वाला।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "निम्नलिखित मुहावरे का अर्थ देकर वाक्य में प्रयोग कीजिए: 'आँखें खुलना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> वास्तविकता का ज्ञान होना / होश में आना।<br><strong>वाक्य:</strong> हारने के बाद ही ग्वालियर के शासकों की आँखें खुलीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: सोते हुए सपने दिखते हैं, आँखें खुलते ही 'सच' पता चलता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "शब्द समूह के लिए एक शब्द लिखिए: 'रण में वीरगति पाने वाला'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शहीद / हुतात्मा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: जो देश के लिए 'मर' जाए वह 'अमर' शहीद होता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "शब्द समूह के लिए एक शब्द लिखिए: 'वीरता का प्रदर्शन करने वाली स्त्री'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वीरांगना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: वीर + अंगना (स्त्री) = वीरांगना।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "शब्द समूह के लिए एक शब्द लिखिए: 'अपना शासन'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वराज्य</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'स्व' यानी अपना, इसलिए स्वराज्य।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "शब्द समूह के लिए एक शब्द लिखिए: 'जिसका कोई सहारा न हो'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अनाथ / बेसहारा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'अ' (बिना) + 'नाथ' (स्वामी/सहारा)।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "शब्द समूह के लिए एक शब्द लिखिए: 'महल का मुख्य द्वार'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सिंहद्वार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: शेर (सिंह) की तरह शक्तिशाली द्वार = सिंहद्वार।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "शुद्ध शब्द (वर्तनी) को पहचानिए: (लक्ष्मीबाई / लक्श्मीबाई)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लक्ष्मीबाई</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: हिंदी में 'क्ष' का प्रयोग होता है, 'क्श' का नहीं।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "शुद्ध शब्द (वर्तની) को पहचानिए: (प्रतीज्ञा / प्रतिज्ञा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रतिज्ञा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'प्रति' उपसर्ग में हमेशा छोटी 'इ' की मात्रा आती है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "शुद्ध शब्द (वर्तની) को पहचानिए: (नींव / नीव)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नींव</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: नींव में 'व' के ऊपर बिंदी (अनुस्वार) नहीं आती, 'न' पर बड़ी 'ई' आती है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "कहावत का अर्थ लिखिए: 'एक हाथ से ताली नहीं बजती'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>अर्थ:</strong> झगड़ा एक तरफ से नहीं होता / किसी भी काम के लिए दोनों पक्षों का होना जरूरी है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ताली बजाने के लिए दो हाथ चाहिए, वैसे ही स्वराज्य के लिए सबका साथ चाहिए।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "निम्नलिखित शब्द का लिंग परिवर्तन कीजिए: 'स्वामी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> स्वामिनी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: शब्दों के अंत में 'इनी' जोड़कर स्त्रीलिंग बनाया जाता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "निम्नलिखित शब्द का लिंग परिवर्तन कीजिए: 'सेवक'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सेविका</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'क' के स्थान पर 'इका' लगाने से स्त्रीलिंग बनता है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "निम्नलिखित शब्द का भाववाचक संज्ञा रूप लिखिए: 'वीर'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> वीरता / वीरत्व</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: गुण के पीछे 'ता' लगाने से भाववाचक संज्ञा बनती है।</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "निम्नलिखित शब्द का विशेषण रूप लिखिए: 'देश'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> देशी / देशीय / प्रादेशिक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ई' प्रत्यय जोड़कर विशेषण बनाया जा सकता है।</p></div>"
+    }
+  ]
+}
