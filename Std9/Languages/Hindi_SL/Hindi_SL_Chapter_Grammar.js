@@ -1109,3 +1109,161 @@ var Std9_Hindi_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "गुलमर्ग की खिड़की से एक रात (यात्रा-वृत्तांत)",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "'अंतराल' शब्द का सही पर्यायवाची शब्द बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अंतराल = बीच का समय (समय का अंतर), मध्यंतर।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'अंतर' એટલે ગાળો, એટલે કે બે સમય વચ્ચેની જગ્યા. યાદ રાખો: 'Interval'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "'सैलानी' शब्द का समानार्थी शब्द क्या होगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सैलानी = पर्यटक, यात्री, सैर करने वाला।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે 'સૈર' (ફરવા) માટે નીકળ્યો હોય તે 'સૈલાની'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "'रोमांचक' शब्द का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रोमांचक = हर्षित करने वाला, रोंगटे खड़े कर देने वाला (Exciting)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રોમ-રોમ ખીલી ઉઠે તે 'રોમાંચક'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "'विस्तृत' शब्द का विलोम (विरुद्धार्थी) शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विस्तृत ↔ संक्षिप्त / संकुचित।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વિસ્તાર' એટલે મોટું, 'સંક્ષિપ્ત' એટલે નાનું (ટૂંકું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "'आरोह' शब्द का विलोम शब्द क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आरोह ↔ अवरोह।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંગીતમાં ઉપર જઈએ તો 'આરોહ' અને નીચે ઉતરીએ તો 'અવરોહ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "'परिचित' शब्द का विरुद्धार्थी शब्द बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> परिचित ↔ अपरिचित / अनजाना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શબ્દની આગળ 'અ' લગાવવાથી વિરોધી બની જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "'खुला' शब्द का विलोम शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> खुला ↔ बंद।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ પાઠમાં લેખક 'ખુલી' બારી અને મેદાનની વાત કરે છે, જેનું ઉલટું 'બંધ' થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "मुहावरे का अर्थ बताइए: 'प्राणों की लेव दौड़ना' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्राणों की लेव दौड़ना = जीवन का संचार होना, बहुत अधिक उत्तेजित होना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લેખક જ્યારે કુદરતી સૌંદર્ય જુએ છે ત્યારે તેમનામાં નવો જીવ (પ્રાણ) આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "मुहावरे का अर्थ बताइए: 'कलेजा फटना' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कलेजा फटना = बहुत दुख होना, असहनीय पीड़ा होना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે હૃદય ચીરાઈ જાય એટલું દુઃખ થાય તેને 'કલેજા ફટના' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "मुहावरे का अर्थ बताइए: 'आँखें बिछाना' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आँखें बिछाना = प्रेमपूर्वक स्वागत करना, बहुत प्रतीक्षा करना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈના માટે રસ્તો જોવો એટલે 'આંખો બિછાવવી'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "शब्द समूह के लिए एक शब्द: 'जो व्यक्ति सैर-सपाटे के लिए आया हो' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सैलानी (Tourist)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સૈર' પરથી 'સૈલાની' યાદ રહી જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "शब्द समूह के लिए एक शब्द: 'दो समयों के बीच का समय' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अंतराल।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે ઘટનાઓ વચ્ચેનું 'Distance' એટલે હિન્દીમાં 'અંતરાલ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "शब्द समूह के लिए एक शब्द: 'हृदय को छू लेने वाला' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हृदयस्पर्शी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હૃદય + સ્પર્શ = હૃદયસ્પર્શી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "शब्द समूह के लिए एक शब्द: 'देखने योग्य स्थान' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दर्शनीय।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દર્શન' કરી શકાય તેવું એટલે 'દર્શનીય'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "'धुआँधार' शब्द का अर्थ लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> धुआँधार = बहुत तेज, वेग के साथ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વરસાદ જ્યારે ધુમાડા જેવો દેખાય એટલો તેજ હોય તેને 'ધુઆંધાર' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "'खिड़की' शब्द का सही वर्तनी (Spelling) रूप क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> खिड़की (ड़ के नीचे बिंदी आती है)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ડ' ની નીચે બિંદુ ભૂલશો નહીં, નહીતર તે ખોટું ગણાશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "'कोहरा' शब्द का पर्यायवाची बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कोहरा = धुंध, कुहासा (Fog)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શિયાળામાં જે ધુમ્મસ દેખાય તેને હિન્દીમાં 'કોહરા' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "'आत्मसात्' शब्द का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आत्मसात् = अपने आप में लीन कर लेना, अपना लेना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આત્મામાં ઉતારી લેવું એટલે 'આત્મસાત્'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "'क्षण' शब्द का समानार्थी शब्द क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> क्षण = पल, समय का बहुत छोटा हिस्सा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એક ક્ષણ' એટલે 'એક પલ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "'हरियाली' शब्द का विशेषण रूप क्या होगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हरा-भरा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મેદાન કેવું છે? - 'હરા-ભરા'. જે કેવુંનો જવાબ આપે તે વિશેષણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "'निहारना' शब्द का अर्थ स्पष्ट करें।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निहारना = ध्यान से देखना, टकटकी लगाकर देखना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે આપણે કોઈ સુંદર દ્રશ્યને એકધારી નજરે જોઈએ ત્યારે તેને 'નિહારના' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "शब्द समूह के लिए एक शब्द: 'जो स्थिर न हो' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अनियत / अस्थिर।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નિયત' (ફિક્સ) ના હોય તે 'અનિયત'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "'आकाश' शब्द का समानार्थी शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> आकाश = नभ, गगन, अंबर।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ગગન' ચુંબી પહાડોની વાત પાઠમાં આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "'सौंदर्य' शब्द का मूल शब्द और प्रत्यय अलग कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुंदर (मूल शब्द) + य (प्रत्यय)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સુંદર' હોવાનો ભાવ એટલે 'સૌંદર્ય'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "'उदय' शब्द का विलोम शब्द बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> उदय ↔ अस्त।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂરજ સવારે 'ઉદય' પામે અને સાંજે 'અસ્ત' થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "मुहावरे का अर्थ बताइए: 'दिल दहलना' ।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दिल दहलना = भयभीत होना, बहुत डर जाना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે વીજળી કે તોફાન આવે ત્યારે 'દિલ દહલી' જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "'पोर्टिको' शब्द का अर्थ क्या है? (यात्रा-वृत्तांत के संदर्भ में)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पोर्टिको = ड्योढ़ी, बरामदा (Porch)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હોટલની બહારનો ખુલ્લો ભાગ જ્યાંથી દ્રશ્ય જોઈ શકાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "'झुरमुट' शब्द का समानार्थी शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> झुरमुट = झाड़ियों का समूह, कुंज।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘણી બધી ઝાડીઓ ભેગી હોય તેને 'ઝુરમુટ' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "'बेबस' शब्दમાં કયો ઉપસર્ગ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> 'बे' उपसर्ग (बे + बस)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બસ' એટલે કાબૂ, 'બે-બસ' એટલે કાબૂ વગરનું (લાચાર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "गुलमर्ग की खिड़की से एक रात - यह साहित्य का कौन सा प्रकार है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> यात्रा-वृत्तांत (Travelogue)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈ સ્થળની મુલાકાતનું વર્ણન હોય તેને 'યાત્રા-વૃત્તાંત' કહેવાય.</p></div>"
+    }
+  ]
+}
