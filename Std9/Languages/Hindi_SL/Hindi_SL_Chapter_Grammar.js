@@ -1909,3 +1909,161 @@ var Std9_Hindi_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"13": {
+  "chapterName": "પ્રકરણ 13",
+  "chapterTitle": "नीति के दोहे (काव्य)",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "शब्दार्थ: 'विगरी' शब्द का सही अर्थ और मानक रूप लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विगरी का अर्थ है 'बिगड़ी हुई' (ખરાબ થયેલી અથવા બગડેલી).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NJ Classes યાદ રાખજો કે 'વ' અને 'બ' ના ફેરફારથી બ્રજભાષા અને હિન્દીના શબ્દો ઓળખી શકાય છે (વિગરી = બિગડી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "पर्यायवाची शब्द: 'हित' शब्द का समानार्थी शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हित = भलाई, उपकार, कल्याण।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'હિત' એટલે કોઈનું સારું કરવું, જેનું વિરોધી 'અહિત' થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "विलोम शब्द: 'कुसंग' शब्द का विरुद्धार्थी शब्द क्या होगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कुसंग × सुसंग (सत्संग)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કુ' એટલે ખરાબ અને 'સુ' એટલે સારું. આ ઉપસર્ગ યાદ રાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "मुहावरा: 'दूध फटना' मुहावरे का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दूध फटना = संबंधों में दरार आना या रिश्ता खराब होना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફાટેલા દૂધમાંથી માખણ નથી નીકળતું, તેમ તૂટેલા સંબંધમાં ફરી પ્રેમ નથી આવતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "शब्द समूह के लिए एक शब्द: 'जो बुद्धि से मंद हो' उसे क्या कहेंगे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जड़मति (મૂર્ખ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'જડ' એટલે સ્થિર/મૂર્ખ અને 'મતિ' એટલે બુદ્ધિ. જેની બુદ્ધિ સ્થિર છે તે જડમતિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "पर्यायवाची शब्द: 'भुजंग' शब्द के दो पर्यायवाची लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> भुजंग = सर्प, साँप, विषधर।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ભુજંગ' એટલે જે પોતાની ભુજા (શરીર) ના સહારે ચાલે તે સાપ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "तद्भव शब्द: 'पाथर' का तत्सम (शुद्ध) रूप लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पाथर = पत्थर (पाषाण).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાથર પર લીટી (સિલ પર નિશાન) વાળા દોહા પરથી યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "विलोम शब्द: 'लघु' शब्द का उचित विलोम क्या होगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लघु × गुरु (बड़ा/दीर्घ)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રહીમજી કહે છે કે મોટાને જોઈને નાના (લઘુ) ને છોડવા જોઈએ નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "मुहावरा: 'कसौटी पर कसना' का अर्थ बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कसौटी पर कसना = परीक्षा लेना (परखना)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સોનાને પરખવા કસોટી હોય, મિત્રને પરખવા મુસીબત હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "शब्द समूह के लिए एक शब्द: 'अच्छी मति या बुद्धि वाला व्यक्ति'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुजान (ચતુર/જ્ઞાની).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સુ' (સારી) + 'જાન' (જાણકારી રાખનાર) = સુજાન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "पर्यायवाची शब्द: 'नीर' शब्द के समानार्थी शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नीर = पानी, जल, वारि।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પંખીને 'નીડ' (માળો) જોઈએ અને મનુષ્યને 'નીર' (પાણી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "कहावत: 'करत करत अभ्यास के जड़मति होत सुजान' का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निरंतर अभ्यास करने से मूर्ख व्यक्ति भी बुद्धिमान बन सकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ વૃંદ કવિની કહેવત છે. પ્રેક્ટિસ મેક્સ મેન પરફેક્ટ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "शुद्ध वर्तनी: 'संपति' शब्द को मानक हिन्दी में कैसे लिखेंगे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संपत्ति (धन-दौलत).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાવ્યમાં છંદ જાળવવા 'ત' અડધો નથી લખાયો, પણ શુદ્ધમાં 'ત્ત' આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "विलोમ शब्द: 'विपत्ति' का विलोम शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विपत्ति × संपत्ति (सुविधा/खुशहाली)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિપત્તિ (દુઃખ) અને સંપત્તિ (સુખ) એક સિક્કાની બે બાજુ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "पर्यायवाची शब्द: 'निशान' के लिए कविता में कौन सा शब्द प्रयुक्त हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निशान = निशान (काव्य में 'निसान' शब्द आया है).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દોહામાં 'સ' નો પ્રયોગ થયો છે (નસીબ કે નિસાન), શુદ્ધમાં 'શ' આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "अर्थ स्पष्ट कीजिए: 'तरवारि' का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> तरवारि = तलवार (Sword).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યાં સોયનું કામ હોય ત્યાં તલવાર કામ નથી આવતી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "विलोम शब्द: 'अपना' का विलोम शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अपना × पराया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે મુસીબતમાં સાથે હોય તે જ 'પોતાનું', બાકી 'પારકા'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "शब्द समूह के लिए एक शब्द: 'पत्थर घिसने वाली रस्सी'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जेवरी (રસી).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિ વૃંદ કહે છે કે કોમળ દોરડું પણ પથ્થરને ઘસી શકે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "पर्यायवाची शब्द: 'देह' के दो समानार्थी शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> देह = शरीर, तन, काया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દેહ (શરીર) થી પરોપકાર કરવો જોઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "तद्भव से तत्सम: 'काज' शब्द का शुद्ध रूप क्या होगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> काज = कार्य (काम).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બિગરી બાત બને નહીં, લાખ કરો કિન કોય' માં કામ બગડવાની વાત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "विलोम शब्द: 'गरीब' शब्द का विलोम लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गरीब × अमीर (धनी)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રહીમજી કહે છે કે જે ગરીબને ચાહે તે જ સાચો દીનબંધુ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "मुहावरा: 'विष न व्यापत' का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विष न व्यापत = बुराई का असर न होना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેમ ચંદન પર સાપ વીંટળાય તો પણ ઝેર નથી ચડતું, તેમ સજ્જન પર ખરાબ સંગતની અસર નથી થતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "पर्यायवाची शब्द: 'सुई' के लिए कविता में क्या शब्द है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुई = सूई (सूची)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સીવવાનું કામ 'સોય' કરે, કાપવાનું 'તલવાર'. દરેકનું મહત્વ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "विलोम शब्द: 'मित्र' का उचित विलोम बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मित्र × शत्रु (दुश्मन)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મુસીબતમાં જે કામ આવે તે 'મિત્ર'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "शब्द समूह के लिए एक शब्द: 'जो स्वयं के लिए नहीं, दूसरों के लिए काम करे'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> परोपकारी (પરમાર્થ કરનાર).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પર' (બીજા) + 'ઉપકાર' (ભલું કરવું) = પરોપકાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "शुद्ध वर्तની: 'विस' शब्द का मानक रूप लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विष (ઝેર).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રાચીન કાવ્યોમાં 'ષ' ને બદલે 'સ' વપરાતો હતો (સપેરા પદ્ધતિ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "पर्यायवाची शब्द: 'रस्सी' का समानार्थी क्या होगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> रस्सी = जेवरी, डोरी, रज्जु।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રસરી' (રસ્સી) આવત-જાવત... પથ્થર પર નિશાન!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "भाववाचक संज्ञा बनाइए: 'मित्र' शब्द की भाववाचक संज्ञा क्या होगी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मित्रता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈ પણ વ્યક્તિવાચક કે જાતિવાચકમાં 'તા' લગાડવાથી તે ભાવ બની જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "पर्यायवाची शब्द: 'दीन' शब्द का अर्थ लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दीन = गरीब, असहाय, दरिद्र।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દિન' (નાની ઈ) એટલે દિવસ અને 'દીન' (મોટી ઈ) એટલે ગરીબ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "कहावत: 'आवत जात पनिहारिन' किस संदर्भ में प्रयुक्त हुआ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कुएँ से पानी भरने वाली औरतों की रस्सी से पत्थर पर भी निशान पड़ जाते हैं, वैसे ही अभ्यास से फल मिलता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરિશ્રમ ક્યારેય એળે જતો નથી, તે પથ્થર પર પણ છાપ છોડે છે.</p></div>"
+    }
+  ]
+}
