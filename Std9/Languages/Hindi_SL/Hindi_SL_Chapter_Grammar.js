@@ -1741,3 +1741,171 @@ var Std9_Hindi_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"12": {
+  "chapterName": "પ્રકરણ 12",
+  "chapterTitle": "रानी (रेखाचित्र)",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "નિમ્નલિખિત શબ્દ કા પર્યાયવાચી (સમાનાર્થી) શબ્દ લીખીએ: 'घोड़ी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अश्वी / हयि</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) હિન્દીમાં ઘોડાને 'અશ્વ' કહેવાય, તેથી સ્ત્રીલિંગમાં 'અશ્વી' યાદ રાખવું ખૂબ સરળ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "નિમ્નલિખિત શબ્દ કા પર્યાયવાચી (સમાનાર્થી) શબ્દ લીખીએ: 'स्मृति'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> याद / संस्मरण</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'સ્મૃતિ' એટલે આપણી યાદો, જે આ પાઠનું મુખ્ય શીર્ષક (રેખાચિત્ર) પણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "નિમ્નલિખિત શબ્દ કા પર્યાયવાચી (સમાનાર્થી) શબ્દ લીખીએ: 'कौतूहल'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जिज्ञासा / उत्सुकता</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) જ્યારે બાળકો રાનીને જુએ છે ત્યારે તેમને જે જાણવાની ઈચ્છા થાય તેને 'કૌતૂહલ' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "નિમ્નલિખિત શબ્દ કા પર્યાયવાચી (સમાનાર્થી) શબ્દ લીખીએ: 'अपराधी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दोषी / कसूरवार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) અપરાધ કરનારને અપરાધી અને દોષ કરનારને દોષી કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "નિમ્નલિખિત શબ્દ કા પર્યાયવાચી (સમાનાર્થી) શબ્દ લીખીએ: 'प्रसन्नता'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> खुशी / हर्ष</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'હર્ષ' અને 'ખુશી' બંને અત્યંત આનંદના પર્યાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "નિમ્નલિખિત શબ્દ કા પર્યાયવાચી (સમાનાર્થી) શબ્દ લીખીએ: 'यातना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कष्ट / पीड़ा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'યાતના' એટલે એવી પીડા જે અસહ્ય હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "નિમ્નલિખિત શબ્દ કા વિલોમ (વિરોધી) શબ્દ લીખીએ: 'प्रसन्न'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अप्रसन्न / उदास</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) હિન્દીમાં વિરોધી શબ્દ બનાવવા માટે મોટાભાગે 'अ' ઉપસર્ગ લાગે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "નિમ્નલિખિત શબ્દ કા વિલોમ (વિરોધી) શબ્દ લીખીએ: 'न्याय'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अन्याय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) ન્યાયની આગળ 'અ' લગાવવાથી તેનો વિરોધી બની જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "નિમ્નલિખિત શબ્દ કા વિલોમ (વિરોધી) શબ્દ લીખીએ: 'संकीर्ण'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विस्तृत / उदार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) સંકીર્ણ એટલે સાંકડું અને વિસ્તૃત એટલે ફેલાયેલું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "નિમ્નલિખિત શબ્દ કા વિલોમ (વિરોધી) શબ્દ લીખીએ: 'कोमल'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> कठोर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) ફૂલ કોમળ હોય અને પથ્થર કઠોર, આ ઉદાહરણથી યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "નિમ્નલિખિત શબ્દ કા વિલોમ (વિરોધી) શબ્દ લીખીએ: 'पालतू'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जंगली</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) રાની પાલતૂ હતી પણ બહાર રહેતા પ્રાણીઓ જંગલી હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "નિમ્નલિખિત શબ્દ કા વિલોમ (વિરોધી) શબ્દ લીખીએ: 'अपराधी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> निरपराध</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) ધ્યાન રાખજો, 'નિરપરાધી' શબ્દ ખોટો છે, સાચો શબ્દ 'નિરપરાધ' છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "નિમ્નલિખિત શબ્દ કા વિલોમ (વિરોધી) શબ્દ લીખીએ: 'सावधान'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> असावधान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) સાવધાનની આગળ 'અ' લગાવવાથી વિરોધી બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "શબ્દ સમૂહ કે લિએ એક શબ્દ લીખીએ: 'घोड़ों के रहने का स्थान'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अस्तबल</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) ઘોડાનો બંગલો એટલે 'અસ્તબલ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "શબ્દ સમૂહ કે લિએ એક શબ્દ લીખીએ: 'वह जिसे भुलाया न जा सके'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अविस्मरणीय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'સ્મરણીય' (યાદ રાખવા જેવું) ની આગળ 'અ' લગાવવાથી આ શબ્દ બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "શબ્દ સમૂહ કે લિએ એક શબ્દ લીખીએ: 'हाथ से लिखा हुआ'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> हस्तलिखित</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) હસ્ત + લિખિત = હાથ દ્વારા લખાયેલું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "શબ્દ સમૂહ કે લિએ એક શબ્દ લીખીએ: 'जानने की इच्छा'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> जिज्ञासा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) કોઈ પણ નવું જાણવા માટેની ભૂખ એટલે 'જિજ્ઞાસા'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "શબ્દ સમૂહ કે લિએ એક શબ્દ લીખીએ: 'वह जो दूसरे देश का हो'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> विदेशी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) દેશીનું વિરોધી વિદેશી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "શબ્દ સમૂહ કે લિએ એક શબ્દ લીખીએ: 'जो कम जानता हो'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अल्पज्ञ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) અલ્પ એટલે ઓછું અને જ્ઞ એટલે જાણકાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "શબ્દ સમૂહ કે લિએ એક શબ્દ લીખીએ: 'साथ रहने वाला'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> साथी / सहचर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'સહ' એટલે સાથે અને 'ચર' એટલે ચાલનાર/રહેનાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "નિમ્નલિખિત મુહાવરે કા અર્થ લીખકર વાક્ય પ્રયોગ કીજિએ: 'मुँह में पानी भर आना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>અર્થ:</strong> ललचा जाना / खाने की इच्छा होना</p><p><strong>वाक्य:</strong> ताजे आम देखकर बच्चों के मुँह में पानी भर आया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) કોઈ મનપસંદ વસ્તુ જોઈએ ત્યારે મોઢામાં પાણી આવે એટલે કે લાલચ જાગે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "નિમ્નલિખિત મુહાવરે કા અર્થ લીખકર વાક્ય પ્રયોગ કીજિએ: 'सुध-बुध खोना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>અર્થ:</strong> अपने आप को भूल जाना / बेसुध हो जाना</p><p><strong>वाक्य:</strong> मधुर संगीत सुनकर श्रोता अपनी सुध-बुध खो बैठे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'સુધ' એટલે ચેતના, તેને ખોઈ બેસવું એટલે ભાન ભૂલી જવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "નિમ્નલિખિત મુહાવરે કા અર્થ લીખકર વાક્ય પ્રયોગ કીજિએ: 'टका सा जवाब देना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>અર્થ:</strong> साफ इनकार करना</p><p><strong>वाक्य:</strong> मदद माँगने पर उसने टका सा जवाब दे दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) મોઢા પર સ્પષ્ટ ના પાડી દેવી એટલે ટકા જેવો ચોખ્ખો જવાબ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "નિમ્નલિખિત મુહાવરે કા અર્થ લીખકર વાક્ય પ્રયોગ કીજિએ: 'आँखों में चमक आना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>અર્થ:</strong> बहुत खुश होना</p><p><strong>वाक्य:</strong> रानी को अपने पास देखकर लेखिका की आँखों में चमक आ गई।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) ખુશી હંમેશા આંખોમાં દેખાય છે, એટલે ચમક આવવી એટલે અત્યંત આનંદ થવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "નિમ્નલિખિત મુહાવરે કા અર્થ લીખકર વાક્ય પ્રયોગ કીજિએ: 'अवाक् रह जाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>અર્થ:</strong> आश्चर्यचकित होना / हक्का-बक्का रह जाना</p><p><strong>वाक्य:</strong> सर्कस के करतब देखकर दर्शक अवाक् रह गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'વાક્' એટલે વાણી, 'અવાક્' એટલે બોલી ન શકાય તેવું આશ્ચર્ય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "નિમ્નલિખિત મુહાવરે કા અર્થ લીખકર વાક્ય પ્રયોગ કીજિએ: 'प्राण निकल जाना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>અર્થ:</strong> मृत्यु होना / मर जाना</p><p><strong>वाक्य:</strong> दुर्घटना में घायल व्यक्ति के अस्पताल पहुँचते ही प्राण निकल गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) જીવ જતો રહેવો એટલે કે મૃત્યુ પામવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "શુદ્ધ વર્તની (જોડણી) પહેચાનીએ: (A) जीज्ञासा (B) जिज्ञासा (C) जीग्यासा",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (B) जिज्ञासा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'જિજ્ઞાસા' માં બંને માત્રા 'ઇ' (હ્રસ્વ) હોય છે, તે યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "શુદ્ધ વર્તની (જોડણી) પહેચાનીએ: (A) अपराधी (B) अपराधि (C) अपरधि",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (A) अपराधी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) હિન્દીમાં સ્ત્રીલિંગ કે વ્યક્તિવાચક વિશેષણમાં અંતમાં 'ઈ' (દીર્ઘ) પ્રત્યય આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "શુદ્ધ વર્તની (જોડણી) પહેચાનીએ: (A) कोतुहल (B) कौतुहल (C) कौतूहल",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> (C) कौतूहल</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'કૌ' પછી 'તૂ' (દીર્ઘ ઊ) આવે છે, આ જોડણી પરીક્ષા માટે મોસ્ટ IMP છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "નિમ્નલિખિત શબ્દ કા સ્ત્રીલિંગ રૂપ લીખીએ: 'घोड़ा'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> घोड़ी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'આ' ના સ્થાને 'ઈ' પ્રત્યય લગાવવાથી તે સ્ત્રીલિંગ બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "નિમ્નલિખિત શબ્દ કા સ્ત્રીલિંગ રૂપ લીખીએ: 'बालक'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बालिका</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'અક' પ્રત્યય હોય ત્યારે 'ઇકા' કરવાથી સ્ત્રીલિંગ બને.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "નિમ્નલિખિત શબ્દ કા પર્યાયવાચી (સમાનાર્થી) શબ્દ લીખીએ: 'निकट'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पास / समीप</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) નજીક હોવાને સંસ્કૃત અને શુદ્ધ હિન્દીમાં 'સમીપ' કહેવાય.</p></div>"
+    }
+  ]
+}
