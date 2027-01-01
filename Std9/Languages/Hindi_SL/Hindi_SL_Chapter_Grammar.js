@@ -2699,3 +2699,161 @@ var Std9_Hindi_SL_Chapter_Grammar = {
     }
   ]
 }
+,
+"18": {
+  "chapterName": "પ્રકરણ 18",
+  "chapterTitle": "दुख (कहानी)",
+  "contentType": "પ્રકરણ આધારિત વ્યાકરણ અને શબ્દભંડોળ",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "निम्नलिखित शब्द का समानार्थी शब्द लिखिए: 'व्यवधान'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> बाधा, रुकावट</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'વ્યવધાન' એટલે વચમાં આવતી 'અડચણ' (બાધા). પાઠમાં લેખક અને સ્ત્રી વચ્ચેના પોશાકને વ્યવધાન ગણાવ્યું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "निम्नलिखित शब्द का समानार्थी शब्द लिखिए: 'संभ्रांत'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रतिष्ठित, प्रतिष्ठित कुल का</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સંભ્રાંત એટલે સમાજમાં માન-મોભો ધરાવનાર વ્યક્તિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "निम्नलिखित शब्द का समानार्थी शब्द लिखिए: 'व्यथा'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पीड़ा, कष्ट, दुःख</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વ્યથા = વેદના. જ્યારે મન દુખી હોય ત્યારે વ્યથા શબ્દ વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "निम्नलिखित शब्द का समानार्थी शब्द लिखिए: 'बदन'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शरीर, देह, तन</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'બદન' ઉર્દૂ મૂળનો શબ્દ છે જેનો અર્થ શરીર થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "निम्नलिखित शब्द का समानार्थी शब्द लिखिए: 'बेचैनी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> व्याकुलता, अशांति</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ચેન ન પડવું એટલે બેચેની (વ્યાકુળતા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "निम्नलिखित शब्द का विलोम (विरोधी) शब्द लिखिए: 'दुख'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सुख</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): દુઃખનું સાવ સીધું વિરોધી સુખ છે, જે આ પાઠનો મુખ્ય વિષય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "निम्नलिखित शब्द का विलोम (विरोધી) शब्द लिखिए: 'जीवित'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मृत</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે જીવતું છે તે જીવિત, જેનું મૃત્યુ થયું છે તે મૃત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "निम्नलिखित शब्द का विलोम (विरोધી) શબ્દ લખો: 'अमीर'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गरीब</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં ધનવાન મહિલા અને ગરીબ સ્ત્રીની સરખામણી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "निम्नलिखित शब्द का विलोम (विरोધી) શબ્દ લખો: 'विमुख'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सम्मुख</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિમુખ (મોઢું ફેરવી લેવું) x સન્મુખ (સામે હોવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "निम्नलिखित शब्द का विलोम (विरोધી) શબ્દ લખો: 'घृणा'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> प्रेम / स्नेह</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નફરત (ઘૃણા) નું વિરોધી પ્રેમ થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "सही वर्तनी (Spelling) चुनिए: 'खरबूजे' या 'खरबुजे'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> खरबूजे</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'બૂ' માં દીર્ઘ 'ઊ' ની માત્રા આવશે તે ખાસ યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "सही वर्तनी (Spelling) पहचानिए: 'परिस्थितियाँ'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> परिस्थितियाँ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ શબ્દમાં 'તિયિ' કે 'સ્થિતિ' આવે ત્યારે હ્રસ્વ 'િ' માત્રાનો વધુ પ્રયોગ થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "सही वर्तनी (Spelling) पहचानिए: 'संभ्रांत'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> संभ्रांत</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અનુસ્વાર 'સ' પર આવે અને 'ભ્ર' નીચે રેફ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "सही वर्तनी (Spelling) पहचानिए: 'नियत'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> नियत</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'નિયત' (હેતુ) માં 'નિ' હ્રસ્વ આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "सही वर्तनी (Spelling) पहचानिए: 'पड़ोस'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> पड़ोस</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હિન્દીમાં 'ડ' ની નીચે બિંદુ આવે છે (ड़).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "निम्नलिखित मुहावरे का अर्थ बताइए: 'फफक-फफककर रोना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> फूट-फूटकर रोना / बहुत जोर से रोना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અવાજ સાથે ખૂબ જ રડવું તે 'ફફક-ફફક કર' રડવું કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "निम्नलिखित मुहावरे का अर्थ बताइए: 'कलेजा पसीजना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> दया आना / मन में करुणा उत्पन्न होना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કલેજું પીગળવું એટલે દયા આવવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "निम्नलिखित मुहावरे का अर्थ बताइए: 'सिर पीटना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> शोक करना / बहुत दुखी होना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે કોઈ મોટું નુકસાન થાય ત્યારે માણસ પસ્તાવા કે દુઃખમાં માથું ફૂટે (પીટે) છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "निम्नलिखित मुहावरे का अर्थ बताइए: 'आँसू पोंछना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ढाँढस बँधाना / सांत्वना देना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈના આંસુ લૂછવા એટલે તેને હિંમત આપવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "निम्नलिखित मुहावरे का अर्थ बताइए: 'बदन से लिपटना'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लिपटकर रोना / स्नेह प्रकट करना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે અત્યંત પ્રેમ કે દુઃખ હોય ત્યારે સ્નેહીજનને વળગી પડવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "वाक्यांश के लिए एक शब्द लिखिए: 'बांस से बनी टोकरी'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> डलिया</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં બુઢિયા 'ડલિયા' માં ખરબૂજા રાખીને વેચતી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "वाक्यांश के लिए एक शब्द लिखिए: 'जो मृत्यु को प्राप्त हो गया हो'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मृत / स्वर्गीय</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જેનું મૃત્યુ થયું છે તે 'મૃત'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "वाक्यांश के लिए एक शब्द लिखिए: 'परिवार में किसी की मृत्यु पर होने वाली अपवित्रता की अवधि'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> सूतक</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હિન્દુ શાસ્ત્ર મુજબ મૃત્યુ સમયે પાળવામાં આવતા દિવસોને 'સૂતક' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "वाक्यांश के लिए एक शब्द लिखिए: 'जहर उतारने का मंत्र जानने वाला व्यक्ति'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> ओझा</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠમાં ભગવાનાને બચાવવા માટે 'ઓઝા' ને બોલાવ્યો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "वाक्यांश के लिए एक शब्द लिखिए: 'वह दुकान जहाँ फुटकर सामान बिकता हो'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> परचून की दुकान</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પરચૂરણ સામાન એટલે 'પરચૂન' (Grocery store).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "शब्द का अर्थ स्पष्ट करें: 'विवशता'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लाचारी / बेबसी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વશમાં ન હોવું તે વિવશતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "शब्द का अर्थ स्पष्ट करें: 'निर्वाह'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> गुजारा / जीवन बिताना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જીવન જીવવા માટે જે જરૂરી છે તેને ગુજારો કે નિર્વાહ કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "शब्द का अर्थ स्पष्ट करें: 'बरकत'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> लाभ / सौभाग्य / वृद्धि</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કમાણીમાં થતી વૃદ્ધિ કે ફાયદાને 'બરકત' કહે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "विलोम शब्द लिखिए: 'नफरत'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> मुहब्बत / प्यार</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નફરત ઉર્દૂ શબ્દ છે એટલે તેનું વિરોધી 'મોહબ્બત' વધુ સચોટ ગણાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "वाक्यांश के लिए एक शब्द लिखिए: 'समाज का उच्च वर्ग'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉત્તર:</strong> अभिजात वर्ग / संभ्रांत समाज</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સમાજના પ્રતિષ્ઠિત લોકોને 'સંભ્રાંત' કે 'અભિજાત' કહેવાય.</p></div>"
+    }
+  ]
+}
